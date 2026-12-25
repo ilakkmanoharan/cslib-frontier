@@ -6,7 +6,7 @@
 
 ## Abstract
 
-We derive the exact arithmetic spacing for nonadjacent matching residue blocks, including past and future constraints. A new tilted fractional-moment operator simultaneously tracks multiplicative pressure and the exact growth of cylinder moduli. Its certified contraction gives a finite adaptive partition at the first modulus exceeding a prescribed spatial scale, and a new overlap-counting inequality. Combined with the prior R6 reciprocal-summability and affine-correction theorem, this implies a recurrence that improves global orbit sparsity in thirteen catalogue systems. It does not imply the existence of a forbidden overlap along every hypothetical divergent orbit.
+We derive the exact arithmetic spacing for nonadjacent matching residue blocks, including past and future constraints. A new tilted fractional-moment operator simultaneously tracks multiplicative pressure and the exact growth of cylinder moduli. Its certified contraction gives a finite adaptive partition at the first modulus exceeding a prescribed spatial scale, and a new overlap-counting inequality. Combined with the prior R6 reciprocal-summability and affine-correction theorem, this implies a recurrence that improves thirteen direct catalogue sparsity certificate exponents. It does not imply the existence of a forbidden overlap along every hypothetical divergent orbit.
 
 ## 1. Definitions and premise
 
@@ -90,7 +90,7 @@ Choose eta small enough that eta/q≤epsilon. Constants may depend on the orbit'
 ## 6. Exact computational evidence
 
 - All 60 reconstructed maps have a strictly contracting tilted certificate; smallest certified sigma = 1/250 (0.004), compared to prior uniform kappa 0.003.
-- 13 of 60 have sigma strictly exceeding their previous sparsity exponent; ordinary Collatz sigma = 0.044 vs 0.027. Shortcut Collatz sigma = 0.050 (equal to prior 0.050; different clock).
+- 13 of 60 have sigma strictly exceeding their previous **direct catalogue** sparsity exponent; ordinary Collatz direct sigma = 0.044 vs 0.027. Shortcut Collatz sigma = 0.050 (equal to prior 0.050; different clock), and the prior shortcut-to-ordinary transfer already yields the stronger 0.050 exponent for ordinary Collatz. Thus the direct improvement is not a new best bound for classical Collatz.
 - 159,367 sampled split checks; 138,887 matched-center checks, 5,640 with distinct center states; 3,887 sampled adaptive stops across the 60 maps. Zero violations of the exact identities. Comparisons include repeated states, which are excluded from positive-gap claims.
 - Shortcut separately: 2,624 split, 2,412 center checks (968 distinct), 64 adaptive stops.
 - Six independent regression tests include brute-force grouping, impossible splices, coprime formulas, exact root brackets, independent Fraction-valued DP for four cases, and complete small-scale shortcut prefix partitions.
@@ -98,7 +98,7 @@ Choose eta small enough that eta/q≤epsilon. Constants may depend on the orbit'
 
 ## 7. Formalization and remaining conjecture
 
-GFG10PR7D.lean contains five generic natural-number lemmas for centered spacing, positive-gap lower bounds, coprime pullback, multiplied spacing and finite frontier budget. Full CRT cylinder completeness, conditional distributions, real-valued tilted moments, R6 analytical correction and strong-induction asymptotics are not yet kernel-formalized.
+GFG10PR7D.lean contains five generic natural-number lemmas for centered spacing, positive-gap lower bounds, coprime pullback, multiplied spacing and finite frontier budget. All five kernel-checked at source commit c4f2f91220507c10e825c6a469ed7020cc965bb0 (CI run 51788543812): only propext reported; both CI jobs succeeded, with 54 total regression tests and exact evidence replay. Full CRT cylinder completeness, conditional distributions, real-valued tilted moments, R6 analytical correction and strong-induction asymptotics are not yet kernel-formalized.
 
 **GFG-10P-R7-D5 (open):** Force the adaptive packing bound to be exceeded at some scale along every hypothetical supercritical injective positive-integer orbit, or force a two-sided centered packing violation. The above estimates restrict orbit visitation and pressure distribution but supply no universal lower bound on the number of high-pressure starts in a finite range. A sufficiently sparse orbit may remain compatible with all derived inequalities. This is the unresolved arithmetic bridge, not a proved general exclusion.
 
