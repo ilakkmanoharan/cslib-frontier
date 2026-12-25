@@ -1,0 +1,63 @@
+{
+  "difference_max": -0.007974822132450491,
+  "heat_envelope": [
+    {
+      "flat": 596.4417478433478,
+      "lower": 543.1147801844523,
+      "s": 0.001,
+      "upper": 788.3041942142215
+    },
+    {
+      "flat": 12.502480472057757,
+      "lower": 11.221135536363345,
+      "s": 0.01,
+      "upper": 17.224002707516846
+    },
+    {
+      "flat": 0.06030226028845309,
+      "lower": 0.04911607341978153,
+      "s": 0.1,
+      "upper": 0.10703182908684307
+    }
+  ],
+  "horizon_example": {
+    "area_upper_for_M_1_1": 60.821233773498406,
+    "omega": 1,
+    "outer_derivative": -0.11243362938564083,
+    "potential": 0.001,
+    "r": 2
+  },
+  "mass_shell_pairs": 10000,
+  "periodic_scalar_runs": [
+    {
+      "dt": 0.01,
+      "final_high_energy": 1.049367513277167e-06,
+      "flux_balance_residual": 2.978884776632511e-11,
+      "initial_energy": 0.04412313040296908,
+      "initial_high_energy": 5.285539133960868e-31,
+      "integrated_absolute_high_flux": 2.023592856933168e-06,
+      "integrated_signed_high_flux": 1.0493973021249334e-06,
+      "max_relative_energy_drift": 4.941140088775137e-09
+    },
+    {
+      "dt": 0.005,
+      "final_high_energy": 1.049370866590739e-06,
+      "flux_balance_residual": 7.325105403716898e-12,
+      "initial_energy": 0.04412313040296908,
+      "initial_high_energy": 5.285539133960868e-31,
+      "integrated_absolute_high_flux": 2.0234880470636517e-06,
+      "integrated_signed_high_flux": 1.0493781916961428e-06,
+      "max_relative_energy_drift": 1.5411853809004533e-10
+    }
+  ],
+  "phase_slip": {
+    "delta": 0.0009765625,
+    "difference": 2.0,
+    "time": 3216.990877275948
+  },
+  "recoil_null_frequency": 2.1242645786248007,
+  "scalar_force_grid_points": 100001,
+  "scope": "Numerical examples only; no detector data or Einstein evolution",
+  "seed": 29,
+  "sum_min": 4.007974822132448
+}
