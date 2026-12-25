@@ -1,0 +1,11 @@
+{
+  "actual_children": 5249,
+  "registered_tie_classes": 125,
+  "actual_equal_weight": 4747,
+  "actual_lower_weight": 502,
+  "max_child_first_failure": 287,
+  "max_replacement_first_failure": 289,
+  "max_child_seed": "664613997892760167906807187433965383",
+  "unresolved": 0,
+  "extraction_sha256": "f64958e9284ef8b862e4056779c8fff24f32b10f8252935bdb53bfbb36d8d65b"
+}

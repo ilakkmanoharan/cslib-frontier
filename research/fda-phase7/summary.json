@@ -1,0 +1,250 @@
+{
+  "certificates": [
+    {
+      "P": 630929,
+      "Q": 1000000,
+      "R": 12,
+      "entropy_upper_illustrative": 0.107565852893719,
+      "iterations": 1337,
+      "lower_r": 557219,
+      "slope_lower_illustrative": 8.462157851583289,
+      "states": 12,
+      "upper_r": 557719,
+      "width": 1
+    },
+    {
+      "P": 630929,
+      "Q": 1000000,
+      "R": 14,
+      "entropy_upper_illustrative": 0.7568652060797404,
+      "iterations": 1367,
+      "lower_r": 873730,
+      "slope_lower_illustrative": 1.2026437723851955,
+      "states": 1956,
+      "upper_r": 874730,
+      "width": 2
+    },
+    {
+      "P": 600000,
+      "Q": 1000000,
+      "R": 14,
+      "entropy_upper_illustrative": 0.7569725512811092,
+      "iterations": 1320,
+      "lower_r": 872037,
+      "slope_lower_illustrative": 1.2024732271815377,
+      "states": 1956,
+      "upper_r": 873037,
+      "width": 2
+    },
+    {
+      "P": 660000,
+      "Q": 1000000,
+      "R": 14,
+      "entropy_upper_illustrative": 0.7570804462107699,
+      "iterations": 1452,
+      "lower_r": 872236,
+      "slope_lower_illustrative": 1.2023018573292121,
+      "states": 1956,
+      "upper_r": 873236,
+      "width": 2
+    },
+    {
+      "P": 630929,
+      "Q": 1000000,
+      "R": 14,
+      "entropy_upper_illustrative": 0.9351877953139561,
+      "iterations": 1312,
+      "lower_r": 989316,
+      "slope_lower_illustrative": 0.9733223970499495,
+      "states": 6811,
+      "upper_r": 989816,
+      "width": 4
+    }
+  ],
+  "cycle_screen": {
+    "first_unresolved_by_cap": {
+      "1": [],
+      "10": [
+        {
+          "min_odd_runs": 1,
+          "odd_upper": 190537,
+          "period": 301994
+        },
+        {
+          "min_odd_runs": 1,
+          "odd_upper": 381074,
+          "period": 603988
+        },
+        {
+          "min_odd_runs": 1,
+          "odd_upper": 571611,
+          "period": 905982
+        }
+      ],
+      "100": [
+        {
+          "min_odd_runs": 73,
+          "odd_upper": 15601,
+          "period": 24727
+        },
+        {
+          "min_odd_runs": 44,
+          "odd_upper": 47468,
+          "period": 75235
+        },
+        {
+          "min_odd_runs": 15,
+          "odd_upper": 79335,
+          "period": 125743
+        },
+        {
+          "min_odd_runs": 88,
+          "odd_upper": 94936,
+          "period": 150470
+        },
+        {
+          "min_odd_runs": 59,
+          "odd_upper": 126803,
+          "period": 200978
+        },
+        {
+          "min_odd_runs": 30,
+          "odd_upper": 158670,
+          "period": 251486
+        },
+        {
+          "min_odd_runs": 1,
+          "odd_upper": 190537,
+          "period": 301994
+        },
+        {
+          "min_odd_runs": 74,
+          "odd_upper": 206138,
+          "period": 326721
+        },
+        {
+          "min_odd_runs": 44,
+          "odd_upper": 238005,
+          "period": 377229
+        },
+        {
+          "min_odd_runs": 15,
+          "odd_upper": 269872,
+          "period": 427737
+        },
+        {
+          "min_odd_runs": 88,
+          "odd_upper": 285473,
+          "period": 452464
+        },
+        {
+          "min_odd_runs": 59,
+          "odd_upper": 317340,
+          "period": 502972
+        }
+      ],
+      "1000": [
+        {
+          "min_odd_runs": 946,
+          "odd_upper": 12276,
+          "period": 19457
+        },
+        {
+          "min_odd_runs": 772,
+          "odd_upper": 12941,
+          "period": 20511
+        },
+        {
+          "min_odd_runs": 597,
+          "odd_upper": 13606,
+          "period": 21565
+        },
+        {
+          "min_odd_runs": 423,
+          "odd_upper": 14271,
+          "period": 22619
+        },
+        {
+          "min_odd_runs": 248,
+          "odd_upper": 14936,
+          "period": 23673
+        },
+        {
+          "min_odd_runs": 73,
+          "odd_upper": 15601,
+          "period": 24727
+        },
+        {
+          "min_odd_runs": 845,
+          "odd_upper": 28542,
+          "period": 45238
+        },
+        {
+          "min_odd_runs": 670,
+          "odd_upper": 29207,
+          "period": 46292
+        },
+        {
+          "min_odd_runs": 495,
+          "odd_upper": 29872,
+          "period": 47346
+        },
+        {
+          "min_odd_runs": 321,
+          "odd_upper": 30537,
+          "period": 48400
+        },
+        {
+          "min_odd_runs": 146,
+          "odd_upper": 31202,
+          "period": 49454
+        },
+        {
+          "min_odd_runs": 917,
+          "odd_upper": 44143,
+          "period": 69965
+        }
+      ]
+    },
+    "first_unrestricted_run_count": {
+      "min_odd_runs": 2867,
+      "odd_upper": 4961,
+      "period": 7863
+    },
+    "largest_single_run_candidate": 905982,
+    "ln2_interval": [
+      693147180559945309417232,
+      693147180559945309417233
+    ],
+    "ln3_interval": [
+      1098612288668109691395245,
+      1098612288668109691395246
+    ],
+    "log_scale": 1000000000000000000000000,
+    "odd_run_caps": [
+      1,
+      10,
+      100,
+      1000
+    ],
+    "period_cap": 1000000,
+    "scope": "necessary-condition screen for nontrivial cycles with minimum above verified seed prefix; unresolved periods are not cycles",
+    "single_run_exact_additional_exclusions": 3,
+    "unresolved_by_cap": {
+      "1": 0,
+      "10": 3,
+      "100": 23,
+      "1000": 224
+    },
+    "unrestricted_run_count_unresolved": 41994,
+    "verified_seed_prefix": 4000000
+  },
+  "orbit_checks": {
+    "distinct_factors": 165442,
+    "mismatch_product_checks": 8206,
+    "odd_run_identities": 197086,
+    "seeds": 4096,
+    "steps": 96
+  },
+  "scope": "exact finite vector inequality and arithmetic checks; entropy decimals illustrative"
+}

@@ -1,0 +1,6 @@
+{
+  "brute_horizon": 14,
+  "K10_prefix_certificates": 296,
+  "K11_prefix_certificates": 310,
+  "direct_big_integer_block_checks": 20480
+}
