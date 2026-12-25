@@ -1,0 +1,16 @@
+{
+  "scope": "synthetic identities and inequalities; not a nonlinear Einstein solve or observation",
+  "precision_digits": 60,
+  "counts": {
+    "potential_nonnegative": 100,
+    "weighted_young": 100,
+    "small_gain_sharp": 100,
+    "massive_phase_gap": 100,
+    "cubic_shell_denominator": 100,
+    "cubic_channel_sum": 100,
+    "potential_remainder": 100,
+    "transport_energy_identity": 80
+  },
+  "total": 780,
+  "status": "PASS"
+}
