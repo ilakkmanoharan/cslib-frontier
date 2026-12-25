@@ -136,6 +136,6 @@ Canonical code: https://github.com/ilakkmanoharan/FractalDynamicsAtlas/commit/ec
 - [x] AR-C sharper shortcut odd/even layer caps and exact asymmetric pressure strip.
 - [x] AR-D five exact odd-scale zero-count lattice certificates through 10^30+1; five local tests and 120,222 run checks.
 - [ ] AR-E universal forced violation, unrestricted competing cycles and complete analytical Lean formalization OPEN. No complete convergence proof.
-- [ ] Discrete Lean kernel CI and publication receipts pending.
+- [x] Five discrete Lean declarations verified, all canonical CI jobs passed; Zenodo and CCChallenge receipts verified. SciLayer main updated; live deployment unconfirmed. See AR_VERIFICATION_RECEIPT.md.
 
 Canonical source: https://github.com/ilakkmanoharan/FractalDynamicsAtlas/commit/3c18a36dee5dbfe94be1cbf7bfa43852e62a591a
