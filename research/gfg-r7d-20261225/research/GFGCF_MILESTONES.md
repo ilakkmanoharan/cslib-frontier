@@ -126,3 +126,5 @@ D5E preprint: https://sci-layer.vercel.app/articles/gfgcf-uniform-cycle-pressure
 - [ ] R-F-H3 unrestricted record excursion height/gap exclusion OPEN; R-G-C4 unrestricted competing-cycle fixed point exclusion OPEN. No complete Collatz or catalogue convergence proof.
 
 Canonical code: https://github.com/ilakkmanoharan/FractalDynamicsAtlas/commit/ec341ac301d2c66b93cd98423c545cc4542f7534
+
+- [x] R-F-H/R-G-C verification/publication receipt: RFHGC_VERIFICATION_RECEIPT.md — https://doi.org/10.5281/zenodo.25641762 ; https://ccchallenge.org/#Manoharan2026-12-25k ; https://sci-layer.vercel.app/articles/gfgcf-residue-run-height-cyclic-fixed-points ; alphaXiv blocked by unavailable AI-track MCP connection.
