@@ -129,3 +129,13 @@ D5E preprint: https://sci-layer.vercel.app/articles/gfgcf-uniform-cycle-pressure
 Canonical code: https://github.com/ilakkmanoharan/FractalDynamicsAtlas/commit/ec341ac301d2c66b93cd98423c545cc4542f7534
 
 - [x] R-F-H/R-G-C verification/publication receipt: RFHGC_VERIFICATION_RECEIPT.md — https://doi.org/10.5281/zenodo.25641762 ; https://ccchallenge.org/#Manoharan2026-12-25k ; https://sci-layer.vercel.app/articles/gfgcf-residue-run-height-cyclic-fixed-points ; alphaXiv blocked by unavailable AI-track MCP connection.
+
+## AR: Arithmetic Run–Excursion Compatibility (2026-12-25 CT)
+- [x] AR-A exact two-ended residue-run divisibility and layer packing.
+- [x] AR-B arbitrary injective-bridge gap/height/run pressure inequality with separate neutral case and asymptotic regime exclusion.
+- [x] AR-C sharper shortcut odd/even layer caps and exact asymmetric pressure strip.
+- [x] AR-D five exact odd-scale zero-count lattice certificates through 10^30+1; five local tests and 120,222 run checks.
+- [ ] AR-E universal forced violation, unrestricted competing cycles and complete analytical Lean formalization OPEN. No complete convergence proof.
+- [ ] Discrete Lean kernel CI and publication receipts pending.
+
+Canonical source: https://github.com/ilakkmanoharan/FractalDynamicsAtlas/commit/3c18a36dee5dbfe94be1cbf7bfa43852e62a591a
