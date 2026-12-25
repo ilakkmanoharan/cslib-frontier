@@ -1,0 +1,1954 @@
+[
+  {
+    "N": 8,
+    "contractions": 14,
+    "status": "threshold",
+    "id": 0,
+    "name": "Classical Collatz (ordinary)",
+    "expansions": 9,
+    "cover": {
+      "N": 8,
+      "checked": 7,
+      "nodes": 10,
+      "singleton_leaves": 3,
+      "max_steps": 11,
+      "success": true
+    }
+  },
+  {
+    "N": 32,
+    "contractions": 2,
+    "status": "threshold",
+    "id": 1,
+    "name": "Ternary seven-cycle",
+    "expansions": 9,
+    "cover": {
+      "N": 32,
+      "checked": 31,
+      "nodes": 26,
+      "singleton_leaves": 14,
+      "max_steps": 8,
+      "success": true
+    }
+  },
+  {
+    "N": 64,
+    "contractions": 2,
+    "status": "threshold",
+    "id": 2,
+    "name": "Sierpi\u0144ski triangle",
+    "expansions": 9,
+    "cover": {
+      "N": 64,
+      "checked": 63,
+      "nodes": 15,
+      "singleton_leaves": 5,
+      "max_steps": 5,
+      "success": true
+    }
+  },
+  {
+    "N": 512,
+    "contractions": 3,
+    "status": "threshold",
+    "id": 3,
+    "name": "Koch curve",
+    "expansions": 9,
+    "cover": {
+      "N": 512,
+      "checked": 511,
+      "nodes": 100,
+      "singleton_leaves": 39,
+      "max_steps": 25,
+      "success": true
+    }
+  },
+  {
+    "N": 64,
+    "contractions": 1,
+    "status": "threshold",
+    "id": 4,
+    "name": "Cantor dust",
+    "expansions": 9,
+    "cover": {
+      "N": 64,
+      "checked": 63,
+      "nodes": 30,
+      "singleton_leaves": 17,
+      "max_steps": 8,
+      "success": true
+    }
+  },
+  {
+    "N": 16384,
+    "contractions": 3,
+    "status": "threshold",
+    "id": 5,
+    "name": "Vicsek fractal",
+    "expansions": 9,
+    "cover": {
+      "N": 16384,
+      "checked": 16383,
+      "nodes": 2880,
+      "singleton_leaves": 2137,
+      "max_steps": 55,
+      "success": true
+    }
+  },
+  {
+    "N": 8192,
+    "contractions": 12,
+    "status": "threshold",
+    "id": 6,
+    "name": "Hexaflake",
+    "expansions": 9,
+    "cover": {
+      "N": 8192,
+      "checked": 8191,
+      "nodes": 818,
+      "singleton_leaves": 474,
+      "max_steps": 20,
+      "success": true
+    }
+  },
+  {
+    "N": 4096,
+    "contractions": 6,
+    "status": "threshold",
+    "id": 7,
+    "name": "Sierpi\u0144ski carpet",
+    "expansions": 9,
+    "cover": {
+      "N": 4096,
+      "checked": 4095,
+      "nodes": 146,
+      "singleton_leaves": 89,
+      "max_steps": 9,
+      "success": true
+    }
+  },
+  {
+    "N": 524288,
+    "contractions": 22,
+    "status": "threshold",
+    "id": 8,
+    "name": "Three-of-four Cantor product",
+    "expansions": 9,
+    "cover": {
+      "N": 524288,
+      "checked": 524287,
+      "nodes": 28355,
+      "singleton_leaves": 23242,
+      "max_steps": 34,
+      "success": true
+    }
+  },
+  {
+    "N": 1024,
+    "contractions": 3,
+    "status": "threshold",
+    "id": 9,
+    "name": "Pentaflake",
+    "expansions": 9,
+    "cover": {
+      "N": 1024,
+      "checked": 1023,
+      "nodes": 100,
+      "singleton_leaves": 54,
+      "max_steps": 8,
+      "success": true
+    }
+  },
+  {
+    "N": 524288,
+    "contractions": 16,
+    "status": "threshold",
+    "id": 10,
+    "name": "Gosper curve",
+    "expansions": 9,
+    "cover": {
+      "N": 524288,
+      "checked": 524287,
+      "nodes": 6639,
+      "singleton_leaves": 4265,
+      "max_steps": 23,
+      "success": true
+    }
+  },
+  {
+    "N": 268435456,
+    "contractions": 26,
+    "status": "threshold",
+    "id": 11,
+    "name": "Menger sponge",
+    "expansions": 9,
+    "cover": {
+      "N": 268435456,
+      "checked": 268435455,
+      "nodes": 2015878,
+      "singleton_leaves": 1360289,
+      "max_steps": 39,
+      "success": true
+    }
+  },
+  {
+    "N": 64,
+    "contractions": 2,
+    "status": "threshold",
+    "id": 12,
+    "name": "Terdragon",
+    "expansions": 9,
+    "cover": {
+      "N": 64,
+      "checked": 63,
+      "nodes": 17,
+      "singleton_leaves": 4,
+      "max_steps": 7,
+      "success": true
+    }
+  },
+  {
+    "N": 64,
+    "contractions": 1,
+    "status": "threshold",
+    "id": 13,
+    "name": "Hilbert curve",
+    "expansions": 9,
+    "cover": {
+      "N": 64,
+      "checked": 63,
+      "nodes": 18,
+      "singleton_leaves": 5,
+      "max_steps": 5,
+      "success": true
+    }
+  },
+  {
+    "N": 4096,
+    "contractions": 10,
+    "status": "threshold",
+    "id": 14,
+    "name": "Sierpi\u0144ski pentagon",
+    "expansions": 9,
+    "cover": {
+      "N": 4096,
+      "checked": 4095,
+      "nodes": 167,
+      "singleton_leaves": 90,
+      "max_steps": 11,
+      "success": true
+    }
+  },
+  {
+    "N": 8192,
+    "contractions": 13,
+    "status": "threshold",
+    "id": 15,
+    "name": "Sierpi\u0144ski hexagon",
+    "expansions": 9,
+    "cover": {
+      "N": 8192,
+      "checked": 8191,
+      "nodes": 107,
+      "singleton_leaves": 43,
+      "max_steps": 12,
+      "success": true
+    }
+  },
+  {
+    "N": 4096,
+    "contractions": 8,
+    "status": "threshold",
+    "id": 16,
+    "name": "Minkowski sausage",
+    "expansions": 9,
+    "cover": {
+      "N": 4096,
+      "checked": 4095,
+      "nodes": 51,
+      "singleton_leaves": 22,
+      "max_steps": 6,
+      "success": true
+    }
+  },
+  {
+    "N": 32768,
+    "contractions": 10,
+    "status": "threshold",
+    "id": 17,
+    "name": "Two-by-five Cantor product",
+    "expansions": 9,
+    "cover": {
+      "N": 32768,
+      "checked": 32767,
+      "nodes": 185,
+      "singleton_leaves": 76,
+      "max_steps": 10,
+      "success": true
+    }
+  },
+  {
+    "N": 65536,
+    "contractions": 17,
+    "status": "threshold",
+    "id": 18,
+    "name": "Three-by-four Cantor product",
+    "expansions": 9,
+    "cover": {
+      "N": 65536,
+      "checked": 65535,
+      "nodes": 97,
+      "singleton_leaves": 28,
+      "max_steps": 7,
+      "success": true
+    }
+  },
+  {
+    "N": 262144,
+    "contractions": 7,
+    "status": "threshold",
+    "id": 19,
+    "name": "Four-by-five Cantor product",
+    "expansions": 9,
+    "cover": {
+      "N": 262144,
+      "checked": 262143,
+      "nodes": 278,
+      "singleton_leaves": 113,
+      "max_steps": 10,
+      "success": true
+    }
+  },
+  {
+    "N": 65536,
+    "contractions": 3,
+    "status": "threshold",
+    "id": 20,
+    "name": "Eleven-of-thirteen Cantor set",
+    "expansions": 9,
+    "cover": {
+      "N": 65536,
+      "checked": 65535,
+      "nodes": 79,
+      "singleton_leaves": 27,
+      "max_steps": 7,
+      "success": true
+    }
+  },
+  {
+    "N": 131072,
+    "contractions": 3,
+    "status": "threshold",
+    "id": 21,
+    "name": "Thirteen-of-fifteen Cantor set",
+    "expansions": 9,
+    "cover": {
+      "N": 131072,
+      "checked": 131071,
+      "nodes": 85,
+      "singleton_leaves": 32,
+      "max_steps": 6,
+      "success": true
+    }
+  },
+  {
+    "N": 16777216,
+    "contractions": 85,
+    "status": "threshold",
+    "id": 22,
+    "name": "Three-by-five Cantor product",
+    "expansions": 9,
+    "cover": {
+      "N": 16777216,
+      "checked": 16777215,
+      "nodes": 15673,
+      "singleton_leaves": 9225,
+      "max_steps": 17,
+      "success": true
+    }
+  },
+  {
+    "N": 2097152,
+    "contractions": 15,
+    "status": "threshold",
+    "id": 23,
+    "name": "Four-by-four Cantor product",
+    "expansions": 9,
+    "cover": {
+      "N": 2097152,
+      "checked": 2097151,
+      "nodes": 493,
+      "singleton_leaves": 141,
+      "max_steps": 11,
+      "success": true
+    }
+  },
+  {
+    "N": 65536,
+    "contractions": 13,
+    "status": "threshold",
+    "id": 24,
+    "name": "Quadratic Koch",
+    "expansions": 9,
+    "cover": {
+      "N": 65536,
+      "checked": 65535,
+      "nodes": 460,
+      "singleton_leaves": 264,
+      "max_steps": 14,
+      "success": true
+    }
+  },
+  {
+    "N": 16384,
+    "contractions": 15,
+    "status": "threshold",
+    "id": 25,
+    "name": "Revised Peano",
+    "expansions": 9,
+    "cover": {
+      "N": 16384,
+      "checked": 16383,
+      "nodes": 111,
+      "singleton_leaves": 38,
+      "max_steps": 7,
+      "success": true
+    }
+  },
+  {
+    "N": 128,
+    "contractions": 2,
+    "status": "threshold",
+    "id": 26,
+    "name": "Revised Sierpi\u0144ski arrowhead",
+    "expansions": 9,
+    "cover": {
+      "N": 128,
+      "checked": 127,
+      "nodes": 17,
+      "singleton_leaves": 5,
+      "max_steps": 6,
+      "success": true
+    }
+  },
+  {
+    "N": 524288,
+    "contractions": 15,
+    "status": "threshold",
+    "id": 27,
+    "name": "17-of-35 Cantor",
+    "expansions": 9,
+    "cover": {
+      "N": 524288,
+      "checked": 524287,
+      "nodes": 464,
+      "singleton_leaves": 225,
+      "max_steps": 9,
+      "success": true
+    }
+  },
+  {
+    "N": 16384,
+    "contractions": 7,
+    "status": "threshold",
+    "id": 28,
+    "name": "19-of-39 Cantor",
+    "expansions": 9,
+    "cover": {
+      "N": 16384,
+      "checked": 16383,
+      "nodes": 94,
+      "singleton_leaves": 36,
+      "max_steps": 8,
+      "success": true
+    }
+  },
+  {
+    "N": 262144,
+    "contractions": 12,
+    "status": "threshold",
+    "id": 29,
+    "name": "23-of-47 Cantor",
+    "expansions": 9,
+    "cover": {
+      "N": 262144,
+      "checked": 262143,
+      "nodes": 285,
+      "singleton_leaves": 192,
+      "max_steps": 8,
+      "success": true
+    }
+  },
+  {
+    "N": 128,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 30,
+    "name": "Hilbert octant",
+    "expansions": 9,
+    "cover": {
+      "N": 128,
+      "checked": 127,
+      "nodes": 32,
+      "singleton_leaves": 3,
+      "max_steps": 4,
+      "success": true
+    }
+  },
+  {
+    "N": 32,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 31,
+    "name": "Vicsek corners and center",
+    "expansions": 9,
+    "cover": {
+      "N": 32,
+      "checked": 31,
+      "nodes": 28,
+      "singleton_leaves": 18,
+      "max_steps": 5,
+      "success": true
+    }
+  },
+  {
+    "N": 32,
+    "contractions": 2,
+    "status": "threshold",
+    "id": 32,
+    "name": "Ternary Cantor endpoints",
+    "expansions": 9,
+    "cover": {
+      "N": 32,
+      "checked": 31,
+      "nodes": 25,
+      "singleton_leaves": 14,
+      "max_steps": 14,
+      "success": true
+    }
+  },
+  {
+    "N": 32,
+    "contractions": 1,
+    "status": "threshold",
+    "id": 33,
+    "name": "Binary Sierpinski triangle",
+    "expansions": 9,
+    "cover": {
+      "N": 32,
+      "checked": 31,
+      "nodes": 13,
+      "singleton_leaves": 4,
+      "max_steps": 3,
+      "success": true
+    }
+  },
+  {
+    "N": 32,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 34,
+    "name": "Deleted cells d=2",
+    "expansions": 9,
+    "cover": {
+      "N": 32,
+      "checked": 31,
+      "nodes": 17,
+      "singleton_leaves": 7,
+      "max_steps": 2,
+      "success": true
+    }
+  },
+  {
+    "N": 32,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 35,
+    "name": "Deleted cells d=3",
+    "expansions": 9,
+    "cover": {
+      "N": 32,
+      "checked": 31,
+      "nodes": 33,
+      "singleton_leaves": 28,
+      "max_steps": 2,
+      "success": true
+    }
+  },
+  {
+    "N": 64,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 36,
+    "name": "Deleted cells d=4",
+    "expansions": 9,
+    "cover": {
+      "N": 64,
+      "checked": 63,
+      "nodes": 64,
+      "singleton_leaves": 63,
+      "max_steps": 4,
+      "success": true
+    }
+  },
+  {
+    "N": 256,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 37,
+    "name": "Deleted cells d=5",
+    "expansions": 9,
+    "cover": {
+      "N": 256,
+      "checked": 255,
+      "nodes": 259,
+      "singleton_leaves": 246,
+      "max_steps": 13,
+      "success": true
+    }
+  },
+  {
+    "N": 512,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 38,
+    "name": "Deleted cells d=6",
+    "expansions": 9,
+    "cover": {
+      "N": 512,
+      "checked": 511,
+      "nodes": 512,
+      "singleton_leaves": 511,
+      "max_steps": 40,
+      "success": true
+    }
+  },
+  {
+    "N": 2048,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 39,
+    "name": "Deleted cells d=7",
+    "expansions": 9,
+    "cover": {
+      "N": 2048,
+      "checked": 2047,
+      "nodes": 2048,
+      "singleton_leaves": 2047,
+      "max_steps": 121,
+      "success": true
+    }
+  },
+  {
+    "N": 4096,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 40,
+    "name": "Deleted cells d=8",
+    "expansions": 9,
+    "cover": {
+      "N": 4096,
+      "checked": 4095,
+      "nodes": 4096,
+      "singleton_leaves": 4095,
+      "max_steps": 364,
+      "success": true
+    }
+  },
+  {
+    "N": 16384,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 41,
+    "name": "Deleted cells d=9",
+    "expansions": 9,
+    "cover": {
+      "N": 16384,
+      "checked": 16383,
+      "nodes": 16384,
+      "singleton_leaves": 16383,
+      "max_steps": 1093,
+      "success": true
+    }
+  },
+  {
+    "N": 32768,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 42,
+    "name": "Deleted cells d=10",
+    "expansions": 9,
+    "cover": {
+      "N": 32768,
+      "checked": 32767,
+      "nodes": 32768,
+      "singleton_leaves": 32767,
+      "max_steps": 3280,
+      "success": true
+    }
+  },
+  {
+    "N": 16,
+    "contractions": 1,
+    "status": "threshold",
+    "id": 43,
+    "name": "Thue-Morse d=2",
+    "expansions": 9,
+    "cover": {
+      "N": 16,
+      "checked": 15,
+      "nodes": 13,
+      "singleton_leaves": 8,
+      "max_steps": 5,
+      "success": true
+    }
+  },
+  {
+    "N": 16,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 44,
+    "name": "Thue-Morse d=3",
+    "expansions": 9,
+    "cover": {
+      "N": 16,
+      "checked": 15,
+      "nodes": 17,
+      "singleton_leaves": 9,
+      "max_steps": 6,
+      "success": true
+    }
+  },
+  {
+    "N": 8,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 45,
+    "name": "Thue-Morse d=4",
+    "expansions": 9,
+    "cover": {
+      "N": 8,
+      "checked": 7,
+      "nodes": 8,
+      "singleton_leaves": 7,
+      "max_steps": 3,
+      "success": true
+    }
+  },
+  {
+    "N": 8,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 46,
+    "name": "Thue-Morse d=5",
+    "expansions": 9,
+    "cover": {
+      "N": 8,
+      "checked": 7,
+      "nodes": 8,
+      "singleton_leaves": 7,
+      "max_steps": 3,
+      "success": true
+    }
+  },
+  {
+    "N": 8,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 47,
+    "name": "Thue-Morse d=6",
+    "expansions": 9,
+    "cover": {
+      "N": 8,
+      "checked": 7,
+      "nodes": 8,
+      "singleton_leaves": 7,
+      "max_steps": 3,
+      "success": true
+    }
+  },
+  {
+    "N": 8,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 48,
+    "name": "Thue-Morse d=7",
+    "expansions": 9,
+    "cover": {
+      "N": 8,
+      "checked": 7,
+      "nodes": 8,
+      "singleton_leaves": 7,
+      "max_steps": 3,
+      "success": true
+    }
+  },
+  {
+    "N": 8,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 49,
+    "name": "Thue-Morse d=8",
+    "expansions": 9,
+    "cover": {
+      "N": 8,
+      "checked": 7,
+      "nodes": 8,
+      "singleton_leaves": 7,
+      "max_steps": 3,
+      "success": true
+    }
+  },
+  {
+    "N": 8,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 50,
+    "name": "Thue-Morse d=9",
+    "expansions": 9,
+    "cover": {
+      "N": 8,
+      "checked": 7,
+      "nodes": 8,
+      "singleton_leaves": 7,
+      "max_steps": 3,
+      "success": true
+    }
+  },
+  {
+    "N": 8,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 51,
+    "name": "Thue-Morse d=10",
+    "expansions": 9,
+    "cover": {
+      "N": 8,
+      "checked": 7,
+      "nodes": 8,
+      "singleton_leaves": 7,
+      "max_steps": 3,
+      "success": true
+    }
+  },
+  {
+    "N": 32,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 52,
+    "name": "Bedford-McMullen carpet",
+    "expansions": 9,
+    "cover": {
+      "N": 32,
+      "checked": 31,
+      "nodes": 28,
+      "singleton_leaves": 21,
+      "max_steps": 13,
+      "success": true
+    }
+  },
+  {
+    "N": 256,
+    "contractions": 3,
+    "status": "threshold",
+    "id": 53,
+    "name": "Pascal cells modulo 3",
+    "expansions": 9,
+    "cover": {
+      "N": 256,
+      "checked": 255,
+      "nodes": 178,
+      "singleton_leaves": 114,
+      "max_steps": 15,
+      "success": true
+    }
+  },
+  {
+    "N": 8,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 54,
+    "name": "Fibonacci-word curve",
+    "expansions": 9,
+    "cover": {
+      "N": 8,
+      "checked": 7,
+      "nodes": 8,
+      "singleton_leaves": 7,
+      "max_steps": 2,
+      "success": true
+    }
+  },
+  {
+    "N": 32,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 55,
+    "name": "Paperfolding dragon",
+    "expansions": 9,
+    "cover": {
+      "N": 32,
+      "checked": 31,
+      "nodes": 36,
+      "singleton_leaves": 20,
+      "max_steps": 3,
+      "success": true
+    }
+  },
+  {
+    "N": 128,
+    "contractions": 10,
+    "status": "threshold",
+    "id": 56,
+    "name": "Vicsek cross adjacency",
+    "expansions": 9,
+    "cover": {
+      "N": 128,
+      "checked": 127,
+      "nodes": 38,
+      "singleton_leaves": 26,
+      "max_steps": 14,
+      "success": true
+    }
+  },
+  {
+    "N": 256,
+    "contractions": 3,
+    "status": "threshold",
+    "id": 57,
+    "name": "Rauzy substitution",
+    "expansions": 9,
+    "cover": {
+      "N": 256,
+      "checked": 255,
+      "nodes": 78,
+      "singleton_leaves": 49,
+      "max_steps": 8,
+      "success": true
+    }
+  },
+  {
+    "N": 1024,
+    "contractions": 3,
+    "status": "threshold",
+    "id": 58,
+    "name": "Sierpinski tetrahedron omitted-corner weights",
+    "expansions": 9,
+    "cover": {
+      "N": 1024,
+      "checked": 1023,
+      "nodes": 300,
+      "singleton_leaves": 131,
+      "max_steps": 11,
+      "success": true
+    }
+  },
+  {
+    "N": 1024,
+    "contractions": 2,
+    "status": "threshold",
+    "id": 59,
+    "name": "Koch turns at two scales",
+    "expansions": 9,
+    "cover": {
+      "N": 1024,
+      "checked": 1023,
+      "nodes": 205,
+      "singleton_leaves": 108,
+      "max_steps": 8,
+      "success": true
+    }
+  },
+  {
+    "N": 8,
+    "contractions": 5,
+    "status": "threshold",
+    "id": "0-shortcut",
+    "name": "Classical Collatz (shortcut)",
+    "expansions": 9,
+    "cover": {
+      "N": 8,
+      "checked": 7,
+      "nodes": 8,
+      "singleton_leaves": 3,
+      "max_steps": 7,
+      "success": true
+    }
+  },
+  {
+    "N": 32,
+    "contractions": 15,
+    "status": "threshold",
+    "id": 0,
+    "name": "Classical Collatz (ordinary)",
+    "expansions": 10,
+    "cover": {
+      "N": 32,
+      "checked": 31,
+      "nodes": 23,
+      "singleton_leaves": 7,
+      "max_steps": 96,
+      "success": true
+    }
+  },
+  {
+    "N": 64,
+    "contractions": 2,
+    "status": "threshold",
+    "id": 1,
+    "name": "Ternary seven-cycle",
+    "expansions": 10,
+    "cover": {
+      "N": 64,
+      "checked": 63,
+      "nodes": 40,
+      "singleton_leaves": 18,
+      "max_steps": 18,
+      "success": true
+    }
+  },
+  {
+    "N": 128,
+    "contractions": 2,
+    "status": "threshold",
+    "id": 2,
+    "name": "Sierpi\u0144ski triangle",
+    "expansions": 10,
+    "cover": {
+      "N": 128,
+      "checked": 127,
+      "nodes": 17,
+      "singleton_leaves": 5,
+      "max_steps": 7,
+      "success": true
+    }
+  },
+  {
+    "N": 256,
+    "contractions": 4,
+    "status": "threshold",
+    "id": 3,
+    "name": "Koch curve",
+    "expansions": 10,
+    "cover": {
+      "N": 256,
+      "checked": 255,
+      "nodes": 64,
+      "singleton_leaves": 35,
+      "max_steps": 16,
+      "success": true
+    }
+  },
+  {
+    "N": 128,
+    "contractions": 1,
+    "status": "threshold",
+    "id": 4,
+    "name": "Cantor dust",
+    "expansions": 10,
+    "cover": {
+      "N": 128,
+      "checked": 127,
+      "nodes": 46,
+      "singleton_leaves": 17,
+      "max_steps": 8,
+      "success": true
+    }
+  },
+  {
+    "N": 16384,
+    "contractions": 3,
+    "status": "threshold",
+    "id": 5,
+    "name": "Vicsek fractal",
+    "expansions": 10,
+    "cover": {
+      "N": 16384,
+      "checked": 16383,
+      "nodes": 2880,
+      "singleton_leaves": 2137,
+      "max_steps": 55,
+      "success": true
+    }
+  },
+  {
+    "N": 16384,
+    "contractions": 13,
+    "status": "threshold",
+    "id": 6,
+    "name": "Hexaflake",
+    "expansions": 10,
+    "cover": {
+      "N": 16384,
+      "checked": 16383,
+      "nodes": 1280,
+      "singleton_leaves": 936,
+      "max_steps": 20,
+      "success": true
+    }
+  },
+  {
+    "N": 8192,
+    "contractions": 6,
+    "status": "threshold",
+    "id": 7,
+    "name": "Sierpi\u0144ski carpet",
+    "expansions": 10,
+    "cover": {
+      "N": 8192,
+      "checked": 8191,
+      "nodes": 214,
+      "singleton_leaves": 77,
+      "max_steps": 9,
+      "success": true
+    }
+  },
+  {
+    "N": 1048576,
+    "contractions": 25,
+    "status": "threshold",
+    "id": 8,
+    "name": "Three-of-four Cantor product",
+    "expansions": 10,
+    "cover": {
+      "N": 1048576,
+      "checked": 1048575,
+      "nodes": 59168,
+      "singleton_leaves": 31130,
+      "max_steps": 52,
+      "success": true
+    }
+  },
+  {
+    "N": 2048,
+    "contractions": 3,
+    "status": "threshold",
+    "id": 9,
+    "name": "Pentaflake",
+    "expansions": 10,
+    "cover": {
+      "N": 2048,
+      "checked": 2047,
+      "nodes": 140,
+      "singleton_leaves": 66,
+      "max_steps": 8,
+      "success": true
+    }
+  },
+  {
+    "N": 262144,
+    "contractions": 18,
+    "status": "threshold",
+    "id": 10,
+    "name": "Gosper curve",
+    "expansions": 10,
+    "cover": {
+      "N": 262144,
+      "checked": 262143,
+      "nodes": 4528,
+      "singleton_leaves": 2154,
+      "max_steps": 23,
+      "success": true
+    }
+  },
+  {
+    "N": 268435456,
+    "contractions": 29,
+    "status": "threshold",
+    "id": 11,
+    "name": "Menger sponge",
+    "expansions": 10,
+    "cover": {
+      "N": 268435456,
+      "checked": 268435455,
+      "nodes": 2015878,
+      "singleton_leaves": 1360289,
+      "max_steps": 39,
+      "success": true
+    }
+  },
+  {
+    "N": 128,
+    "contractions": 2,
+    "status": "threshold",
+    "id": 12,
+    "name": "Terdragon",
+    "expansions": 10,
+    "cover": {
+      "N": 128,
+      "checked": 127,
+      "nodes": 20,
+      "singleton_leaves": 4,
+      "max_steps": 7,
+      "success": true
+    }
+  },
+  {
+    "N": 128,
+    "contractions": 1,
+    "status": "threshold",
+    "id": 13,
+    "name": "Hilbert curve",
+    "expansions": 10,
+    "cover": {
+      "N": 128,
+      "checked": 127,
+      "nodes": 22,
+      "singleton_leaves": 3,
+      "max_steps": 5,
+      "success": true
+    }
+  },
+  {
+    "N": 1024,
+    "contractions": 11,
+    "status": "threshold",
+    "id": 14,
+    "name": "Sierpi\u0144ski pentagon",
+    "expansions": 10,
+    "cover": {
+      "N": 1024,
+      "checked": 1023,
+      "nodes": 82,
+      "singleton_leaves": 39,
+      "max_steps": 11,
+      "success": true
+    }
+  },
+  {
+    "N": 8192,
+    "contractions": 14,
+    "status": "threshold",
+    "id": 15,
+    "name": "Sierpi\u0144ski hexagon",
+    "expansions": 10,
+    "cover": {
+      "N": 8192,
+      "checked": 8191,
+      "nodes": 107,
+      "singleton_leaves": 43,
+      "max_steps": 12,
+      "success": true
+    }
+  },
+  {
+    "N": 8192,
+    "contractions": 9,
+    "status": "threshold",
+    "id": 16,
+    "name": "Minkowski sausage",
+    "expansions": 10,
+    "cover": {
+      "N": 8192,
+      "checked": 8191,
+      "nodes": 63,
+      "singleton_leaves": 16,
+      "max_steps": 8,
+      "success": true
+    }
+  },
+  {
+    "N": 32768,
+    "contractions": 11,
+    "status": "threshold",
+    "id": 17,
+    "name": "Two-by-five Cantor product",
+    "expansions": 10,
+    "cover": {
+      "N": 32768,
+      "checked": 32767,
+      "nodes": 185,
+      "singleton_leaves": 76,
+      "max_steps": 10,
+      "success": true
+    }
+  },
+  {
+    "N": 65536,
+    "contractions": 19,
+    "status": "threshold",
+    "id": 18,
+    "name": "Three-by-four Cantor product",
+    "expansions": 10,
+    "cover": {
+      "N": 65536,
+      "checked": 65535,
+      "nodes": 97,
+      "singleton_leaves": 28,
+      "max_steps": 7,
+      "success": true
+    }
+  },
+  {
+    "N": 262144,
+    "contractions": 8,
+    "status": "threshold",
+    "id": 19,
+    "name": "Four-by-five Cantor product",
+    "expansions": 10,
+    "cover": {
+      "N": 262144,
+      "checked": 262143,
+      "nodes": 278,
+      "singleton_leaves": 113,
+      "max_steps": 10,
+      "success": true
+    }
+  },
+  {
+    "N": 16384,
+    "contractions": 4,
+    "status": "threshold",
+    "id": 20,
+    "name": "Eleven-of-thirteen Cantor set",
+    "expansions": 10,
+    "cover": {
+      "N": 16384,
+      "checked": 16383,
+      "nodes": 64,
+      "singleton_leaves": 24,
+      "max_steps": 6,
+      "success": true
+    }
+  },
+  {
+    "N": 16384,
+    "contractions": 4,
+    "status": "threshold",
+    "id": 21,
+    "name": "Thirteen-of-fifteen Cantor set",
+    "expansions": 10,
+    "cover": {
+      "N": 16384,
+      "checked": 16383,
+      "nodes": 60,
+      "singleton_leaves": 20,
+      "max_steps": 5,
+      "success": true
+    }
+  },
+  {
+    "N": 33554432,
+    "contractions": 95,
+    "status": "threshold",
+    "id": 22,
+    "name": "Three-by-five Cantor product",
+    "expansions": 10,
+    "cover": {
+      "N": 33554432,
+      "checked": 33554431,
+      "nodes": 24241,
+      "singleton_leaves": 13844,
+      "max_steps": 19,
+      "success": true
+    }
+  },
+  {
+    "N": 262144,
+    "contractions": 17,
+    "status": "threshold",
+    "id": 23,
+    "name": "Four-by-four Cantor product",
+    "expansions": 10,
+    "cover": {
+      "N": 262144,
+      "checked": 262143,
+      "nodes": 226,
+      "singleton_leaves": 89,
+      "max_steps": 8,
+      "success": true
+    }
+  },
+  {
+    "N": 524288,
+    "contractions": 15,
+    "status": "threshold",
+    "id": 24,
+    "name": "Quadratic Koch",
+    "expansions": 10,
+    "cover": {
+      "N": 524288,
+      "checked": 524287,
+      "nodes": 1549,
+      "singleton_leaves": 790,
+      "max_steps": 19,
+      "success": true
+    }
+  },
+  {
+    "N": 524288,
+    "contractions": 17,
+    "status": "threshold",
+    "id": 25,
+    "name": "Revised Peano",
+    "expansions": 10,
+    "cover": {
+      "N": 524288,
+      "checked": 524287,
+      "nodes": 453,
+      "singleton_leaves": 263,
+      "max_steps": 11,
+      "success": true
+    }
+  },
+  {
+    "N": 256,
+    "contractions": 2,
+    "status": "threshold",
+    "id": 26,
+    "name": "Revised Sierpi\u0144ski arrowhead",
+    "expansions": 10,
+    "cover": {
+      "N": 256,
+      "checked": 255,
+      "nodes": 20,
+      "singleton_leaves": 7,
+      "max_steps": 8,
+      "success": true
+    }
+  },
+  {
+    "N": 2097152,
+    "contractions": 16,
+    "status": "threshold",
+    "id": 27,
+    "name": "17-of-35 Cantor",
+    "expansions": 10,
+    "cover": {
+      "N": 2097152,
+      "checked": 2097151,
+      "nodes": 880,
+      "singleton_leaves": 397,
+      "max_steps": 10,
+      "success": true
+    }
+  },
+  {
+    "N": 65536,
+    "contractions": 8,
+    "status": "threshold",
+    "id": 28,
+    "name": "19-of-39 Cantor",
+    "expansions": 10,
+    "cover": {
+      "N": 65536,
+      "checked": 65535,
+      "nodes": 115,
+      "singleton_leaves": 57,
+      "max_steps": 8,
+      "success": true
+    }
+  },
+  {
+    "N": 65536,
+    "contractions": 13,
+    "status": "threshold",
+    "id": 29,
+    "name": "23-of-47 Cantor",
+    "expansions": 10,
+    "cover": {
+      "N": 65536,
+      "checked": 65535,
+      "nodes": 171,
+      "singleton_leaves": 78,
+      "max_steps": 6,
+      "success": true
+    }
+  },
+  {
+    "N": 128,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 30,
+    "name": "Hilbert octant",
+    "expansions": 10,
+    "cover": {
+      "N": 128,
+      "checked": 127,
+      "nodes": 32,
+      "singleton_leaves": 3,
+      "max_steps": 4,
+      "success": true
+    }
+  },
+  {
+    "N": 64,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 31,
+    "name": "Vicsek corners and center",
+    "expansions": 10,
+    "cover": {
+      "N": 64,
+      "checked": 63,
+      "nodes": 46,
+      "singleton_leaves": 36,
+      "max_steps": 5,
+      "success": true
+    }
+  },
+  {
+    "N": 64,
+    "contractions": 2,
+    "status": "threshold",
+    "id": 32,
+    "name": "Ternary Cantor endpoints",
+    "expansions": 10,
+    "cover": {
+      "N": 64,
+      "checked": 63,
+      "nodes": 43,
+      "singleton_leaves": 21,
+      "max_steps": 14,
+      "success": true
+    }
+  },
+  {
+    "N": 64,
+    "contractions": 1,
+    "status": "threshold",
+    "id": 33,
+    "name": "Binary Sierpinski triangle",
+    "expansions": 10,
+    "cover": {
+      "N": 64,
+      "checked": 63,
+      "nodes": 15,
+      "singleton_leaves": 6,
+      "max_steps": 4,
+      "success": true
+    }
+  },
+  {
+    "N": 32,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 34,
+    "name": "Deleted cells d=2",
+    "expansions": 10,
+    "cover": {
+      "N": 32,
+      "checked": 31,
+      "nodes": 17,
+      "singleton_leaves": 7,
+      "max_steps": 2,
+      "success": true
+    }
+  },
+  {
+    "N": 32,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 35,
+    "name": "Deleted cells d=3",
+    "expansions": 10,
+    "cover": {
+      "N": 32,
+      "checked": 31,
+      "nodes": 33,
+      "singleton_leaves": 28,
+      "max_steps": 2,
+      "success": true
+    }
+  },
+  {
+    "N": 64,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 36,
+    "name": "Deleted cells d=4",
+    "expansions": 10,
+    "cover": {
+      "N": 64,
+      "checked": 63,
+      "nodes": 64,
+      "singleton_leaves": 63,
+      "max_steps": 4,
+      "success": true
+    }
+  },
+  {
+    "N": 256,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 37,
+    "name": "Deleted cells d=5",
+    "expansions": 10,
+    "cover": {
+      "N": 256,
+      "checked": 255,
+      "nodes": 259,
+      "singleton_leaves": 246,
+      "max_steps": 13,
+      "success": true
+    }
+  },
+  {
+    "N": 512,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 38,
+    "name": "Deleted cells d=6",
+    "expansions": 10,
+    "cover": {
+      "N": 512,
+      "checked": 511,
+      "nodes": 512,
+      "singleton_leaves": 511,
+      "max_steps": 40,
+      "success": true
+    }
+  },
+  {
+    "N": 2048,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 39,
+    "name": "Deleted cells d=7",
+    "expansions": 10,
+    "cover": {
+      "N": 2048,
+      "checked": 2047,
+      "nodes": 2048,
+      "singleton_leaves": 2047,
+      "max_steps": 121,
+      "success": true
+    }
+  },
+  {
+    "N": 4096,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 40,
+    "name": "Deleted cells d=8",
+    "expansions": 10,
+    "cover": {
+      "N": 4096,
+      "checked": 4095,
+      "nodes": 4096,
+      "singleton_leaves": 4095,
+      "max_steps": 364,
+      "success": true
+    }
+  },
+  {
+    "N": 16384,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 41,
+    "name": "Deleted cells d=9",
+    "expansions": 10,
+    "cover": {
+      "N": 16384,
+      "checked": 16383,
+      "nodes": 16384,
+      "singleton_leaves": 16383,
+      "max_steps": 1093,
+      "success": true
+    }
+  },
+  {
+    "N": 32768,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 42,
+    "name": "Deleted cells d=10",
+    "expansions": 10,
+    "cover": {
+      "N": 32768,
+      "checked": 32767,
+      "nodes": 32768,
+      "singleton_leaves": 32767,
+      "max_steps": 3280,
+      "success": true
+    }
+  },
+  {
+    "N": 16,
+    "contractions": 1,
+    "status": "threshold",
+    "id": 43,
+    "name": "Thue-Morse d=2",
+    "expansions": 10,
+    "cover": {
+      "N": 16,
+      "checked": 15,
+      "nodes": 13,
+      "singleton_leaves": 8,
+      "max_steps": 5,
+      "success": true
+    }
+  },
+  {
+    "N": 16,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 44,
+    "name": "Thue-Morse d=3",
+    "expansions": 10,
+    "cover": {
+      "N": 16,
+      "checked": 15,
+      "nodes": 17,
+      "singleton_leaves": 9,
+      "max_steps": 6,
+      "success": true
+    }
+  },
+  {
+    "N": 8,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 45,
+    "name": "Thue-Morse d=4",
+    "expansions": 10,
+    "cover": {
+      "N": 8,
+      "checked": 7,
+      "nodes": 8,
+      "singleton_leaves": 7,
+      "max_steps": 3,
+      "success": true
+    }
+  },
+  {
+    "N": 8,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 46,
+    "name": "Thue-Morse d=5",
+    "expansions": 10,
+    "cover": {
+      "N": 8,
+      "checked": 7,
+      "nodes": 8,
+      "singleton_leaves": 7,
+      "max_steps": 3,
+      "success": true
+    }
+  },
+  {
+    "N": 8,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 47,
+    "name": "Thue-Morse d=6",
+    "expansions": 10,
+    "cover": {
+      "N": 8,
+      "checked": 7,
+      "nodes": 8,
+      "singleton_leaves": 7,
+      "max_steps": 3,
+      "success": true
+    }
+  },
+  {
+    "N": 8,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 48,
+    "name": "Thue-Morse d=7",
+    "expansions": 10,
+    "cover": {
+      "N": 8,
+      "checked": 7,
+      "nodes": 8,
+      "singleton_leaves": 7,
+      "max_steps": 3,
+      "success": true
+    }
+  },
+  {
+    "N": 8,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 49,
+    "name": "Thue-Morse d=8",
+    "expansions": 10,
+    "cover": {
+      "N": 8,
+      "checked": 7,
+      "nodes": 8,
+      "singleton_leaves": 7,
+      "max_steps": 3,
+      "success": true
+    }
+  },
+  {
+    "N": 8,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 50,
+    "name": "Thue-Morse d=9",
+    "expansions": 10,
+    "cover": {
+      "N": 8,
+      "checked": 7,
+      "nodes": 8,
+      "singleton_leaves": 7,
+      "max_steps": 3,
+      "success": true
+    }
+  },
+  {
+    "N": 8,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 51,
+    "name": "Thue-Morse d=10",
+    "expansions": 10,
+    "cover": {
+      "N": 8,
+      "checked": 7,
+      "nodes": 8,
+      "singleton_leaves": 7,
+      "max_steps": 3,
+      "success": true
+    }
+  },
+  {
+    "N": 64,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 52,
+    "name": "Bedford-McMullen carpet",
+    "expansions": 10,
+    "cover": {
+      "N": 64,
+      "checked": 63,
+      "nodes": 55,
+      "singleton_leaves": 30,
+      "max_steps": 13,
+      "success": true
+    }
+  },
+  {
+    "N": 512,
+    "contractions": 3,
+    "status": "threshold",
+    "id": 53,
+    "name": "Pascal cells modulo 3",
+    "expansions": 10,
+    "cover": {
+      "N": 512,
+      "checked": 511,
+      "nodes": 293,
+      "singleton_leaves": 229,
+      "max_steps": 15,
+      "success": true
+    }
+  },
+  {
+    "N": 16,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 54,
+    "name": "Fibonacci-word curve",
+    "expansions": 10,
+    "cover": {
+      "N": 16,
+      "checked": 15,
+      "nodes": 16,
+      "singleton_leaves": 13,
+      "max_steps": 2,
+      "success": true
+    }
+  },
+  {
+    "N": 32,
+    "contractions": 0,
+    "status": "threshold",
+    "id": 55,
+    "name": "Paperfolding dragon",
+    "expansions": 10,
+    "cover": {
+      "N": 32,
+      "checked": 31,
+      "nodes": 36,
+      "singleton_leaves": 20,
+      "max_steps": 3,
+      "success": true
+    }
+  },
+  {
+    "N": 128,
+    "contractions": 11,
+    "status": "threshold",
+    "id": 56,
+    "name": "Vicsek cross adjacency",
+    "expansions": 10,
+    "cover": {
+      "N": 128,
+      "checked": 127,
+      "nodes": 38,
+      "singleton_leaves": 26,
+      "max_steps": 14,
+      "success": true
+    }
+  },
+  {
+    "N": 2048,
+    "contractions": 3,
+    "status": "threshold",
+    "id": 57,
+    "name": "Rauzy substitution",
+    "expansions": 10,
+    "cover": {
+      "N": 2048,
+      "checked": 2047,
+      "nodes": 254,
+      "singleton_leaves": 162,
+      "max_steps": 10,
+      "success": true
+    }
+  },
+  {
+    "N": 128,
+    "contractions": 3,
+    "status": "threshold",
+    "id": 58,
+    "name": "Sierpinski tetrahedron omitted-corner weights",
+    "expansions": 10,
+    "cover": {
+      "N": 128,
+      "checked": 127,
+      "nodes": 76,
+      "singleton_leaves": 35,
+      "max_steps": 9,
+      "success": true
+    }
+  },
+  {
+    "N": 1024,
+    "contractions": 2,
+    "status": "threshold",
+    "id": 59,
+    "name": "Koch turns at two scales",
+    "expansions": 10,
+    "cover": {
+      "N": 1024,
+      "checked": 1023,
+      "nodes": 205,
+      "singleton_leaves": 108,
+      "max_steps": 8,
+      "success": true
+    }
+  },
+  {
+    "N": 32,
+    "contractions": 5,
+    "status": "threshold",
+    "id": "0-shortcut",
+    "name": "Classical Collatz (shortcut)",
+    "expansions": 10,
+    "cover": {
+      "N": 32,
+      "checked": 31,
+      "nodes": 18,
+      "singleton_leaves": 7,
+      "max_steps": 59,
+      "success": true
+    }
+  }
+]

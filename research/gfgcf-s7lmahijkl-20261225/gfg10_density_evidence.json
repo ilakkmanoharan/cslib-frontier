@@ -1,0 +1,793 @@
+{
+  "systems": 60,
+  "finite_exact_states": 57,
+  "certified_density_decay": 60,
+  "rows": [
+    {
+      "id": 0,
+      "name": "Classical Collatz (ordinary)",
+      "states": 2,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 7,
+        "scale": 10000000,
+        "upper_numerator": 9970433,
+        "initial_upper_numerator": 9970433
+      }
+    },
+    {
+      "id": 1,
+      "name": "Ternary seven-cycle",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 9622505,
+        "initial_upper_numerator": 9622505
+      }
+    },
+    {
+      "id": 2,
+      "name": "Sierpi\u0144ski triangle",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 7698004,
+        "initial_upper_numerator": 7698004
+      }
+    },
+    {
+      "id": 3,
+      "name": "Koch curve",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 8602275,
+        "initial_upper_numerator": 8602275
+      }
+    },
+    {
+      "id": 4,
+      "name": "Cantor dust",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 8090170,
+        "initial_upper_numerator": 8090170
+      }
+    },
+    {
+      "id": 5,
+      "name": "Vicsek fractal",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 9368391,
+        "initial_upper_numerator": 9368391
+      }
+    },
+    {
+      "id": 6,
+      "name": "Hexaflake",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 7896089,
+        "initial_upper_numerator": 7896089
+      }
+    },
+    {
+      "id": 7,
+      "name": "Sierpi\u0144ski carpet",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 6859295,
+        "initial_upper_numerator": 6859295
+      }
+    },
+    {
+      "id": 8,
+      "name": "Three-of-four Cantor product",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 8176366,
+        "initial_upper_numerator": 8176366
+      }
+    },
+    {
+      "id": 9,
+      "name": "Pentaflake",
+      "states": 5,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 7782415,
+        "initial_upper_numerator": 7782415
+      }
+    },
+    {
+      "id": 10,
+      "name": "Gosper curve",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 7468754,
+        "initial_upper_numerator": 7468754
+      }
+    },
+    {
+      "id": 11,
+      "name": "Menger sponge",
+      "states": 2,
+      "ignored_primes": [
+        2
+      ],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 8727378,
+        "initial_upper_numerator": 8727378
+      }
+    },
+    {
+      "id": 12,
+      "name": "Terdragon",
+      "states": 2,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 9106837,
+        "initial_upper_numerator": 9106837
+      }
+    },
+    {
+      "id": 13,
+      "name": "Hilbert curve",
+      "states": 2,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 9045085,
+        "initial_upper_numerator": 9045085
+      }
+    },
+    {
+      "id": 14,
+      "name": "Sierpi\u0144ski pentagon",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 7570523,
+        "initial_upper_numerator": 7570523
+      }
+    },
+    {
+      "id": 15,
+      "name": "Sierpi\u0144ski hexagon",
+      "states": 2,
+      "ignored_primes": [
+        2
+      ],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 14,
+        "scale": 10000000,
+        "upper_numerator": 9986186,
+        "initial_upper_numerator": 9986186
+      }
+    },
+    {
+      "id": 16,
+      "name": "Minkowski sausage",
+      "states": 4,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 6561808,
+        "initial_upper_numerator": 6561808
+      }
+    },
+    {
+      "id": 17,
+      "name": "Two-by-five Cantor product",
+      "states": 2,
+      "ignored_primes": [
+        2
+      ],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 2,
+        "scale": 10000000,
+        "upper_numerator": 8249643,
+        "initial_upper_numerator": 6068391
+      }
+    },
+    {
+      "id": 18,
+      "name": "Three-by-four Cantor product",
+      "states": 7,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 7550906,
+        "initial_upper_numerator": 6499562
+      }
+    },
+    {
+      "id": 19,
+      "name": "Four-by-five Cantor product",
+      "states": 11,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 2,
+        "scale": 10000000,
+        "upper_numerator": 6926956,
+        "initial_upper_numerator": 4492787
+      }
+    },
+    {
+      "id": 20,
+      "name": "Eleven-of-thirteen Cantor set",
+      "states": 3,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 9045341,
+        "initial_upper_numerator": 6886913
+      }
+    },
+    {
+      "id": 21,
+      "name": "Thirteen-of-fifteen Cantor set",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 5913013,
+        "initial_upper_numerator": 5913013
+      }
+    },
+    {
+      "id": 22,
+      "name": "Three-by-five Cantor product",
+      "states": 7,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 8478831,
+        "initial_upper_numerator": 6751690
+      }
+    },
+    {
+      "id": 23,
+      "name": "Four-by-four Cantor product",
+      "states": 4,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 6845133,
+        "initial_upper_numerator": 5987172
+      }
+    },
+    {
+      "id": 24,
+      "name": "Quadratic Koch",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 7863819,
+        "initial_upper_numerator": 7863819
+      }
+    },
+    {
+      "id": 25,
+      "name": "Revised Peano",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 7287835,
+        "initial_upper_numerator": 7287835
+      }
+    },
+    {
+      "id": 26,
+      "name": "Revised Sierpi\u0144ski arrowhead",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 7698004,
+        "initial_upper_numerator": 7698004
+      }
+    },
+    {
+      "id": 27,
+      "name": "17-of-35 Cantor",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 6492928,
+        "initial_upper_numerator": 6492928
+      }
+    },
+    {
+      "id": 28,
+      "name": "19-of-39 Cantor",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 5621786,
+        "initial_upper_numerator": 5621786
+      }
+    },
+    {
+      "id": 29,
+      "name": "23-of-47 Cantor",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 6671798,
+        "initial_upper_numerator": 6671798
+      }
+    },
+    {
+      "id": 30,
+      "name": "Hilbert octant",
+      "states": 2,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 9267767,
+        "initial_upper_numerator": 9267767
+      }
+    },
+    {
+      "id": 31,
+      "name": "Vicsek corners and center",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 7337552,
+        "initial_upper_numerator": 7337552
+      }
+    },
+    {
+      "id": 32,
+      "name": "Ternary Cantor endpoints",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 9622505,
+        "initial_upper_numerator": 9622505
+      }
+    },
+    {
+      "id": 33,
+      "name": "Binary Sierpinski triangle",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 6545085,
+        "initial_upper_numerator": 6545085
+      }
+    },
+    {
+      "id": 34,
+      "name": "Deleted cells d=2",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 4134178,
+        "initial_upper_numerator": 4134178
+      }
+    },
+    {
+      "id": 35,
+      "name": "Deleted cells d=3",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 4065724,
+        "initial_upper_numerator": 4065724
+      }
+    },
+    {
+      "id": 36,
+      "name": "Deleted cells d=4",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 4757583,
+        "initial_upper_numerator": 4757583
+      }
+    },
+    {
+      "id": 37,
+      "name": "Deleted cells d=5",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 5697700,
+        "initial_upper_numerator": 5697700
+      }
+    },
+    {
+      "id": 38,
+      "name": "Deleted cells d=6",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 6622851,
+        "initial_upper_numerator": 6622851
+      }
+    },
+    {
+      "id": 39,
+      "name": "Deleted cells d=7",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 7424258,
+        "initial_upper_numerator": 7424258
+      }
+    },
+    {
+      "id": 40,
+      "name": "Deleted cells d=8",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 8073778,
+        "initial_upper_numerator": 8073778
+      }
+    },
+    {
+      "id": 41,
+      "name": "Deleted cells d=9",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 8579740,
+        "initial_upper_numerator": 8579740
+      }
+    },
+    {
+      "id": 42,
+      "name": "Deleted cells d=10",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 8963867,
+        "initial_upper_numerator": 8963867
+      }
+    },
+    {
+      "id": 43,
+      "name": "Thue-Morse d=2",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 8090170,
+        "initial_upper_numerator": 8090170
+      }
+    },
+    {
+      "id": 44,
+      "name": "Thue-Morse d=3",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 7071068,
+        "initial_upper_numerator": 7071068
+      }
+    },
+    {
+      "id": 45,
+      "name": "Thue-Morse d=4",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 6403883,
+        "initial_upper_numerator": 6403883
+      }
+    },
+    {
+      "id": 46,
+      "name": "Thue-Morse d=5",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 5961408,
+        "initial_upper_numerator": 5961408
+      }
+    },
+    {
+      "id": 47,
+      "name": "Thue-Morse d=6",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 5663912,
+        "initial_upper_numerator": 5663912
+      }
+    },
+    {
+      "id": 48,
+      "name": "Thue-Morse d=7",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 5461436,
+        "initial_upper_numerator": 5461436
+      }
+    },
+    {
+      "id": 49,
+      "name": "Thue-Morse d=8",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 5322257,
+        "initial_upper_numerator": 5322257
+      }
+    },
+    {
+      "id": 50,
+      "name": "Thue-Morse d=9",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 5225852,
+        "initial_upper_numerator": 5225852
+      }
+    },
+    {
+      "id": 51,
+      "name": "Thue-Morse d=10",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 5158691,
+        "initial_upper_numerator": 5158691
+      }
+    },
+    {
+      "id": 52,
+      "name": "Bedford-McMullen carpet",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 8561651,
+        "initial_upper_numerator": 8561651
+      }
+    },
+    {
+      "id": 53,
+      "name": "Pascal cells modulo 3",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 8581589,
+        "initial_upper_numerator": 8581589
+      }
+    },
+    {
+      "id": 54,
+      "name": "Fibonacci-word curve",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 5698113,
+        "initial_upper_numerator": 5698113
+      }
+    },
+    {
+      "id": 55,
+      "name": "Paperfolding dragon",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 6403883,
+        "initial_upper_numerator": 6403883
+      }
+    },
+    {
+      "id": 56,
+      "name": "Vicsek cross adjacency",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 8880056,
+        "initial_upper_numerator": 8880056
+      }
+    },
+    {
+      "id": 57,
+      "name": "Rauzy substitution",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 7305426,
+        "initial_upper_numerator": 7305426
+      }
+    },
+    {
+      "id": 58,
+      "name": "Sierpinski tetrahedron omitted-corner weights",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 7567416,
+        "initial_upper_numerator": 7567416
+      }
+    },
+    {
+      "id": 59,
+      "name": "Koch turns at two scales",
+      "states": 1,
+      "ignored_primes": [],
+      "certificate": {
+        "root_denominator": 2,
+        "block_steps": 1,
+        "scale": 10000000,
+        "upper_numerator": 5193280,
+        "initial_upper_numerator": 5193280
+      }
+    }
+  ]
+}

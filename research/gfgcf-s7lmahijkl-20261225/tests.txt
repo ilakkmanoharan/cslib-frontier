@@ -1,0 +1,11 @@
+test_all_graphs (test_kl.TestKL.test_all_graphs) ... ok
+test_countermodel (test_kl.TestKL.test_countermodel) ... ok
+test_cover_vs_direct (test_kl.TestKL.test_cover_vs_direct) ... ok
+test_exact_thresholds (test_kl.TestKL.test_exact_thresholds) ... ok
+test_menger (test_kl.TestKL.test_menger) ... ok
+test_two_by_five (test_kl.TestKL.test_two_by_five) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.353s
+
+OK
