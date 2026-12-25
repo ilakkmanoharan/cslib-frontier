@@ -1,0 +1,949 @@
+{
+  "internal_shortcut": {
+    "minimum_floor": 10000000001,
+    "period_cap": 1000000,
+    "candidate_pairs": 11,
+    "first": {
+      "p": 301994,
+      "o": 190537,
+      "first_excluded_prefix": 301993
+    }
+  },
+  "external_shortcut": [
+    {
+      "minimum_floor": 2361183241434822606848,
+      "period_cap": 1000000000000,
+      "candidate_pairs": 42,
+      "first": {
+        "p": 114208327604,
+        "o": 72057431991,
+        "first_excluded_prefix": 114208327603
+      }
+    },
+    {
+      "minimum_floor": 2361183241434822606848,
+      "period_cap": 1000000000000000,
+      "candidate_pairs": 40537377,
+      "first": {
+        "p": 114208327604,
+        "o": 72057431991,
+        "first_excluded_prefix": 114208327603
+      }
+    },
+    {
+      "minimum_floor": 2361183241434822606848,
+      "period_cap": 1000000000000000000,
+      "candidate_pairs": 40537374148460,
+      "first": {
+        "p": 114208327604,
+        "o": 72057431991,
+        "first_excluded_prefix": 114208327603
+      }
+    }
+  ],
+  "odd_run_pressure": [
+    {
+      "minimum_floor": 2361183241434822606848,
+      "period_cap": 100000000000000000000,
+      "odd_run_cap": 1,
+      "candidate_pairs": 0,
+      "first": null
+    },
+    {
+      "minimum_floor": 2361183241434822606848,
+      "period_cap": 100000000000000000000,
+      "odd_run_cap": 10,
+      "candidate_pairs": 0,
+      "first": null
+    },
+    {
+      "minimum_floor": 2361183241434822606848,
+      "period_cap": 100000000000000000000,
+      "odd_run_cap": 91,
+      "candidate_pairs": 4,
+      "first": {
+        "p": 7354673373747273033,
+        "o": 4640282259296926456,
+        "first_excluded_prefix": 7354673373747273032
+      }
+    },
+    {
+      "minimum_floor": 2361183241434822606848,
+      "period_cap": 100000000000000000000,
+      "odd_run_cap": 1000,
+      "candidate_pairs": 39,
+      "first": {
+        "p": 630118245525664765,
+        "o": 397560349370386783,
+        "first_excluded_prefix": 630118245525664764
+      }
+    },
+    {
+      "minimum_floor": 2361183241434822606848,
+      "period_cap": 100000000000000000000,
+      "odd_run_cap": 1000000,
+      "candidate_pairs": 38549,
+      "first": {
+        "p": 7581991381868353,
+        "o": 4783703954143114,
+        "first_excluded_prefix": 7581991381868352
+      }
+    }
+  ],
+  "two_slope_catalogue": [
+    {
+      "id": 0,
+      "name": "Classical Collatz (ordinary)",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 3598443950361197,
+      "first": {
+        "p": 28295,
+        "o": 10946,
+        "first_excluded_prefix": 28294
+      }
+    },
+    {
+      "id": 1,
+      "name": "Ternary seven-cycle",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 57165424530921806,
+      "first": {
+        "p": 665,
+        "o": 527,
+        "first_excluded_prefix": 664
+      }
+    },
+    {
+      "id": 2,
+      "name": "Sierpi\u0144ski triangle",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 74629636042641495,
+      "first": {
+        "p": 665,
+        "o": 527,
+        "first_excluded_prefix": 664
+      }
+    },
+    {
+      "id": 4,
+      "name": "Cantor dust",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 98519862660347814,
+      "first": {
+        "p": 1493,
+        "o": 1286,
+        "first_excluded_prefix": 1492
+      }
+    },
+    {
+      "id": 26,
+      "name": "Revised Sierpi\u0144ski arrowhead",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 166845439470992787,
+      "first": {
+        "p": 665,
+        "o": 527,
+        "first_excluded_prefix": 664
+      }
+    },
+    {
+      "id": 31,
+      "name": "Vicsek corners and center",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 36576219813909400,
+      "first": {
+        "p": 5551,
+        "o": 5297,
+        "first_excluded_prefix": 5550
+      }
+    },
+    {
+      "id": 32,
+      "name": "Ternary Cantor endpoints",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 19620109892084451,
+      "first": {
+        "p": 31867,
+        "o": 25254,
+        "first_excluded_prefix": 31866
+      }
+    },
+    {
+      "id": 33,
+      "name": "Binary Sierpinski triangle",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 16120160267519353,
+      "first": {
+        "p": 5395,
+        "o": 4647,
+        "first_excluded_prefix": 5394
+      }
+    },
+    {
+      "id": 34,
+      "name": "Deleted cells d=2",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 14224602457559300,
+      "first": {
+        "p": 7802,
+        "o": 7445,
+        "first_excluded_prefix": 7801
+      }
+    },
+    {
+      "id": 35,
+      "name": "Deleted cells d=3",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 14313971123596827,
+      "first": {
+        "p": 22265,
+        "o": 22022,
+        "first_excluded_prefix": 22264
+      }
+    },
+    {
+      "id": 36,
+      "name": "Deleted cells d=4",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 11888128264320311,
+      "first": {
+        "p": 2514,
+        "o": 2507,
+        "first_excluded_prefix": 2513
+      }
+    },
+    {
+      "id": 37,
+      "name": "Deleted cells d=5",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 9724756284179926,
+      "first": {
+        "p": 12047,
+        "o": 12038,
+        "first_excluded_prefix": 12046
+      }
+    },
+    {
+      "id": 38,
+      "name": "Deleted cells d=6",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 8104252945668203,
+      "first": {
+        "p": 9619,
+        "o": 9617,
+        "first_excluded_prefix": 9618
+      }
+    },
+    {
+      "id": 39,
+      "name": "Deleted cells d=7",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 6908605466869290,
+      "first": {
+        "p": 16820,
+        "o": 16819,
+        "first_excluded_prefix": 16819
+      }
+    },
+    {
+      "id": 40,
+      "name": "Deleted cells d=8",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 6008354449239474,
+      "first": {
+        "p": 57630,
+        "o": 57629,
+        "first_excluded_prefix": 57629
+      }
+    },
+    {
+      "id": 41,
+      "name": "Deleted cells d=9",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 5312027342447069,
+      "first": {
+        "p": 194221,
+        "o": 194220,
+        "first_excluded_prefix": 194220
+      }
+    },
+    {
+      "id": 42,
+      "name": "Deleted cells d=10",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 4759820448527096,
+      "first": {
+        "p": 644745,
+        "o": 644744,
+        "first_excluded_prefix": 644744
+      }
+    },
+    {
+      "id": 43,
+      "name": "Thue-Morse d=2",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 17132488309049825,
+      "first": {
+        "p": 5395,
+        "o": 4647,
+        "first_excluded_prefix": 5394
+      }
+    },
+    {
+      "id": 44,
+      "name": "Thue-Morse d=3",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 17512729382551632,
+      "first": {
+        "p": 5783,
+        "o": 5473,
+        "first_excluded_prefix": 5782
+      }
+    },
+    {
+      "id": 45,
+      "name": "Thue-Morse d=4",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 15545213930206726,
+      "first": {
+        "p": 8599,
+        "o": 8415,
+        "first_excluded_prefix": 8598
+      }
+    },
+    {
+      "id": 46,
+      "name": "Thue-Morse d=5",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 13429145217998545,
+      "first": {
+        "p": 5795,
+        "o": 5744,
+        "first_excluded_prefix": 5794
+      }
+    },
+    {
+      "id": 47,
+      "name": "Thue-Morse d=6",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 11608540257684259,
+      "first": {
+        "p": 7808,
+        "o": 7779,
+        "first_excluded_prefix": 7807
+      }
+    },
+    {
+      "id": 48,
+      "name": "Thue-Morse d=7",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 10128820202806503,
+      "first": {
+        "p": 13114,
+        "o": 13093,
+        "first_excluded_prefix": 13113
+      }
+    },
+    {
+      "id": 49,
+      "name": "Thue-Morse d=8",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 8940362491347365,
+      "first": {
+        "p": 4270,
+        "o": 4267,
+        "first_excluded_prefix": 4269
+      }
+    },
+    {
+      "id": 50,
+      "name": "Thue-Morse d=9",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 7981222918185564,
+      "first": {
+        "p": 3198,
+        "o": 3197,
+        "first_excluded_prefix": 3197
+      }
+    },
+    {
+      "id": 51,
+      "name": "Thue-Morse d=10",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 7198384744653538,
+      "first": {
+        "p": 7102,
+        "o": 7101,
+        "first_excluded_prefix": 7101
+      }
+    },
+    {
+      "id": 52,
+      "name": "Bedford-McMullen carpet",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 17917332947592043,
+      "first": {
+        "p": 7006,
+        "o": 6451,
+        "first_excluded_prefix": 7005
+      }
+    },
+    {
+      "id": 54,
+      "name": "Fibonacci-word curve",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 16233716838378415,
+      "first": {
+        "p": 11716,
+        "o": 11387,
+        "first_excluded_prefix": 11715
+      }
+    },
+    {
+      "id": 55,
+      "name": "Paperfolding dragon",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 18188593919332330,
+      "first": {
+        "p": 8599,
+        "o": 8415,
+        "first_excluded_prefix": 8598
+      }
+    },
+    {
+      "id": 56,
+      "name": "Vicsek cross adjacency",
+      "period_cap": 1000000000000,
+      "minimum_floor": 10000001,
+      "candidate_pairs": 38792786128618973,
+      "first": {
+        "p": 3583,
+        "o": 1666,
+        "first_excluded_prefix": 3582
+      }
+    }
+  ],
+  "bridge_checks": [
+    {
+      "id": 0,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 166,
+      "negative_gain": 346,
+      "shift_checks": 512
+    },
+    {
+      "id": 1,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 124,
+      "negative_gain": 388,
+      "shift_checks": 512
+    },
+    {
+      "id": 2,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 18,
+      "negative_gain": 494,
+      "shift_checks": 512
+    },
+    {
+      "id": 3,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 49,
+      "negative_gain": 463,
+      "shift_checks": 512
+    },
+    {
+      "id": 4,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 32,
+      "negative_gain": 480,
+      "shift_checks": 512
+    },
+    {
+      "id": 5,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 58,
+      "negative_gain": 454,
+      "shift_checks": 512
+    },
+    {
+      "id": 6,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 44,
+      "negative_gain": 468,
+      "shift_checks": 512
+    },
+    {
+      "id": 7,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 13,
+      "negative_gain": 499,
+      "shift_checks": 512
+    },
+    {
+      "id": 8,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 45,
+      "negative_gain": 467,
+      "shift_checks": 512
+    },
+    {
+      "id": 9,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 15,
+      "negative_gain": 497,
+      "shift_checks": 512
+    },
+    {
+      "id": 10,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 29,
+      "negative_gain": 483,
+      "shift_checks": 512
+    },
+    {
+      "id": 11,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 20,
+      "negative_gain": 492,
+      "shift_checks": 512
+    },
+    {
+      "id": 12,
+      "checks": 512,
+      "neutral": 11,
+      "positive_gain": 25,
+      "negative_gain": 476,
+      "shift_checks": 512
+    },
+    {
+      "id": 13,
+      "checks": 512,
+      "neutral": 16,
+      "positive_gain": 15,
+      "negative_gain": 481,
+      "shift_checks": 512
+    },
+    {
+      "id": 14,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 18,
+      "negative_gain": 494,
+      "shift_checks": 512
+    },
+    {
+      "id": 15,
+      "checks": 512,
+      "neutral": 6,
+      "positive_gain": 13,
+      "negative_gain": 493,
+      "shift_checks": 512
+    },
+    {
+      "id": 16,
+      "checks": 512,
+      "neutral": 4,
+      "positive_gain": 5,
+      "negative_gain": 503,
+      "shift_checks": 512
+    },
+    {
+      "id": 17,
+      "checks": 512,
+      "neutral": 3,
+      "positive_gain": 13,
+      "negative_gain": 496,
+      "shift_checks": 512
+    },
+    {
+      "id": 18,
+      "checks": 512,
+      "neutral": 3,
+      "positive_gain": 3,
+      "negative_gain": 506,
+      "shift_checks": 512
+    },
+    {
+      "id": 19,
+      "checks": 512,
+      "neutral": 2,
+      "positive_gain": 4,
+      "negative_gain": 506,
+      "shift_checks": 512
+    },
+    {
+      "id": 20,
+      "checks": 512,
+      "neutral": 5,
+      "positive_gain": 4,
+      "negative_gain": 503,
+      "shift_checks": 512
+    },
+    {
+      "id": 21,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 2,
+      "negative_gain": 510,
+      "shift_checks": 512
+    },
+    {
+      "id": 22,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 3,
+      "negative_gain": 509,
+      "shift_checks": 512
+    },
+    {
+      "id": 23,
+      "checks": 512,
+      "neutral": 2,
+      "positive_gain": 3,
+      "negative_gain": 507,
+      "shift_checks": 512
+    },
+    {
+      "id": 24,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 12,
+      "negative_gain": 500,
+      "shift_checks": 512
+    },
+    {
+      "id": 25,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 3,
+      "negative_gain": 509,
+      "shift_checks": 512
+    },
+    {
+      "id": 26,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 21,
+      "negative_gain": 491,
+      "shift_checks": 512
+    },
+    {
+      "id": 27,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 0,
+      "negative_gain": 512,
+      "shift_checks": 512
+    },
+    {
+      "id": 28,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 1,
+      "negative_gain": 511,
+      "shift_checks": 512
+    },
+    {
+      "id": 29,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 3,
+      "negative_gain": 509,
+      "shift_checks": 512
+    },
+    {
+      "id": 30,
+      "checks": 512,
+      "neutral": 24,
+      "positive_gain": 7,
+      "negative_gain": 481,
+      "shift_checks": 512
+    },
+    {
+      "id": 31,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 39,
+      "negative_gain": 473,
+      "shift_checks": 512
+    },
+    {
+      "id": 32,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 125,
+      "negative_gain": 387,
+      "shift_checks": 512
+    },
+    {
+      "id": 33,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 10,
+      "negative_gain": 502,
+      "shift_checks": 512
+    },
+    {
+      "id": 34,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 4,
+      "negative_gain": 508,
+      "shift_checks": 512
+    },
+    {
+      "id": 35,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 13,
+      "negative_gain": 499,
+      "shift_checks": 512
+    },
+    {
+      "id": 36,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 22,
+      "negative_gain": 490,
+      "shift_checks": 512
+    },
+    {
+      "id": 37,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 29,
+      "negative_gain": 483,
+      "shift_checks": 512
+    },
+    {
+      "id": 38,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 64,
+      "negative_gain": 448,
+      "shift_checks": 512
+    },
+    {
+      "id": 39,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 64,
+      "negative_gain": 448,
+      "shift_checks": 512
+    },
+    {
+      "id": 40,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 79,
+      "negative_gain": 433,
+      "shift_checks": 512
+    },
+    {
+      "id": 41,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 181,
+      "negative_gain": 331,
+      "shift_checks": 512
+    },
+    {
+      "id": 42,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 240,
+      "negative_gain": 272,
+      "shift_checks": 512
+    },
+    {
+      "id": 43,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 36,
+      "negative_gain": 476,
+      "shift_checks": 512
+    },
+    {
+      "id": 44,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 24,
+      "negative_gain": 488,
+      "shift_checks": 512
+    },
+    {
+      "id": 45,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 29,
+      "negative_gain": 483,
+      "shift_checks": 512
+    },
+    {
+      "id": 46,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 28,
+      "negative_gain": 484,
+      "shift_checks": 512
+    },
+    {
+      "id": 47,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 27,
+      "negative_gain": 485,
+      "shift_checks": 512
+    },
+    {
+      "id": 48,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 29,
+      "negative_gain": 483,
+      "shift_checks": 512
+    },
+    {
+      "id": 49,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 40,
+      "negative_gain": 472,
+      "shift_checks": 512
+    },
+    {
+      "id": 50,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 27,
+      "negative_gain": 485,
+      "shift_checks": 512
+    },
+    {
+      "id": 51,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 19,
+      "negative_gain": 493,
+      "shift_checks": 512
+    },
+    {
+      "id": 52,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 78,
+      "negative_gain": 434,
+      "shift_checks": 512
+    },
+    {
+      "id": 53,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 75,
+      "negative_gain": 437,
+      "shift_checks": 512
+    },
+    {
+      "id": 54,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 18,
+      "negative_gain": 494,
+      "shift_checks": 512
+    },
+    {
+      "id": 55,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 30,
+      "negative_gain": 482,
+      "shift_checks": 512
+    },
+    {
+      "id": 56,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 30,
+      "negative_gain": 482,
+      "shift_checks": 512
+    },
+    {
+      "id": 57,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 27,
+      "negative_gain": 485,
+      "shift_checks": 512
+    },
+    {
+      "id": 58,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 37,
+      "negative_gain": 475,
+      "shift_checks": 512
+    },
+    {
+      "id": 59,
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 18,
+      "negative_gain": 494,
+      "shift_checks": 512
+    },
+    {
+      "id": "0-shortcut",
+      "checks": 512,
+      "neutral": 0,
+      "positive_gain": 100,
+      "negative_gain": 412,
+      "shift_checks": 512
+    }
+  ],
+  "budget_audit": {
+    "cases": 4096,
+    "cases_with_good_bridges": 3837
+  }
+}
