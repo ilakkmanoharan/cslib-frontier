@@ -1,0 +1,32 @@
+{
+  "precision_digits": 60,
+  "seed": 3401,
+  "status": "PASS",
+  "scope": "synthetic mathematical checks only",
+  "checks": {
+    "optical_root": {
+      "cases": 60,
+      "min_discriminant": "0.25",
+      "max_abs_eikonal_residual": "1.9446922743316067834825200168062888251844538027253647290941e-62"
+    },
+    "translated_cone": {
+      "cases": 100,
+      "max_scaled_tail_ratio": "0.499998951488653295404129611341142903468718952806688366936082"
+    },
+    "phase_gap": {
+      "cases": 160,
+      "min_same_sign_gap": "0.149127666997694161135959660070831883800784381509897357209679",
+      "max_identity_residual": "4.23165038894557636085796355657048448360137147473039365050876e-59"
+    },
+    "jacobi": {
+      "cases": 24,
+      "model": "diagonal analytic Jacobi screen; K upper bound a/(1-a)"
+    },
+    "normal_form": {
+      "cases": 12
+    },
+    "retiming_quotient": {
+      "cases": 30
+    }
+  }
+}
