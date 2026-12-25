@@ -5,5 +5,5 @@
 - K-L3: exact joint seed congruences and interval intersection; explicit Menger and two-by-five forbidden triples. No universal infinite chain exclusion.
 - K-L4: open. Positive-density recurrence along actual infinite future records remains unexcluded.
 - K-L5: exact all-period exclusions for nine and ten expanding steps for all 61 clocks. Eleven or more remain open.
-- K-L6: real-log analytic Lean source; see actual kernel-verification record. The arithmetic derivation of the converse quantitative tradeoff remains ordinary mathematics.
+- K-L6: real-log analytic Lean transfer kernel-verified in CI, conditional on the stated bounded-gap tradeoff; see verification record. The arithmetic derivation of the converse quantitative tradeoff remains ordinary mathematics.
 - Next objective K-L-M: Sublogarithmic Persistent-Survivor Cardinality Conjecture. Prove H(X)=o(log X) for the infinite survivor set, or a weaker bound specifically on productive-record anchors. A reverse productive-preimage amplification argument is a possible route: each smaller predecessor with an entire connecting segment above its own seed inherits survivorhood from a true survivor. Quantify the number of distinct such predecessors and compare it with certified finite-window sparsity. Do not assume uniform backward branch availability.
