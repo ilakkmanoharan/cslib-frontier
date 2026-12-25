@@ -116,3 +116,13 @@ D5E preprint: https://sci-layer.vercel.app/articles/gfgcf-uniform-cycle-pressure
 - [x] Standing research sync rule included. Canonical source: https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/40 .
 
 - [x] Published Zenodo, SciLayer, and CCChallenge entries; see RFG_VERIFICATION_RECEIPT.md.
+
+## R-F-H / R-G-C run height and cyclic fixed points (2026-12-25 CT)
+- [x] R-F-H1: exact constant-residue run linearization and finite denominator / height / duration bound for 90,996 branches across 60 systems + shortcut clock.
+- [x] R-F-H2: logarithmic lower bound on run complexity of close positive-pressure record bridges, conditional on prior certified premises.
+- [x] R-G-C1: effective cycle period cap for prescribed odd-run count; cited Barina cutoff and exact lattice strip exclude all periods for <=35 runs via this method (weaker than published Hercher 91).
+- [x] R-G-C2/C3: exact constructive cylinder return criterion including neutral/infeasible words, shortcut integrality and redundancy of rotated integrality. 39,040 translated cylinder checks, 35,314 run checks, 1,048,574 binary words, five local regression tests passed.
+- [ ] Nine discrete Lean declarations passed canonical proof job (run 51851911503); ; full analytical formalization OPEN.
+- [ ] R-F-H3 unrestricted record excursion height/gap exclusion OPEN; R-G-C4 unrestricted competing-cycle fixed point exclusion OPEN. No complete Collatz or catalogue convergence proof.
+
+Canonical code: https://github.com/ilakkmanoharan/FractalDynamicsAtlas/commit/ec341ac301d2c66b93cd98423c545cc4542f7534
