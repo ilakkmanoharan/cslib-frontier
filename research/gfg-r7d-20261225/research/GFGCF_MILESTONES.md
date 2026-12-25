@@ -111,6 +111,8 @@ D5E preprint: https://sci-layer.vercel.app/articles/gfgcf-uniform-cycle-pressure
 - [x] R-F2 exact displacement translation and shortcut return constraints.
 - [x] R-G1/R-G2 exact lattice strips, finite cycle exclusions; independent 10B and external published 2^71 floor clearly distinguished.
 - [x] Eight Python regressions, 31,232 word/translation checks, 4,096 rational budget cases.
-- [ ] Eight discrete Lean declarations: CI pending. Full analytical and floor-sum formalization OPEN.
+- [x] Eight discrete Lean declarations verified, standard axioms only; 85 combined tests and previous 10B replay passed. CI: https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51832738399 . Full analytical and floor-sum formalization OPEN.
 - [ ] Universal R-F gap upper bound and unrestricted R-G cycles OPEN.
 - [x] Standing research sync rule included. Canonical source: https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/40 .
+
+- [x] Published Zenodo, SciLayer, and CCChallenge entries; see RFG_VERIFICATION_RECEIPT.md.
