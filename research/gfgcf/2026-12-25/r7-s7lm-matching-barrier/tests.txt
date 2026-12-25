@@ -1,0 +1,13 @@
+test_catalogue_report (test_matching_barrier.MatchingBarrierTests.test_catalogue_report) ... ok
+test_exact_denominator_gap (test_matching_barrier.MatchingBarrierTests.test_exact_denominator_gap) ... ok
+test_invalid (test_matching_barrier.MatchingBarrierTests.test_invalid) ... ok
+test_neutral (test_matching_barrier.MatchingBarrierTests.test_neutral) ... ok
+test_nonunit (test_matching_barrier.MatchingBarrierTests.test_nonunit) ... ok
+test_normalization (test_matching_barrier.MatchingBarrierTests.test_normalization) ... ok
+test_overlap (test_matching_barrier.MatchingBarrierTests.test_overlap) ... ok
+test_signed_offset (test_matching_barrier.MatchingBarrierTests.test_signed_offset) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.222s
+
+OK
