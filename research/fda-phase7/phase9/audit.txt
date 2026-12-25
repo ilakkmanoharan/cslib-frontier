@@ -1,0 +1,1 @@
+Thresholds, all exact frontier witnesses, hierarchy nesting, 8 shared Python depth levels, independent full depth-eight GMP replay, seven-bit check: PASS
