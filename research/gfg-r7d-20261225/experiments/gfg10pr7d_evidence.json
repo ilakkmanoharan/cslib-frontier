@@ -1,0 +1,1547 @@
+{
+  "systems": 60,
+  "uniform_sigma": [
+    1,
+    250
+  ],
+  "improved_sigma_vs_kappa": 13,
+  "totals": {
+    "split_checks": 159367,
+    "pair_checks": 138887,
+    "distinct_pairs": 5640,
+    "adaptive_stops": 3887
+  },
+  "rows": [
+    {
+      "id": 0,
+      "name": "Classical Collatz (ordinary)",
+      "q": 2,
+      "block_steps": 64,
+      "modulus": 2,
+      "states": 2,
+      "ignored_primes": [],
+      "sigma": [
+        44,
+        1000
+      ],
+      "tilted_upper_numerator": 98473264947502711385165834851826964946842384677490065320163624708399508234165706,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        27,
+        1000
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2550,
+      "distinct_pairs": 1740,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 64
+    },
+    {
+      "id": 1,
+      "name": "Ternary seven-cycle",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 3,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        35,
+        1000
+      ],
+      "tilted_upper_numerator": 99997090995972263586660000000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        7,
+        200
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2246,
+      "distinct_pairs": 335,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 5
+    },
+    {
+      "id": 2,
+      "name": "Sierpi\u0144ski triangle",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 3,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        238,
+        1000
+      ],
+      "tilted_upper_numerator": 99984566473305135413436000000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        119,
+        500
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2331,
+      "distinct_pairs": 183,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 5
+    },
+    {
+      "id": 3,
+      "name": "Koch curve",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 4,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        108,
+        1000
+      ],
+      "tilted_upper_numerator": 99916164940077276636976450000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        27,
+        250
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2251,
+      "distinct_pairs": 172,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 4
+    },
+    {
+      "id": 4,
+      "name": "Cantor dust",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 4,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        152,
+        1000
+      ],
+      "tilted_upper_numerator": 99878212959714853422125000000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        19,
+        125
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2288,
+      "distinct_pairs": 240,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 4
+    },
+    {
+      "id": 5,
+      "name": "Vicsek fractal",
+      "q": 3,
+      "block_steps": 1,
+      "modulus": 5,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        41,
+        1000
+      ],
+      "tilted_upper_numerator": 99863870125340011008726420000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        41,
+        1000
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2209,
+      "distinct_pairs": 199,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 4
+    },
+    {
+      "id": 6,
+      "name": "Hexaflake",
+      "q": 2,
+      "block_steps": 2,
+      "modulus": 7,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        121,
+        1000
+      ],
+      "tilted_upper_numerator": 99847625666686622028485191215267817139925168991379591836734693877551020408163266,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        121,
+        1000
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2275,
+      "distinct_pairs": 64,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 4
+    },
+    {
+      "id": 7,
+      "name": "Sierpi\u0144ski carpet",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 8,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        181,
+        1000
+      ],
+      "tilted_upper_numerator": 99939859161349654121508750000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        181,
+        1000
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2288,
+      "distinct_pairs": 9,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 3
+    },
+    {
+      "id": 8,
+      "name": "Three-of-four Cantor product",
+      "q": 2,
+      "block_steps": 2,
+      "modulus": 9,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        91,
+        1000
+      ],
+      "tilted_upper_numerator": 99722398967434987219434198598274719917543155201975308641975308641975308641975310,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        91,
+        1000
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2206,
+      "distinct_pairs": 25,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 4
+    },
+    {
+      "id": 9,
+      "name": "Pentaflake",
+      "q": 2,
+      "block_steps": 64,
+      "modulus": 6,
+      "states": 5,
+      "ignored_primes": [],
+      "sigma": [
+        234,
+        1000
+      ],
+      "tilted_upper_numerator": 96061414446328056013701026403662083773247737234870619672195944969913863930919527,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        47,
+        250
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2324,
+      "distinct_pairs": 126,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 64
+    },
+    {
+      "id": 10,
+      "name": "Gosper curve",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 7,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        149,
+        1000
+      ],
+      "tilted_upper_numerator": 99808539860916083429857300000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        149,
+        1000
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2275,
+      "distinct_pairs": 51,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 3
+    },
+    {
+      "id": 11,
+      "name": "Menger sponge",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 20,
+      "states": 2,
+      "ignored_primes": [
+        2
+      ],
+      "sigma": [
+        45,
+        1000
+      ],
+      "tilted_upper_numerator": 99868857217008918026446560000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        9,
+        200
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2234,
+      "distinct_pairs": 0,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 3
+    },
+    {
+      "id": 12,
+      "name": "Terdragon",
+      "q": 2,
+      "block_steps": 64,
+      "modulus": 3,
+      "states": 2,
+      "ignored_primes": [],
+      "sigma": [
+        235,
+        1000
+      ],
+      "tilted_upper_numerator": 96021298646376700587962462098954470868781362843175287163164881778469432859055977,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        93,
+        500
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2360,
+      "distinct_pairs": 354,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 64
+    },
+    {
+      "id": 13,
+      "name": "Hilbert curve",
+      "q": 2,
+      "block_steps": 64,
+      "modulus": 4,
+      "states": 2,
+      "ignored_primes": [],
+      "sigma": [
+        301,
+        1000
+      ],
+      "tilted_upper_numerator": 93902456866117450203440462154642246110398066149869387233352571990960309678389198,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        107,
+        500
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2348,
+      "distinct_pairs": 179,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 64
+    },
+    {
+      "id": 14,
+      "name": "Sierpi\u0144ski pentagon",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 5,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        172,
+        1000
+      ],
+      "tilted_upper_numerator": 99850145683988135173824960000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        43,
+        250
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2307,
+      "distinct_pairs": 111,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 4
+    },
+    {
+      "id": 15,
+      "name": "Sierpi\u0144ski hexagon",
+      "q": 4,
+      "block_steps": 64,
+      "modulus": 6,
+      "states": 2,
+      "ignored_primes": [
+        2
+      ],
+      "sigma": [
+        4,
+        1000
+      ],
+      "tilted_upper_numerator": 93908048801600362795185212813980759727531205780321824599106369232505933135398337,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        3,
+        1000
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2314,
+      "distinct_pairs": 204,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 64
+    },
+    {
+      "id": 16,
+      "name": "Minkowski sausage",
+      "q": 2,
+      "block_steps": 64,
+      "modulus": 8,
+      "states": 4,
+      "ignored_primes": [],
+      "sigma": [
+        314,
+        1000
+      ],
+      "tilted_upper_numerator": 94308933121817952303768340967804668630105360877201032478842525900212317316041938,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        33,
+        125
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2309,
+      "distinct_pairs": 30,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 64
+    },
+    {
+      "id": 17,
+      "name": "Two-by-five Cantor product",
+      "q": 2,
+      "block_steps": 64,
+      "modulus": 10,
+      "states": 2,
+      "ignored_primes": [
+        2
+      ],
+      "sigma": [
+        112,
+        1000
+      ],
+      "tilted_upper_numerator": 99468304565211117259012492069669859333706017588522945009144131127855483984799435,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        91,
+        1000
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2270,
+      "distinct_pairs": 39,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 64
+    },
+    {
+      "id": 18,
+      "name": "Three-by-four Cantor product",
+      "q": 2,
+      "block_steps": 64,
+      "modulus": 12,
+      "states": 7,
+      "ignored_primes": [],
+      "sigma": [
+        259,
+        1000
+      ],
+      "tilted_upper_numerator": 94953431653578453120182760165811300401162829025238175903802673142328105371295513,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        41,
+        200
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2296,
+      "distinct_pairs": 21,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 64
+    },
+    {
+      "id": 19,
+      "name": "Four-by-five Cantor product",
+      "q": 2,
+      "block_steps": 64,
+      "modulus": 20,
+      "states": 11,
+      "ignored_primes": [],
+      "sigma": [
+        167,
+        1000
+      ],
+      "tilted_upper_numerator": 88951366537433892067560113607133943460912716085710354143292780110502708009233685,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        121,
+        1000
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2283,
+      "distinct_pairs": 5,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 64
+    },
+    {
+      "id": 20,
+      "name": "Eleven-of-thirteen Cantor set",
+      "q": 2,
+      "block_steps": 64,
+      "modulus": 11,
+      "states": 3,
+      "ignored_primes": [],
+      "sigma": [
+        200,
+        1000
+      ],
+      "tilted_upper_numerator": 87956983471508543711070921140250622138264320553800705876300021275791568273338016,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        41,
+        250
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2298,
+      "distinct_pairs": 32,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 64
+    },
+    {
+      "id": 21,
+      "name": "Thirteen-of-fifteen Cantor set",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 13,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        204,
+        1000
+      ],
+      "tilted_upper_numerator": 99782235246643493933370646153846153846153846153846153846153846153846153846153847,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        51,
+        250
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2289,
+      "distinct_pairs": 0,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 2
+    },
+    {
+      "id": 22,
+      "name": "Three-by-five Cantor product",
+      "q": 2,
+      "block_steps": 64,
+      "modulus": 15,
+      "states": 7,
+      "ignored_primes": [],
+      "sigma": [
+        170,
+        1000
+      ],
+      "tilted_upper_numerator": 93161106984211201820400049913956197909743478355086861969533149908420988355906907,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        69,
+        500
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2300,
+      "distinct_pairs": 22,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 64
+    },
+    {
+      "id": 23,
+      "name": "Four-by-four Cantor product",
+      "q": 2,
+      "block_steps": 64,
+      "modulus": 16,
+      "states": 4,
+      "ignored_primes": [],
+      "sigma": [
+        213,
+        1000
+      ],
+      "tilted_upper_numerator": 87477781864965867465853985799596429994575974548667438603827900367827076496864883,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        181,
+        1000
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2298,
+      "distinct_pairs": 10,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 64
+    },
+    {
+      "id": 24,
+      "name": "Quadratic Koch",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 5,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        149,
+        1000
+      ],
+      "tilted_upper_numerator": 99949350926558055050909840000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        149,
+        1000
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2319,
+      "distinct_pairs": 112,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 4
+    },
+    {
+      "id": 25,
+      "name": "Revised Peano",
+      "q": 2,
+      "block_steps": 2,
+      "modulus": 9,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        143,
+        1000
+      ],
+      "tilted_upper_numerator": 99565835639817585228605795494740330343948983644464197530864197530864197530864198,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        143,
+        1000
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2290,
+      "distinct_pairs": 1,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 4
+    },
+    {
+      "id": 26,
+      "name": "Revised Sierpi\u0144ski arrowhead",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 3,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        238,
+        1000
+      ],
+      "tilted_upper_numerator": 99984566473305135413436000000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        119,
+        500
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2313,
+      "distinct_pairs": 235,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 5
+    },
+    {
+      "id": 27,
+      "name": "17-of-35 Cantor",
+      "q": 2,
+      "block_steps": 2,
+      "modulus": 17,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        152,
+        1000
+      ],
+      "tilted_upper_numerator": 99755658290934668700428053138473540402659371768166089965397923875432525951557094,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        19,
+        125
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2299,
+      "distinct_pairs": 0,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 2
+    },
+    {
+      "id": 28,
+      "name": "19-of-39 Cantor",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 19,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        195,
+        1000
+      ],
+      "tilted_upper_numerator": 99823128394014669551151842105263157894736842105263157894736842105263157894736843,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        39,
+        200
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2294,
+      "distinct_pairs": 0,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 2
+    },
+    {
+      "id": 29,
+      "name": "23-of-47 Cantor",
+      "q": 2,
+      "block_steps": 2,
+      "modulus": 23,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        129,
+        1000
+      ],
+      "tilted_upper_numerator": 99956593276808133742697729188106746408030289364352362948960302457466918714555767,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        129,
+        1000
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2279,
+      "distinct_pairs": 0,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 2
+    },
+    {
+      "id": 30,
+      "name": "Hilbert octant",
+      "q": 2,
+      "block_steps": 64,
+      "modulus": 8,
+      "states": 2,
+      "ignored_primes": [],
+      "sigma": [
+        386,
+        1000
+      ],
+      "tilted_upper_numerator": 96215803514758320709919581132918019484786207113748328296379119996867172835693784,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        47,
+        200
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2338,
+      "distinct_pairs": 52,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 64
+    },
+    {
+      "id": 31,
+      "name": "Vicsek corners and center",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 9,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        140,
+        1000
+      ],
+      "tilted_upper_numerator": 99803345008703795683716800000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        7,
+        50
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2289,
+      "distinct_pairs": 0,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 3
+    },
+    {
+      "id": 32,
+      "name": "Ternary Cantor endpoints",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 3,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        35,
+        1000
+      ],
+      "tilted_upper_numerator": 99997090995972263586660000000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        7,
+        200
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2269,
+      "distinct_pairs": 475,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 5
+    },
+    {
+      "id": 33,
+      "name": "Binary Sierpinski triangle",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 4,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        305,
+        1000
+      ],
+      "tilted_upper_numerator": 99894962117564664329718750000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        61,
+        200
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2332,
+      "distinct_pairs": 82,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 4
+    },
+    {
+      "id": 34,
+      "name": "Deleted cells d=2",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 9,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        402,
+        1000
+      ],
+      "tilted_upper_numerator": 99998744170795339716834600000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        201,
+        500
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2299,
+      "distinct_pairs": 0,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 3
+    },
+    {
+      "id": 35,
+      "name": "Deleted cells d=3",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 27,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        273,
+        1000
+      ],
+      "tilted_upper_numerator": 99977005548791991800439481481481481481481481481481481481481481481481481481481482,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        273,
+        1000
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2289,
+      "distinct_pairs": 0,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 2
+    },
+    {
+      "id": 36,
+      "name": "Deleted cells d=4",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 81,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        169,
+        1000
+      ],
+      "tilted_upper_numerator": 99981633440346175582364259259259259259259259259259259259259259259259259259259260,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        169,
+        1000
+      ],
+      "split_checks": 2788,
+      "pair_checks": 2443,
+      "distinct_pairs": 0,
+      "adaptive_stops": 68,
+      "max_sample_stop_steps": 2
+    },
+    {
+      "id": 37,
+      "name": "Deleted cells d=5",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 243,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        102,
+        1000
+      ],
+      "tilted_upper_numerator": 99777198408034935671289328395061728395061728395061728395061728395061728395061729,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        51,
+        500
+      ],
+      "split_checks": 2788,
+      "pair_checks": 2397,
+      "distinct_pairs": 0,
+      "adaptive_stops": 68,
+      "max_sample_stop_steps": 1
+    },
+    {
+      "id": 38,
+      "name": "Deleted cells d=6",
+      "q": 2,
+      "block_steps": 2,
+      "modulus": 729,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        62,
+        1000
+      ],
+      "tilted_upper_numerator": 99327176761148807824745373014079553860972065528283609281180789589060685946323299,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        31,
+        500
+      ],
+      "split_checks": 2788,
+      "pair_checks": 2397,
+      "distinct_pairs": 0,
+      "adaptive_stops": 68,
+      "max_sample_stop_steps": 2
+    },
+    {
+      "id": 39,
+      "name": "Deleted cells d=7",
+      "q": 2,
+      "block_steps": 2,
+      "modulus": 2187,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        38,
+        1000
+      ],
+      "tilted_upper_numerator": 98885938455813836476956499304083677015476503741376558451455570797134583142813597,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        19,
+        500
+      ],
+      "split_checks": 2788,
+      "pair_checks": 2397,
+      "distinct_pairs": 0,
+      "adaptive_stops": 68,
+      "max_sample_stop_steps": 2
+    },
+    {
+      "id": 40,
+      "name": "Deleted cells d=8",
+      "q": 2,
+      "block_steps": 2,
+      "modulus": 6561,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        24,
+        1000
+      ],
+      "tilted_upper_numerator": 99395799596975374333950185616265237805557033454362296259452607319382119720570587,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        3,
+        125
+      ],
+      "split_checks": 2788,
+      "pair_checks": 2397,
+      "distinct_pairs": 0,
+      "adaptive_stops": 68,
+      "max_sample_stop_steps": 2
+    },
+    {
+      "id": 41,
+      "name": "Deleted cells d=9",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 19683,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        15,
+        1000
+      ],
+      "tilted_upper_numerator": 99514289460902102840001840695016003657978966620941929583904892546867855509830819,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        3,
+        200
+      ],
+      "split_checks": 2788,
+      "pair_checks": 2397,
+      "distinct_pairs": 0,
+      "adaptive_stops": 68,
+      "max_sample_stop_steps": 1
+    },
+    {
+      "id": 42,
+      "name": "Deleted cells d=10",
+      "q": 2,
+      "block_steps": 4,
+      "modulus": 59049,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        9,
+        1000
+      ],
+      "tilted_upper_numerator": 95883760991940697749057775102455821319197636400621846279878450540213086822537438,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        9,
+        1000
+      ],
+      "split_checks": 2788,
+      "pair_checks": 2397,
+      "distinct_pairs": 0,
+      "adaptive_stops": 68,
+      "max_sample_stop_steps": 4
+    },
+    {
+      "id": 43,
+      "name": "Thue-Morse d=2",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 4,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        152,
+        1000
+      ],
+      "tilted_upper_numerator": 99878212959714853422125000000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        19,
+        125
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2300,
+      "distinct_pairs": 145,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 4
+    },
+    {
+      "id": 44,
+      "name": "Thue-Morse d=3",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 8,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        166,
+        1000
+      ],
+      "tilted_upper_numerator": 99861466610184120830499500000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        83,
+        500
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2260,
+      "distinct_pairs": 27,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 3
+    },
+    {
+      "id": 45,
+      "name": "Thue-Morse d=4",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 16,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        160,
+        1000
+      ],
+      "tilted_upper_numerator": 99793561033563754492550250000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        4,
+        25
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2279,
+      "distinct_pairs": 0,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 2
+    },
+    {
+      "id": 46,
+      "name": "Thue-Morse d=5",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 32,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        149,
+        1000
+      ],
+      "tilted_upper_numerator": 99911655444764408576383600000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        149,
+        1000
+      ],
+      "split_checks": 2665,
+      "pair_checks": 2325,
+      "distinct_pairs": 0,
+      "adaptive_stops": 65,
+      "max_sample_stop_steps": 2
+    },
+    {
+      "id": 47,
+      "name": "Thue-Morse d=6",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 64,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        136,
+        1000
+      ],
+      "tilted_upper_numerator": 99714175827253296314016300000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        17,
+        125
+      ],
+      "split_checks": 2706,
+      "pair_checks": 2356,
+      "distinct_pairs": 0,
+      "adaptive_stops": 66,
+      "max_sample_stop_steps": 2
+    },
+    {
+      "id": 48,
+      "name": "Thue-Morse d=7",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 128,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        124,
+        1000
+      ],
+      "tilted_upper_numerator": 99678341788018980990971550000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        31,
+        250
+      ],
+      "split_checks": 2788,
+      "pair_checks": 2423,
+      "distinct_pairs": 0,
+      "adaptive_stops": 68,
+      "max_sample_stop_steps": 1
+    },
+    {
+      "id": 49,
+      "name": "Thue-Morse d=8",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 256,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        113,
+        1000
+      ],
+      "tilted_upper_numerator": 99592557500734047446349200000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        113,
+        1000
+      ],
+      "split_checks": 2788,
+      "pair_checks": 2423,
+      "distinct_pairs": 0,
+      "adaptive_stops": 68,
+      "max_sample_stop_steps": 1
+    },
+    {
+      "id": 50,
+      "name": "Thue-Morse d=9",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 512,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        104,
+        1000
+      ],
+      "tilted_upper_numerator": 99981839726617616048967600000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        13,
+        125
+      ],
+      "split_checks": 2788,
+      "pair_checks": 2423,
+      "distinct_pairs": 0,
+      "adaptive_stops": 68,
+      "max_sample_stop_steps": 1
+    },
+    {
+      "id": 51,
+      "name": "Thue-Morse d=10",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 1024,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        95,
+        1000
+      ],
+      "tilted_upper_numerator": 99659337270973463241357500000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        19,
+        200
+      ],
+      "split_checks": 2788,
+      "pair_checks": 2423,
+      "distinct_pairs": 0,
+      "adaptive_stops": 68,
+      "max_sample_stop_steps": 1
+    },
+    {
+      "id": 52,
+      "name": "Bedford-McMullen carpet",
+      "q": 2,
+      "block_steps": 2,
+      "modulus": 6,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        86,
+        1000
+      ],
+      "tilted_upper_numerator": 99760132921060425745165272930520026200583818018844444444444444444444444444444446,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        43,
+        500
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2244,
+      "distinct_pairs": 120,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 4
+    },
+    {
+      "id": 53,
+      "name": "Pascal cells modulo 3",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 9,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        69,
+        1000
+      ],
+      "tilted_upper_numerator": 99864328662384097534666222222222222222222222222222222222222222222222222222222223,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        69,
+        1000
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2193,
+      "distinct_pairs": 37,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 3
+    },
+    {
+      "id": 54,
+      "name": "Fibonacci-word curve",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 13,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        219,
+        1000
+      ],
+      "tilted_upper_numerator": 99927402604509597147303323076923076923076923076923076923076923076923076923076924,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        219,
+        1000
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2284,
+      "distinct_pairs": 0,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 2
+    },
+    {
+      "id": 55,
+      "name": "Paperfolding dragon",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 16,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        160,
+        1000
+      ],
+      "tilted_upper_numerator": 99793561033563754492550250000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        4,
+        25
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2294,
+      "distinct_pairs": 0,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 2
+    },
+    {
+      "id": 56,
+      "name": "Vicsek cross adjacency",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 5,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        73,
+        1000
+      ],
+      "tilted_upper_numerator": 99871244667403025776546240000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        73,
+        1000
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2289,
+      "distinct_pairs": 142,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 4
+    },
+    {
+      "id": 57,
+      "name": "Rauzy substitution",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 7,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        161,
+        1000
+      ],
+      "tilted_upper_numerator": 99932397785838489541763157142857142857142857142857142857142857142857142857142858,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        161,
+        1000
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2271,
+      "distinct_pairs": 39,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 3
+    },
+    {
+      "id": 58,
+      "name": "Sierpinski tetrahedron omitted-corner weights",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 8,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        134,
+        1000
+      ],
+      "tilted_upper_numerator": 99991161560022408927888150000000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        67,
+        500
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2232,
+      "distinct_pairs": 22,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 3
+    },
+    {
+      "id": 59,
+      "name": "Koch turns at two scales",
+      "q": 2,
+      "block_steps": 1,
+      "modulus": 16,
+      "states": 1,
+      "ignored_primes": [],
+      "sigma": [
+        236,
+        1000
+      ],
+      "tilted_upper_numerator": 99911151641047544747432187500000000000000000000000000000000000000000000000000000,
+      "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "weight_scale": 1000000000000,
+      "previous_kappa": [
+        59,
+        250
+      ],
+      "split_checks": 2624,
+      "pair_checks": 2284,
+      "distinct_pairs": 0,
+      "adaptive_stops": 64,
+      "max_sample_stop_steps": 2
+    }
+  ],
+  "shortcut": {
+    "id": "0-shortcut",
+    "name": "Collatz (shortcut clock)",
+    "q": 2,
+    "block_steps": 1,
+    "modulus": 2,
+    "states": 1,
+    "ignored_primes": [],
+    "sigma": [
+      50,
+      1000
+    ],
+    "tilted_upper_numerator": 99998912699062013894425900000000000000000000000000000000000000000000000000000000,
+    "moment_scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000000,
+    "weight_scale": 1000000000000,
+    "previous_kappa": [
+      1,
+      20
+    ],
+    "split_checks": 2624,
+    "pair_checks": 2412,
+    "distinct_pairs": 968,
+    "adaptive_stops": 64,
+    "max_sample_stop_steps": 7
+  }
+}
