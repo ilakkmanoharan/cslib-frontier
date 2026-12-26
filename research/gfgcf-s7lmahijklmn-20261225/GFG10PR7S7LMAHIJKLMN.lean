@@ -110,7 +110,8 @@ theorem orbit_add (T : ℕ → ℕ) (n i j : ℕ) :
   induction j with
   | zero => rfl
   | succ j ih =>
-    simp only [Nat.add_succ, orbit, ih]
+    change T (orbit T n (i+j)) = T (orbit T (orbit T n i) j)
+    exact congrArg T ih
 
 def StrictSurvivor (T : ℕ → ℕ) (C : ℕ → Prop) (n : ℕ) : Prop :=
   0 < n ∧ ¬ C n ∧ ∀ j : ℕ, 0 < j →

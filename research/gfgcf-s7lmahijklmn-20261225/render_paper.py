@@ -53,7 +53,7 @@ def page(c,d):
  c.drawString(58,h-28,'LEMMAPILOT  /  FRACTAL DYNAMICS ATLAS');c.drawRightString(w-58,h-28,'GFG-10P-R7-S7-L-M-A-H-I-J-K-L-M-N')
  c.line(58,40,w-58,40);c.drawString(58,27,'AI-assisted working preprint  |  25 December 2026  |  Not peer reviewed');c.drawRightString(w-58,27,str(d.page))
 s=(p/'GFG10PR7S7LMAHIJKLMN.md').read_text(); body=s.split('---',2)[2].strip()
-story=[Paragraph('Arithmetic Last-Exit Barriers and Multiscale Strict-Survivor Packing',styles['title']),Paragraph('GFG-10P-R7-S7-L-M-A-H-I-J-K-L-M-N',styles['sub']),Paragraph('Ilakkuvaselvi Manoharan (research project owner) | 25 December 2026',styles['author'])]
+story=[Paragraph('Arithmetic Last-Exit Barriers and Multiscale Strict-Survivor Packing',styles['title']),Paragraph('GFG-10P-R7-S7-L-M-A-H-I-J-K-L-M-N',styles['sub']),Paragraph('Ilakkuvaselvi Manoharan | ORCID 0009-0008-8073-5416 | 25 December 2026',styles['author'])]
 for seg in re.split(r'(\$\$[\s\S]*?\$\$)',body):
  if seg.startswith('$$'):
   story.extend([Spacer(1,4),formula(seg[2:-2],True),Spacer(1,7)])
