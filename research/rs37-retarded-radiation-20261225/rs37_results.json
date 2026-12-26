@@ -1,0 +1,20 @@
+{
+  "exact_checks": 145,
+  "ordered_center_triples": 9,
+  "signed_center_cases": 72,
+  "characteristic_assignments": 12,
+  "minimum_offshell_center_gap": "2/5",
+  "center_singleton_coefficients_for_gamma_1": [
+    "-18/7",
+    "-18/7",
+    "0"
+  ],
+  "center_total_for_gamma_1": "-36/7",
+  "random_packet_samples": 1000,
+  "max_sampled_symmetrized_coefficient_for_gamma_1": -5.129422435699877,
+  "max_sampled_phase_derivative": -0.7231033696353051,
+  "min_sampled_mixed_offshell_gap": 0.39774627086274594,
+  "sampled_phase_roots": 200,
+  "max_phase_root_residual": 4.440892098500626e-16,
+  "scope": "Synthetic arithmetic and local phase tests only; no continuum formalization, coupled PDE evolution or observational data."
+}

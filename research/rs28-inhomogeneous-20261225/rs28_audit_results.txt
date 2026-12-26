@@ -1,0 +1,21 @@
+Symbolic: Hamiltonian reduction, fifth-power factor, puncture mean curvature/area, localized TT early-time source PASS
+cart n=25, A=0.08, g=0.5: q_analytic_bound=0.114495517, iter=6, discrete_fixed_residual=1.16e-16, FD_PDE_RMS=0.00156939263, psi_center=1.003373591, ADM_quadrature=0.004093426441, R_peak=0.712424099
+cart n=37, A=0.08, g=0.5: q_analytic_bound=0.11597416, iter=6, discrete_fixed_residual=1.16e-16, FD_PDE_RMS=0.000922564017, psi_center=1.003327302, ADM_quadrature=0.004022837711, R_peak=0.733575233
+cart n=49, A=0.08, g=0.5: q_analytic_bound=0.11520392, iter=6, discrete_fixed_residual=1.17e-16, FD_PDE_RMS=0.000680955329, psi_center=1.003329717, ADM_quadrature=0.004026031121, R_peak=0.722794427
+FD Hamiltonian residual decreases under Cartesian refinement [np.float64(0.0015693926299230102), np.float64(0.0009225640170650768), np.float64(0.0006809553286580401)]
+ADM mass quadrature sequence [np.float64(0.004093426441373059), np.float64(0.004022837710759606), np.float64(0.004026031120998362)]
+cart n=37, A=0.08, g=0.5: q_analytic_bound=0.11597416, iter=6, discrete_fixed_residual=1.16e-16, FD_PDE_RMS=0.000922564017, psi_center=1.003327302, ADM_quadrature=0.004022837711, R_peak=0.733575233
+cart n=37, A=0.08, g=0.0: q_analytic_bound=0.109036546, iter=6, discrete_fixed_residual=1.15e-16, FD_PDE_RMS=0.0009228767, psi_center=1.00331426, ADM_quadrature=0.004013767705, R_peak=0.733513595
+matched-conformal g-minus-free amp=0.08: sup=1.30420183e-05; divided by amp^3=0.0254726919
+cart n=37, A=0.04, g=0.5: q_analytic_bound=0.0281344713, iter=5, discrete_fixed_residual=1.11e-16, FD_PDE_RMS=0.000230172302, psi_center=1.000827983, ADM_quadrature=0.001002105275, R_peak=0.185160302
+cart n=37, A=0.04, g=0.0: q_analytic_bound=0.0272591364, iter=5, discrete_fixed_residual=1.11e-16, FD_PDE_RMS=0.000230211831, psi_center=1.000826365, ADM_quadrature=0.001000981314, R_peak=0.185150544
+matched-conformal g-minus-free amp=0.04: sup=1.61842353e-06; divided by amp^3=0.0252878676
+cart n=37, A=0.02, g=0.5: q_analytic_bound=0.00692445811, iter=4, discrete_fixed_residual=1.11e-16, FD_PDE_RMS=5.75163889e-05, psi_center=1.000206656, ADM_quadrature=0.0002502323419, R_peak=0.0464001675
+cart n=37, A=0.02, g=0.0: q_analytic_bound=0.0068147841, iter=4, discrete_fixed_residual=1.11e-16, FD_PDE_RMS=5.75213442e-05, psi_center=1.000206454, ADM_quadrature=0.0002500921483, R_peak=0.0463988832
+matched-conformal g-minus-free amp=0.02: sup=2.01939379e-07; divided by amp^3=0.0252424223
+puncture n=401: q_bound=0.136887229, fixed_res=6.07e-18, c=0.00663645539924, C=0.012538391198, rho_h=0.298022189034, R_h=1.20796374648, ADM=0.625076782396, mass_gap=0.0210949091565
+puncture n=801: q_bound=0.136887229, fixed_res=6.94e-18, c=0.00663645533087, C=0.0125383910686, rho_h=0.298022189055, R_h=1.2079637464, ADM=0.625076782137, mass_gap=0.0210949089386
+puncture n=1601: q_bound=0.136887229, fixed_res=8.67e-18, c=0.00663645531379, C=0.0125383910362, rho_h=0.29802218906, R_h=1.20796374638, ADM=0.625076782072, mass_gap=0.0210949088841
+localized TT: I=1.415886909, J=5.649525524, Q=1.373357932, D=13.18273517, h_cubic/t^4/eps^3=-3.295683792; matched free g=0 gives zero
+This is a Fourier TT Cauchy perturbation, not a far-zone observed strain.
+PASS: finite constraint, horizon and localized-source audits; no nonlinear 3+1 evolution or detector validation claimed.
