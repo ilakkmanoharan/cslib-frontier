@@ -1,0 +1,1750 @@
+{
+  "transfer": {
+    "horizon": 447,
+    "universal_minimum_threshold": 27114,
+    "max_threshold_period": 401,
+    "max_threshold_odds": 253,
+    "exact_product_checks": 447,
+    "threshold_table_checks": 512
+  },
+  "combined_shortcut_cutoff": 10000000000,
+  "previous_direct_cutoff": 300000000,
+  "shortcut": {
+    "period_cap": 1000000,
+    "seed_cutoff": 10000000000,
+    "excluded_periods": 999989,
+    "contiguous_exclusion_through": 301993,
+    "unresolved_count": 11,
+    "unresolved": [
+      {
+        "p": 301994,
+        "o": 190537,
+        "minimum_upper": 984572810980
+      },
+      {
+        "p": 427737,
+        "o": 269872,
+        "minimum_upper": 24122238983
+      },
+      {
+        "p": 553480,
+        "o": 349207,
+        "minimum_upper": 15742918384
+      },
+      {
+        "p": 603988,
+        "o": 381074,
+        "minimum_upper": 984572810980
+      },
+      {
+        "p": 679223,
+        "o": 428542,
+        "minimum_upper": 12917225979
+      },
+      {
+        "p": 729731,
+        "o": 460409,
+        "minimum_upper": 40453442090
+      },
+      {
+        "p": 804966,
+        "o": 507877,
+        "minimum_upper": 11498189682
+      },
+      {
+        "p": 855474,
+        "o": 539744,
+        "minimum_upper": 24122238983
+      },
+      {
+        "p": 905982,
+        "o": 571611,
+        "minimum_upper": 984572810980
+      },
+      {
+        "p": 930709,
+        "o": 587212,
+        "minimum_upper": 10644776650
+      },
+      {
+        "p": 981217,
+        "o": 619079,
+        "minimum_upper": 18552223531
+      }
+    ],
+    "max_minimum_upper": [
+      984572810980,
+      301994,
+      190537
+    ]
+  },
+  "two_slope_catalogue": [
+    {
+      "id": 0,
+      "name": "Classical Collatz (ordinary)",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99966,
+      "unresolved_periods": 34,
+      "candidate_period_count_pairs": 34,
+      "contiguous_exclusion_through": 28294,
+      "first_unresolved_period": 28295,
+      "last_unresolved_period": 98637
+    },
+    {
+      "id": 1,
+      "name": "Ternary seven-cycle",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99420,
+      "unresolved_periods": 580,
+      "candidate_period_count_pairs": 580,
+      "contiguous_exclusion_through": 664,
+      "first_unresolved_period": 665,
+      "last_unresolved_period": 99962
+    },
+    {
+      "id": 2,
+      "name": "Sierpi\u0144ski triangle",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99249,
+      "unresolved_periods": 751,
+      "candidate_period_count_pairs": 751,
+      "contiguous_exclusion_through": 664,
+      "first_unresolved_period": 665,
+      "last_unresolved_period": 99962
+    },
+    {
+      "id": 4,
+      "name": "Cantor dust",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99014,
+      "unresolved_periods": 986,
+      "candidate_period_count_pairs": 986,
+      "contiguous_exclusion_through": 1492,
+      "first_unresolved_period": 1493,
+      "last_unresolved_period": 99995
+    },
+    {
+      "id": 26,
+      "name": "Revised Sierpi\u0144ski arrowhead",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 98327,
+      "unresolved_periods": 1673,
+      "candidate_period_count_pairs": 1673,
+      "contiguous_exclusion_through": 664,
+      "first_unresolved_period": 665,
+      "last_unresolved_period": 99986
+    },
+    {
+      "id": 31,
+      "name": "Vicsek corners and center",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99635,
+      "unresolved_periods": 365,
+      "candidate_period_count_pairs": 365,
+      "contiguous_exclusion_through": 5550,
+      "first_unresolved_period": 5551,
+      "last_unresolved_period": 99918
+    },
+    {
+      "id": 32,
+      "name": "Ternary Cantor endpoints",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99835,
+      "unresolved_periods": 165,
+      "candidate_period_count_pairs": 165,
+      "contiguous_exclusion_through": 31866,
+      "first_unresolved_period": 31867,
+      "last_unresolved_period": 99697
+    },
+    {
+      "id": 33,
+      "name": "Binary Sierpinski triangle",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99839,
+      "unresolved_periods": 161,
+      "candidate_period_count_pairs": 161,
+      "contiguous_exclusion_through": 5394,
+      "first_unresolved_period": 5395,
+      "last_unresolved_period": 99757
+    },
+    {
+      "id": 34,
+      "name": "Deleted cells d=2",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99859,
+      "unresolved_periods": 141,
+      "candidate_period_count_pairs": 141,
+      "contiguous_exclusion_through": 7801,
+      "first_unresolved_period": 7802,
+      "last_unresolved_period": 99175
+    },
+    {
+      "id": 35,
+      "name": "Deleted cells d=3",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99861,
+      "unresolved_periods": 139,
+      "candidate_period_count_pairs": 139,
+      "contiguous_exclusion_through": 22264,
+      "first_unresolved_period": 22265,
+      "last_unresolved_period": 99780
+    },
+    {
+      "id": 36,
+      "name": "Deleted cells d=4",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99871,
+      "unresolved_periods": 129,
+      "candidate_period_count_pairs": 129,
+      "contiguous_exclusion_through": 2513,
+      "first_unresolved_period": 2514,
+      "last_unresolved_period": 99841
+    },
+    {
+      "id": 37,
+      "name": "Deleted cells d=5",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99903,
+      "unresolved_periods": 97,
+      "candidate_period_count_pairs": 97,
+      "contiguous_exclusion_through": 12046,
+      "first_unresolved_period": 12047,
+      "last_unresolved_period": 99053
+    },
+    {
+      "id": 38,
+      "name": "Deleted cells d=6",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99923,
+      "unresolved_periods": 77,
+      "candidate_period_count_pairs": 77,
+      "contiguous_exclusion_through": 9618,
+      "first_unresolved_period": 9619,
+      "last_unresolved_period": 96192
+    },
+    {
+      "id": 39,
+      "name": "Deleted cells d=7",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99940,
+      "unresolved_periods": 60,
+      "candidate_period_count_pairs": 60,
+      "contiguous_exclusion_through": 16819,
+      "first_unresolved_period": 16820,
+      "last_unresolved_period": 84117
+    },
+    {
+      "id": 40,
+      "name": "Deleted cells d=8",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99960,
+      "unresolved_periods": 40,
+      "candidate_period_count_pairs": 40,
+      "contiguous_exclusion_through": 57629,
+      "first_unresolved_period": 57630,
+      "last_unresolved_period": 57669
+    },
+    {
+      "id": 41,
+      "name": "Deleted cells d=9",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 100000,
+      "unresolved_periods": 0,
+      "candidate_period_count_pairs": 0,
+      "contiguous_exclusion_through": 100000,
+      "first_unresolved_period": null,
+      "last_unresolved_period": null
+    },
+    {
+      "id": 42,
+      "name": "Deleted cells d=10",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 100000,
+      "unresolved_periods": 0,
+      "candidate_period_count_pairs": 0,
+      "contiguous_exclusion_through": 100000,
+      "first_unresolved_period": null,
+      "last_unresolved_period": null
+    },
+    {
+      "id": 43,
+      "name": "Thue-Morse d=2",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99829,
+      "unresolved_periods": 171,
+      "candidate_period_count_pairs": 171,
+      "contiguous_exclusion_through": 5394,
+      "first_unresolved_period": 5395,
+      "last_unresolved_period": 99757
+    },
+    {
+      "id": 44,
+      "name": "Thue-Morse d=3",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99823,
+      "unresolved_periods": 177,
+      "candidate_period_count_pairs": 177,
+      "contiguous_exclusion_through": 5782,
+      "first_unresolved_period": 5783,
+      "last_unresolved_period": 99934
+    },
+    {
+      "id": 45,
+      "name": "Thue-Morse d=4",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99847,
+      "unresolved_periods": 153,
+      "candidate_period_count_pairs": 153,
+      "contiguous_exclusion_through": 8598,
+      "first_unresolved_period": 8599,
+      "last_unresolved_period": 99496
+    },
+    {
+      "id": 46,
+      "name": "Thue-Morse d=5",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99867,
+      "unresolved_periods": 133,
+      "candidate_period_count_pairs": 133,
+      "contiguous_exclusion_through": 5794,
+      "first_unresolved_period": 5795,
+      "last_unresolved_period": 99992
+    },
+    {
+      "id": 47,
+      "name": "Thue-Morse d=6",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99884,
+      "unresolved_periods": 116,
+      "candidate_period_count_pairs": 116,
+      "contiguous_exclusion_through": 7807,
+      "first_unresolved_period": 7808,
+      "last_unresolved_period": 99350
+    },
+    {
+      "id": 48,
+      "name": "Thue-Morse d=7",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99902,
+      "unresolved_periods": 98,
+      "candidate_period_count_pairs": 98,
+      "contiguous_exclusion_through": 13113,
+      "first_unresolved_period": 13114,
+      "last_unresolved_period": 99917
+    },
+    {
+      "id": 49,
+      "name": "Thue-Morse d=8",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99902,
+      "unresolved_periods": 98,
+      "candidate_period_count_pairs": 98,
+      "contiguous_exclusion_through": 4269,
+      "first_unresolved_period": 4270,
+      "last_unresolved_period": 99633
+    },
+    {
+      "id": 50,
+      "name": "Thue-Morse d=9",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99915,
+      "unresolved_periods": 85,
+      "candidate_period_count_pairs": 85,
+      "contiguous_exclusion_through": 3197,
+      "first_unresolved_period": 3198,
+      "last_unresolved_period": 99142
+    },
+    {
+      "id": 51,
+      "name": "Thue-Morse d=10",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99923,
+      "unresolved_periods": 77,
+      "candidate_period_count_pairs": 77,
+      "contiguous_exclusion_through": 7101,
+      "first_unresolved_period": 7102,
+      "last_unresolved_period": 99432
+    },
+    {
+      "id": 52,
+      "name": "Bedford-McMullen carpet",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99822,
+      "unresolved_periods": 178,
+      "candidate_period_count_pairs": 178,
+      "contiguous_exclusion_through": 7005,
+      "first_unresolved_period": 7006,
+      "last_unresolved_period": 99359
+    },
+    {
+      "id": 54,
+      "name": "Fibonacci-word curve",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99839,
+      "unresolved_periods": 161,
+      "candidate_period_count_pairs": 161,
+      "contiguous_exclusion_through": 11715,
+      "first_unresolved_period": 11716,
+      "last_unresolved_period": 99960
+    },
+    {
+      "id": 55,
+      "name": "Paperfolding dragon",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99821,
+      "unresolved_periods": 179,
+      "candidate_period_count_pairs": 179,
+      "contiguous_exclusion_through": 8598,
+      "first_unresolved_period": 8599,
+      "last_unresolved_period": 99496
+    },
+    {
+      "id": 56,
+      "name": "Vicsek cross adjacency",
+      "period_cap": 100000,
+      "seed_cutoff": 10000000,
+      "excluded_periods": 99612,
+      "unresolved_periods": 388,
+      "candidate_period_count_pairs": 388,
+      "contiguous_exclusion_through": 3582,
+      "first_unresolved_period": 3583,
+      "last_unresolved_period": 99853
+    }
+  ],
+  "diophantine_generators": [
+    {
+      "id": 0,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3
+      ],
+      "max_exponent_per_step": 1,
+      "H": 6220800000
+    },
+    {
+      "id": 1,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3
+      ],
+      "max_exponent_per_step": 2,
+      "H": 6220800000
+    },
+    {
+      "id": 2,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3
+      ],
+      "max_exponent_per_step": 2,
+      "H": 6220800000
+    },
+    {
+      "id": 3,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        5,
+        7
+      ],
+      "max_exponent_per_step": 2,
+      "H": 6377292000000
+    },
+    {
+      "id": 4,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        5
+      ],
+      "max_exponent_per_step": 2,
+      "H": 9331200000
+    },
+    {
+      "id": 5,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "max_exponent_per_step": 3,
+      "H": 1612431360000000
+    },
+    {
+      "id": 6,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        5,
+        7,
+        11
+      ],
+      "max_exponent_per_step": 3,
+      "H": 3224862720000000
+    },
+    {
+      "id": 7,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3,
+        5,
+        11
+      ],
+      "max_exponent_per_step": 3,
+      "H": 2149908480000000
+    },
+    {
+      "id": 8,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        17
+      ],
+      "max_exponent_per_step": 4,
+      "H": 220399211520000000000
+    },
+    {
+      "id": 9,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3,
+        7
+      ],
+      "max_exponent_per_step": 1,
+      "H": 4251528000000
+    },
+    {
+      "id": 10,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        5,
+        7,
+        13
+      ],
+      "max_exponent_per_step": 1,
+      "H": 3224862720000000
+    },
+    {
+      "id": 11,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        23,
+        31
+      ],
+      "max_exponent_per_step": 3,
+      "H": 71455431096000000000000
+    },
+    {
+      "id": 12,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3
+      ],
+      "max_exponent_per_step": 2,
+      "H": 6220800000
+    },
+    {
+      "id": 13,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        5
+      ],
+      "max_exponent_per_step": 2,
+      "H": 9331200000
+    },
+    {
+      "id": 14,
+      "representation": "prime exponents",
+      "generators": [
+        3,
+        5
+      ],
+      "max_exponent_per_step": 2,
+      "H": 9331200000
+    },
+    {
+      "id": 15,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3,
+        11
+      ],
+      "max_exponent_per_step": 1,
+      "H": 5668704000000
+    },
+    {
+      "id": 16,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3,
+        5
+      ],
+      "max_exponent_per_step": 3,
+      "H": 4251528000000
+    },
+    {
+      "id": 17,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3,
+        5,
+        13
+      ],
+      "max_exponent_per_step": 2,
+      "H": 2149908480000000
+    },
+    {
+      "id": 18,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3,
+        5,
+        17
+      ],
+      "max_exponent_per_step": 2,
+      "H": 2687385600000000
+    },
+    {
+      "id": 19,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        17,
+        23
+      ],
+      "max_exponent_per_step": 2,
+      "H": 71455431096000000000000
+    },
+    {
+      "id": 20,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ],
+      "max_exponent_per_step": 2,
+      "H": 590490000000000000
+    },
+    {
+      "id": 21,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3,
+        5,
+        7,
+        13
+      ],
+      "max_exponent_per_step": 4,
+      "H": 590490000000000000
+    },
+    {
+      "id": 22,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        29
+      ],
+      "max_exponent_per_step": 2,
+      "H": 220399211520000000000
+    },
+    {
+      "id": 23,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        23
+      ],
+      "max_exponent_per_step": 4,
+      "H": 220399211520000000000
+    },
+    {
+      "id": 24,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "max_exponent_per_step": 2,
+      "H": 1612431360000000
+    },
+    {
+      "id": 25,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ],
+      "max_exponent_per_step": 3,
+      "H": 590490000000000000
+    },
+    {
+      "id": 26,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3
+      ],
+      "max_exponent_per_step": 2,
+      "H": 6220800000
+    },
+    {
+      "id": 27,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3,
+        5,
+        7,
+        17
+      ],
+      "max_exponent_per_step": 3,
+      "H": 738112500000000000
+    },
+    {
+      "id": 28,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3,
+        5,
+        11,
+        13,
+        19
+      ],
+      "max_exponent_per_step": 4,
+      "H": 293865615360000000000
+    },
+    {
+      "id": 29,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        23
+      ],
+      "max_exponent_per_step": 3,
+      "H": 220399211520000000000
+    },
+    {
+      "id": 30,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3
+      ],
+      "max_exponent_per_step": 3,
+      "H": 6220800000
+    },
+    {
+      "id": 31,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          9
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 24883200000
+    },
+    {
+      "id": 32,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3
+      ],
+      "max_exponent_per_step": 2,
+      "H": 6220800000
+    },
+    {
+      "id": 33,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        5
+      ],
+      "max_exponent_per_step": 2,
+      "H": 9331200000
+    },
+    {
+      "id": 34,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          9
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 24883200000
+    },
+    {
+      "id": 35,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          27
+        ],
+        [
+          28,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 38880000000
+    },
+    {
+      "id": 36,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          81
+        ],
+        [
+          82,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 76204800000
+    },
+    {
+      "id": 37,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          243
+        ],
+        [
+          244,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 99532800000
+    },
+    {
+      "id": 38,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          729
+        ],
+        [
+          730,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 155520000000
+    },
+    {
+      "id": 39,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          2187
+        ],
+        [
+          2188,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 223948800000
+    },
+    {
+      "id": 40,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          6561
+        ],
+        [
+          6562,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 262828800000
+    },
+    {
+      "id": 41,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          19683
+        ],
+        [
+          19684,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 349920000000
+    },
+    {
+      "id": 42,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          59049
+        ],
+        [
+          59050,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 398131200000
+    },
+    {
+      "id": 43,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        5
+      ],
+      "max_exponent_per_step": 2,
+      "H": 9331200000
+    },
+    {
+      "id": 44,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3
+      ],
+      "max_exponent_per_step": 3,
+      "H": 6220800000
+    },
+    {
+      "id": 45,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        17
+      ],
+      "max_exponent_per_step": 4,
+      "H": 15552000000
+    },
+    {
+      "id": 46,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          32
+        ],
+        [
+          33,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 55987200000
+    },
+    {
+      "id": 47,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          64
+        ],
+        [
+          65,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 76204800000
+    },
+    {
+      "id": 48,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          128
+        ],
+        [
+          129,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 99532800000
+    },
+    {
+      "id": 49,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        257
+      ],
+      "max_exponent_per_step": 8,
+      "H": 27993600000
+    },
+    {
+      "id": 50,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          512
+        ],
+        [
+          513,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 155520000000
+    },
+    {
+      "id": 51,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          1024
+        ],
+        [
+          1025,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 188179200000
+    },
+    {
+      "id": 52,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          6
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 13996800000
+    },
+    {
+      "id": 53,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          9
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 28343520000000
+    },
+    {
+      "id": 54,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          13
+        ],
+        [
+          14,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 24883200000
+    },
+    {
+      "id": 55,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        17
+      ],
+      "max_exponent_per_step": 4,
+      "H": 15552000000
+    },
+    {
+      "id": 56,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 9331200000
+    },
+    {
+      "id": 57,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          7
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          15,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 17006112000000
+    },
+    {
+      "id": 58,
+      "representation": "prime exponents",
+      "generators": [
+        2,
+        3,
+        17
+      ],
+      "max_exponent_per_step": 3,
+      "H": 7085880000000
+    },
+    {
+      "id": 59,
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          16
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          33,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 53144100000000
+    },
+    {
+      "id": "0-shortcut",
+      "representation": "coefficient ratios",
+      "generators": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "max_exponent_per_step": 1,
+      "H": 6220800000
+    }
+  ],
+  "window_audit": [
+    {
+      "id": 0,
+      "window_checks": 384,
+      "strict_increase": 165,
+      "strict_decrease": 219,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 1,
+      "window_checks": 384,
+      "strict_increase": 125,
+      "strict_decrease": 259,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 2,
+      "window_checks": 384,
+      "strict_increase": 16,
+      "strict_decrease": 368,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 3,
+      "window_checks": 384,
+      "strict_increase": 32,
+      "strict_decrease": 352,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 4,
+      "window_checks": 384,
+      "strict_increase": 41,
+      "strict_decrease": 343,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 5,
+      "window_checks": 384,
+      "strict_increase": 66,
+      "strict_decrease": 318,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 6,
+      "window_checks": 384,
+      "strict_increase": 48,
+      "strict_decrease": 336,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 7,
+      "window_checks": 384,
+      "strict_increase": 11,
+      "strict_decrease": 373,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 8,
+      "window_checks": 384,
+      "strict_increase": 49,
+      "strict_decrease": 335,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 9,
+      "window_checks": 384,
+      "strict_increase": 18,
+      "strict_decrease": 366,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 10,
+      "window_checks": 384,
+      "strict_increase": 28,
+      "strict_decrease": 356,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 11,
+      "window_checks": 384,
+      "strict_increase": 25,
+      "strict_decrease": 359,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 12,
+      "window_checks": 384,
+      "strict_increase": 25,
+      "strict_decrease": 348,
+      "neutral": 11,
+      "inconclusive": 0
+    },
+    {
+      "id": 13,
+      "window_checks": 384,
+      "strict_increase": 16,
+      "strict_decrease": 352,
+      "neutral": 16,
+      "inconclusive": 0
+    },
+    {
+      "id": 14,
+      "window_checks": 384,
+      "strict_increase": 17,
+      "strict_decrease": 367,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 15,
+      "window_checks": 384,
+      "strict_increase": 11,
+      "strict_decrease": 367,
+      "neutral": 6,
+      "inconclusive": 0
+    },
+    {
+      "id": 16,
+      "window_checks": 384,
+      "strict_increase": 6,
+      "strict_decrease": 374,
+      "neutral": 4,
+      "inconclusive": 0
+    },
+    {
+      "id": 17,
+      "window_checks": 384,
+      "strict_increase": 6,
+      "strict_decrease": 375,
+      "neutral": 3,
+      "inconclusive": 0
+    },
+    {
+      "id": 18,
+      "window_checks": 384,
+      "strict_increase": 2,
+      "strict_decrease": 380,
+      "neutral": 2,
+      "inconclusive": 0
+    },
+    {
+      "id": 19,
+      "window_checks": 384,
+      "strict_increase": 4,
+      "strict_decrease": 379,
+      "neutral": 1,
+      "inconclusive": 0
+    },
+    {
+      "id": 20,
+      "window_checks": 384,
+      "strict_increase": 4,
+      "strict_decrease": 375,
+      "neutral": 5,
+      "inconclusive": 0
+    },
+    {
+      "id": 21,
+      "window_checks": 384,
+      "strict_increase": 3,
+      "strict_decrease": 381,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 22,
+      "window_checks": 384,
+      "strict_increase": 4,
+      "strict_decrease": 380,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 23,
+      "window_checks": 384,
+      "strict_increase": 2,
+      "strict_decrease": 380,
+      "neutral": 2,
+      "inconclusive": 0
+    },
+    {
+      "id": 24,
+      "window_checks": 384,
+      "strict_increase": 18,
+      "strict_decrease": 366,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 25,
+      "window_checks": 384,
+      "strict_increase": 7,
+      "strict_decrease": 377,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 26,
+      "window_checks": 384,
+      "strict_increase": 21,
+      "strict_decrease": 363,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 27,
+      "window_checks": 384,
+      "strict_increase": 4,
+      "strict_decrease": 380,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 28,
+      "window_checks": 384,
+      "strict_increase": 2,
+      "strict_decrease": 382,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 29,
+      "window_checks": 384,
+      "strict_increase": 2,
+      "strict_decrease": 382,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 30,
+      "window_checks": 384,
+      "strict_increase": 9,
+      "strict_decrease": 351,
+      "neutral": 24,
+      "inconclusive": 0
+    },
+    {
+      "id": 31,
+      "window_checks": 384,
+      "strict_increase": 34,
+      "strict_decrease": 350,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 32,
+      "window_checks": 384,
+      "strict_increase": 109,
+      "strict_decrease": 275,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 33,
+      "window_checks": 384,
+      "strict_increase": 11,
+      "strict_decrease": 373,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 34,
+      "window_checks": 384,
+      "strict_increase": 5,
+      "strict_decrease": 379,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 35,
+      "window_checks": 384,
+      "strict_increase": 16,
+      "strict_decrease": 368,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 36,
+      "window_checks": 384,
+      "strict_increase": 29,
+      "strict_decrease": 355,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 37,
+      "window_checks": 384,
+      "strict_increase": 40,
+      "strict_decrease": 344,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 38,
+      "window_checks": 384,
+      "strict_increase": 54,
+      "strict_decrease": 330,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 39,
+      "window_checks": 384,
+      "strict_increase": 71,
+      "strict_decrease": 313,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 40,
+      "window_checks": 384,
+      "strict_increase": 95,
+      "strict_decrease": 289,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 41,
+      "window_checks": 384,
+      "strict_increase": 235,
+      "strict_decrease": 149,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 42,
+      "window_checks": 384,
+      "strict_increase": 193,
+      "strict_decrease": 191,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 43,
+      "window_checks": 384,
+      "strict_increase": 38,
+      "strict_decrease": 346,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 44,
+      "window_checks": 384,
+      "strict_increase": 36,
+      "strict_decrease": 348,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 45,
+      "window_checks": 384,
+      "strict_increase": 31,
+      "strict_decrease": 353,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 46,
+      "window_checks": 384,
+      "strict_increase": 34,
+      "strict_decrease": 350,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 47,
+      "window_checks": 384,
+      "strict_increase": 31,
+      "strict_decrease": 353,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 48,
+      "window_checks": 384,
+      "strict_increase": 21,
+      "strict_decrease": 363,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 49,
+      "window_checks": 384,
+      "strict_increase": 21,
+      "strict_decrease": 363,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 50,
+      "window_checks": 384,
+      "strict_increase": 38,
+      "strict_decrease": 346,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 51,
+      "window_checks": 384,
+      "strict_increase": 36,
+      "strict_decrease": 348,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 52,
+      "window_checks": 384,
+      "strict_increase": 61,
+      "strict_decrease": 323,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 53,
+      "window_checks": 384,
+      "strict_increase": 79,
+      "strict_decrease": 305,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 54,
+      "window_checks": 384,
+      "strict_increase": 19,
+      "strict_decrease": 365,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 55,
+      "window_checks": 384,
+      "strict_increase": 36,
+      "strict_decrease": 348,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 56,
+      "window_checks": 384,
+      "strict_increase": 28,
+      "strict_decrease": 356,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 57,
+      "window_checks": 384,
+      "strict_increase": 31,
+      "strict_decrease": 353,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 58,
+      "window_checks": 384,
+      "strict_increase": 31,
+      "strict_decrease": 353,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": 59,
+      "window_checks": 384,
+      "strict_increase": 12,
+      "strict_decrease": 372,
+      "neutral": 0,
+      "inconclusive": 0
+    },
+    {
+      "id": "0-shortcut",
+      "window_checks": 384,
+      "strict_increase": 108,
+      "strict_decrease": 276,
+      "neutral": 0,
+      "inconclusive": 0
+    }
+  ]
+}
