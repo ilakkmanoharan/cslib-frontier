@@ -41,3 +41,7 @@ The following existing owner-side PRs receive the M-N material or appropriate ro
 - https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/19 — routing rules only; no GFG manuscript or source.
 
 These are owner-side research PRs, not claims of upstream acceptance or merge. Existing branches are reused to avoid duplicate PRs.
+
+## FINAL supervening Lean verification — PASS
+The corrected run at commit c8b93dc0ea72f955246e68b455f2fcf53b22ce03 completed successfully, including Kernel and axiom audit. Job: https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51881293739/job/160400991601.
+All eight audited new declarations depend only on propext, Classical.choice, Quot.sound (record_actual_survivor uses only propext and Quot.sound). No sorryAx or nonstandard axioms in the checked declarations; the workflow's forbidden-axiom gate passed. This supersedes the pending verification entries above without changing the immutable v1.0 deposit. The result is a verified **conditional reduction**, not a proof of strict-survivor sparsity, unrestricted cycle exclusion, or full convergence. Exact arithmetic enumerator remains computationally verified, not fully formalized in Lean.

@@ -4,3 +4,16 @@ Repair commit 60283088cffaba2f082067a4e33a36355f77bfbb at run https://github.com
 
 ## Live update after deposit
 Revised run 51880670431 failed solely at orbit_add. Four core lemmas (record_count_bound, logarithmic_count_bound, not_logSparse, last_exit) printed only foundational axioms; downstream orbit-dependent results reported sorryAx. Second repair commit c8b93dc0ea72f955246e68b455f2fcf53b22ce03 uses definitional reduction and congrArg, with fresh run https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51881293739 pending. The original DOI release is immutable, and its earlier packaging-status receipt remains accurate.
+
+## FINAL PASS (supersedes earlier statuses)
+https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51881293739/job/160400991601
+Checked commit c8b93dc0ea72f955246e68b455f2fcf53b22ce03, Lean 4.19.0 / Mathlib v4.19.0. Job SUCCESS; all steps SUCCESS. Output:
+- record_count_bound: [propext, Classical.choice, Quot.sound]
+- logarithmic_count_bound: [propext, Classical.choice, Quot.sound]
+- not_logSparse: [propext, Classical.choice, Quot.sound]
+- last_exit: [propext, Classical.choice, Quot.sound]
+- record_actual_survivor: [propext, Quot.sound]
+- not_logSparse_actual: [propext, Classical.choice, Quot.sound]
+- no_injective_of_barrier: [propext, Classical.choice, Quot.sound]
+- convergence_of_logSparse_and_cycle_exclusion: [propext, Classical.choice, Quot.sound]
+No sorryAx or forbidden axioms in audited theorems; the workflow gate succeeded. This is a conditional convergence reduction; arithmetic sparsity and unrestricted cycle hypotheses remain open.
