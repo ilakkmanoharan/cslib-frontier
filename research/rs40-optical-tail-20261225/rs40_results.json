@@ -1,0 +1,21 @@
+{
+  "total_checks": 35793,
+  "checks": {
+    "exact odd center gap": 27744,
+    "exact moment support margin": 161,
+    "exact signed initial algebra": 1000,
+    "exact optical envelope": 1000,
+    "exact signed scalar flux": 1000,
+    "exact balanced cutoff exponents": 648,
+    "synthetic angular endpoint integral": 200,
+    "synthetic focusing ODE envelope": 2020,
+    "synthetic derivative-tail envelope": 2020
+  },
+  "feasible_cutoff_cases": 339,
+  "obstructed_cutoff_cases": 309,
+  "angular_max_error_over_bound": 0.9893582466233823,
+  "quadrature_reported_max_error": 7.284827413266908e-09,
+  "focusing_max_slack_violation": 0.0,
+  "focusing_refinement_max_relative_difference": 3.7894987148234804e-10,
+  "scope": "exact arithmetic and synthetic numerical checks; not Lean kernel verification, continuum Einstein\u2013scalar simulation, or observations"
+}

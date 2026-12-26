@@ -1,0 +1,6 @@
+RS-40: 20 candidate restricted declarations, no explicit sorry/admit/custom axiom declarations in extension.
+Standalone module and cumulative version supplied.
+Kernel status: pending. No local Lean executable found, and canonical Mathlib fork workflows were previously disabled; no new successful run observed. Prior RS-38 verified 525 unique declarations; RS-39 24 candidates were not verified. Do not infer 569 passing declarations from candidate counts.
+The continuum Fourier, elliptic, Raychaudhuri, stationary-phase/IBP and analytic arguments are not mechanized.
+Canonical PR: https://github.com/ilakkmanoharan/mathlib4/pull/11
+Prior successful RS-38 evidence: https://github.com/ilakkmanoharan/mathlib4/actions/runs/51866939976
