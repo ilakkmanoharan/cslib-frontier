@@ -139,3 +139,14 @@ Canonical code: https://github.com/ilakkmanoharan/FractalDynamicsAtlas/commit/ec
 - [x] Five discrete Lean declarations verified, all canonical CI jobs passed; Zenodo and CCChallenge receipts verified. SciLayer main updated; live deployment unconfirmed. See AR_VERIFICATION_RECEIPT.md.
 
 Canonical source: https://github.com/ilakkmanoharan/FractalDynamicsAtlas/commit/3c18a36dee5dbfe94be1cbf7bfa43852e62a591a
+
+## AR-E: Adjacent record cylinders and the finite balanced-chain obstruction (2026-12-25 CT)
+- [x] AR-E1 exact bidirectional CRT central cylinder, product modulus for shortcut Collatz; joint gap increments.
+- [x] AR-E2 complete finite word-pair decision by arithmetic interval clipping and collision-root exclusions.
+- [x] AR-E3 constructive arbitrarily long finite balanced chains with arbitrarily small relative gaps and uniform relative height bound.
+- [x] AR-E4 fixed-seed repeated-word obstruction, without claiming irregular-word exclusion.
+- [x] AR-E5 exact finite census, 7,808 catalogue cases, 6 local regression tests passed.
+- [ ] AR-E6 fixed-seed multiscale irregular-chain exclusion, unrestricted competing cycles, full analytical Lean formalization OPEN. No complete Collatz proof.
+- [ ] Lean CI and publication receipts pending.
+
+Canonical pinned source: https://github.com/ilakkmanoharan/FractalDynamicsAtlas/commit/393e65943f0c15704fd5207303a147e1fac183d8
