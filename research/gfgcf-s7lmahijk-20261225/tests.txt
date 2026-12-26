@@ -1,0 +1,11 @@
+test_countermodel_exact (test_records.RecordTests.test_countermodel_exact) ... ok
+test_cycle_evidence_totals (test_records.RecordTests.test_cycle_evidence_totals) ... ok
+test_duplicate_minima_not_local_gap (test_records.RecordTests.test_duplicate_minima_not_local_gap) ... ok
+test_replay_records (test_records.RecordTests.test_replay_records) ... ok
+test_shift_cell (test_records.RecordTests.test_shift_cell) ... ok
+test_strict_gap_cell_exhaustive_small_maps (test_records.RecordTests.test_strict_gap_cell_exhaustive_small_maps) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.611s
+
+OK

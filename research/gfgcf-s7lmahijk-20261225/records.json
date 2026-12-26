@@ -1,0 +1,660 @@
+{
+  "scope": "60 reconstructed maps and shortcut Collatz clock",
+  "rows": [
+    {
+      "id": 0,
+      "name": "Classical Collatz (ordinary)",
+      "prime_block": 2,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 37,
+      "displacement_checks": 37,
+      "group_checks": 16,
+      "max_observed_finite_gap": 31
+    },
+    {
+      "id": 1,
+      "name": "Ternary seven-cycle",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 62,
+      "displacement_checks": 62,
+      "group_checks": 62,
+      "max_observed_finite_gap": 15
+    },
+    {
+      "id": 2,
+      "name": "Sierpi\u0144ski triangle",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 10,
+      "displacement_checks": 10,
+      "group_checks": 10,
+      "max_observed_finite_gap": 2
+    },
+    {
+      "id": 3,
+      "name": "Koch curve",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 25,
+      "displacement_checks": 25,
+      "group_checks": 25,
+      "max_observed_finite_gap": 6
+    },
+    {
+      "id": 4,
+      "name": "Cantor dust",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 22,
+      "displacement_checks": 22,
+      "group_checks": 22,
+      "max_observed_finite_gap": 5
+    },
+    {
+      "id": 5,
+      "name": "Vicsek fractal",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 45,
+      "displacement_checks": 45,
+      "group_checks": 45,
+      "max_observed_finite_gap": 10
+    },
+    {
+      "id": 6,
+      "name": "Hexaflake",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 17,
+      "displacement_checks": 17,
+      "group_checks": 17,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 7,
+      "name": "Sierpi\u0144ski carpet",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 17,
+      "displacement_checks": 17,
+      "group_checks": 17,
+      "max_observed_finite_gap": 3
+    },
+    {
+      "id": 8,
+      "name": "Three-of-four Cantor product",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 26,
+      "displacement_checks": 26,
+      "group_checks": 26,
+      "max_observed_finite_gap": 7
+    },
+    {
+      "id": 9,
+      "name": "Pentaflake",
+      "prime_block": 2,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 14,
+      "displacement_checks": 14,
+      "group_checks": 1,
+      "max_observed_finite_gap": 2
+    },
+    {
+      "id": 10,
+      "name": "Gosper curve",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 16,
+      "displacement_checks": 16,
+      "group_checks": 16,
+      "max_observed_finite_gap": 7
+    },
+    {
+      "id": 11,
+      "name": "Menger sponge",
+      "prime_block": 2,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 17,
+      "displacement_checks": 17,
+      "group_checks": 5,
+      "max_observed_finite_gap": 8
+    },
+    {
+      "id": 12,
+      "name": "Terdragon",
+      "prime_block": 2,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 11,
+      "displacement_checks": 11,
+      "group_checks": 2,
+      "max_observed_finite_gap": 2
+    },
+    {
+      "id": 13,
+      "name": "Hilbert curve",
+      "prime_block": 2,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 15,
+      "displacement_checks": 15,
+      "group_checks": 2,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 14,
+      "name": "Sierpi\u0144ski pentagon",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 20,
+      "displacement_checks": 20,
+      "group_checks": 20,
+      "max_observed_finite_gap": 2
+    },
+    {
+      "id": 15,
+      "name": "Sierpi\u0144ski hexagon",
+      "prime_block": 3,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 24,
+      "displacement_checks": 24,
+      "group_checks": 4,
+      "max_observed_finite_gap": 7
+    },
+    {
+      "id": 16,
+      "name": "Minkowski sausage",
+      "prime_block": 2,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 23,
+      "displacement_checks": 23,
+      "group_checks": 6,
+      "max_observed_finite_gap": 3
+    },
+    {
+      "id": 17,
+      "name": "Two-by-five Cantor product",
+      "prime_block": 3,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 20,
+      "displacement_checks": 20,
+      "group_checks": 0,
+      "max_observed_finite_gap": 3
+    },
+    {
+      "id": 18,
+      "name": "Three-by-four Cantor product",
+      "prime_block": 2,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 24,
+      "displacement_checks": 24,
+      "group_checks": 6,
+      "max_observed_finite_gap": 7
+    },
+    {
+      "id": 19,
+      "name": "Four-by-five Cantor product",
+      "prime_block": 2,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 35,
+      "displacement_checks": 35,
+      "group_checks": 12,
+      "max_observed_finite_gap": 6
+    },
+    {
+      "id": 20,
+      "name": "Eleven-of-thirteen Cantor set",
+      "prime_block": 2,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 35,
+      "displacement_checks": 35,
+      "group_checks": 14,
+      "max_observed_finite_gap": 6
+    },
+    {
+      "id": 21,
+      "name": "Thirteen-of-fifteen Cantor set",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 41,
+      "displacement_checks": 41,
+      "group_checks": 41,
+      "max_observed_finite_gap": 3
+    },
+    {
+      "id": 22,
+      "name": "Three-by-five Cantor product",
+      "prime_block": 2,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 14,
+      "displacement_checks": 14,
+      "group_checks": 7,
+      "max_observed_finite_gap": 2
+    },
+    {
+      "id": 23,
+      "name": "Four-by-four Cantor product",
+      "prime_block": 64,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 13,
+      "displacement_checks": 13,
+      "group_checks": 0,
+      "max_observed_finite_gap": 10
+    },
+    {
+      "id": 24,
+      "name": "Quadratic Koch",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 6,
+      "displacement_checks": 6,
+      "group_checks": 6,
+      "max_observed_finite_gap": 4
+    },
+    {
+      "id": 25,
+      "name": "Revised Peano",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 14,
+      "displacement_checks": 14,
+      "group_checks": 14,
+      "max_observed_finite_gap": 3
+    },
+    {
+      "id": 26,
+      "name": "Revised Sierpi\u0144ski arrowhead",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 12,
+      "displacement_checks": 12,
+      "group_checks": 12,
+      "max_observed_finite_gap": 2
+    },
+    {
+      "id": 27,
+      "name": "17-of-35 Cantor",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 38,
+      "displacement_checks": 38,
+      "group_checks": 38,
+      "max_observed_finite_gap": 8
+    },
+    {
+      "id": 28,
+      "name": "19-of-39 Cantor",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 38,
+      "displacement_checks": 38,
+      "group_checks": 38,
+      "max_observed_finite_gap": 8
+    },
+    {
+      "id": 29,
+      "name": "23-of-47 Cantor",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 8,
+      "displacement_checks": 8,
+      "group_checks": 8,
+      "max_observed_finite_gap": 4
+    },
+    {
+      "id": 30,
+      "name": "Hilbert octant",
+      "prime_block": 2,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 12,
+      "displacement_checks": 12,
+      "group_checks": 0,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 31,
+      "name": "Vicsek corners and center",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 20,
+      "displacement_checks": 20,
+      "group_checks": 20,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 32,
+      "name": "Ternary Cantor endpoints",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 57,
+      "displacement_checks": 57,
+      "group_checks": 57,
+      "max_observed_finite_gap": 34
+    },
+    {
+      "id": 33,
+      "name": "Binary Sierpinski triangle",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 28,
+      "displacement_checks": 28,
+      "group_checks": 28,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 34,
+      "name": "Deleted cells d=2",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 14,
+      "displacement_checks": 14,
+      "group_checks": 14,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 35,
+      "name": "Deleted cells d=3",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 13,
+      "displacement_checks": 13,
+      "group_checks": 13,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 36,
+      "name": "Deleted cells d=4",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 34,
+      "displacement_checks": 34,
+      "group_checks": 34,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 37,
+      "name": "Deleted cells d=5",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 160,
+      "displacement_checks": 160,
+      "group_checks": 160,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 38,
+      "name": "Deleted cells d=6",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 211,
+      "displacement_checks": 211,
+      "group_checks": 211,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 39,
+      "name": "Deleted cells d=7",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 692,
+      "displacement_checks": 692,
+      "group_checks": 692,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 40,
+      "name": "Deleted cells d=8",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 555,
+      "displacement_checks": 555,
+      "group_checks": 555,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 41,
+      "name": "Deleted cells d=9",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 852,
+      "displacement_checks": 852,
+      "group_checks": 852,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 42,
+      "name": "Deleted cells d=10",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 794,
+      "displacement_checks": 794,
+      "group_checks": 794,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 43,
+      "name": "Thue-Morse d=2",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 24,
+      "displacement_checks": 24,
+      "group_checks": 24,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 44,
+      "name": "Thue-Morse d=3",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 31,
+      "displacement_checks": 31,
+      "group_checks": 31,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 45,
+      "name": "Thue-Morse d=4",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 30,
+      "displacement_checks": 30,
+      "group_checks": 30,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 46,
+      "name": "Thue-Morse d=5",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 24,
+      "displacement_checks": 24,
+      "group_checks": 24,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 47,
+      "name": "Thue-Morse d=6",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 11,
+      "displacement_checks": 11,
+      "group_checks": 11,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 48,
+      "name": "Thue-Morse d=7",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 36,
+      "displacement_checks": 36,
+      "group_checks": 36,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 49,
+      "name": "Thue-Morse d=8",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 34,
+      "displacement_checks": 34,
+      "group_checks": 34,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 50,
+      "name": "Thue-Morse d=9",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 14,
+      "displacement_checks": 14,
+      "group_checks": 14,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 51,
+      "name": "Thue-Morse d=10",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 18,
+      "displacement_checks": 18,
+      "group_checks": 18,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 52,
+      "name": "Bedford-McMullen carpet",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 16,
+      "displacement_checks": 16,
+      "group_checks": 16,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 53,
+      "name": "Pascal cells modulo 3",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 23,
+      "displacement_checks": 23,
+      "group_checks": 23,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 54,
+      "name": "Fibonacci-word curve",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 15,
+      "displacement_checks": 15,
+      "group_checks": 15,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 55,
+      "name": "Paperfolding dragon",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 18,
+      "displacement_checks": 18,
+      "group_checks": 18,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 56,
+      "name": "Vicsek cross adjacency",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 26,
+      "displacement_checks": 26,
+      "group_checks": 26,
+      "max_observed_finite_gap": 10
+    },
+    {
+      "id": 57,
+      "name": "Rauzy substitution",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 19,
+      "displacement_checks": 19,
+      "group_checks": 19,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 58,
+      "name": "Sierpinski tetrahedron omitted-corner weights",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 15,
+      "displacement_checks": 15,
+      "group_checks": 15,
+      "max_observed_finite_gap": 1
+    },
+    {
+      "id": 59,
+      "name": "Koch turns at two scales",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 23,
+      "displacement_checks": 23,
+      "group_checks": 23,
+      "max_observed_finite_gap": 2
+    },
+    {
+      "id": "0-shortcut",
+      "name": "Classical Collatz (shortcut)",
+      "prime_block": 1,
+      "word_membership_checks": 540,
+      "finite_gap_checks": 39,
+      "displacement_checks": 39,
+      "group_checks": 39,
+      "max_observed_finite_gap": 28
+    }
+  ],
+  "countermodel": {
+    "id": "barrier",
+    "name": "Even-invariant countermodel",
+    "m": 6,
+    "a": [
+      8,
+      1,
+      8,
+      1,
+      8,
+      1
+    ],
+    "b": [
+      0,
+      1,
+      4,
+      1,
+      6,
+      1
+    ],
+    "c": [
+      1
+    ]
+  },
+  "countermodel_prime_certificate": [
+    {
+      "prime": 3,
+      "block": 1,
+      "deficit": 1
+    }
+  ],
+  "countermodel_first_12_states": [
+    2,
+    4,
+    6,
+    8,
+    12,
+    16,
+    22,
+    30,
+    40,
+    54,
+    72,
+    96
+  ]
+}

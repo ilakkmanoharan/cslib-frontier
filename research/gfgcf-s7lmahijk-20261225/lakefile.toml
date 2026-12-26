@@ -1,0 +1,6 @@
+name = "gfgijk"
+version = "0.1.0"
+defaultTargets = ["GFG10PR7S7LMAHIJK"]
+
+[[lean_lib]]
+name = "GFG10PR7S7LMAHIJK"

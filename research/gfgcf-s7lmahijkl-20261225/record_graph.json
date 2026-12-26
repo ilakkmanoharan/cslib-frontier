@@ -1,0 +1,1063 @@
+[
+  {
+    "id": 0,
+    "name": "Classical Collatz (ordinary)",
+    "max_cell_length": 3,
+    "cells": 2,
+    "auxiliary_nodes": 2,
+    "logical_edges": 2,
+    "stored_edges": 5,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 1,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": 1,
+    "name": "Ternary seven-cycle",
+    "max_cell_length": 3,
+    "cells": 2,
+    "auxiliary_nodes": 1,
+    "logical_edges": 4,
+    "stored_edges": 4,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 2,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Sierpi\u0144ski triangle",
+    "max_cell_length": 3,
+    "cells": 1,
+    "auxiliary_nodes": 1,
+    "logical_edges": 1,
+    "stored_edges": 2,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 1,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Koch curve",
+    "max_cell_length": 3,
+    "cells": 2,
+    "auxiliary_nodes": 1,
+    "logical_edges": 4,
+    "stored_edges": 4,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 2,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      2
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Cantor dust",
+    "max_cell_length": 3,
+    "cells": 2,
+    "auxiliary_nodes": 1,
+    "logical_edges": 4,
+    "stored_edges": 4,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 2,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      2
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Vicsek fractal",
+    "max_cell_length": 3,
+    "cells": 3,
+    "auxiliary_nodes": 1,
+    "logical_edges": 9,
+    "stored_edges": 6,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 3,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Hexaflake",
+    "max_cell_length": 3,
+    "cells": 6,
+    "auxiliary_nodes": 3,
+    "logical_edges": 36,
+    "stored_edges": 24,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 6,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Sierpi\u0144ski carpet",
+    "max_cell_length": 3,
+    "cells": 4,
+    "auxiliary_nodes": 2,
+    "logical_edges": 16,
+    "stored_edges": 12,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 4,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      4
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Three-of-four Cantor product",
+    "max_cell_length": 2,
+    "cells": 6,
+    "auxiliary_nodes": 2,
+    "logical_edges": 36,
+    "stored_edges": 18,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 6,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      2
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Pentaflake",
+    "max_cell_length": 3,
+    "cells": 2,
+    "auxiliary_nodes": 1,
+    "logical_edges": 4,
+    "stored_edges": 4,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 2,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      2
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Gosper curve",
+    "max_cell_length": 3,
+    "cells": 4,
+    "auxiliary_nodes": 2,
+    "logical_edges": 16,
+    "stored_edges": 12,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 4,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      4
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Menger sponge",
+    "max_cell_length": 2,
+    "cells": 20,
+    "auxiliary_nodes": 16,
+    "logical_edges": 209,
+    "stored_edges": 85,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 14,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": [
+      [
+        5,
+        12
+      ],
+      [
+        14
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "expanding_unit_self_loop": [
+      2
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Terdragon",
+    "max_cell_length": 3,
+    "cells": 1,
+    "auxiliary_nodes": 1,
+    "logical_edges": 1,
+    "stored_edges": 2,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 1,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Hilbert curve",
+    "max_cell_length": 3,
+    "cells": 1,
+    "auxiliary_nodes": 1,
+    "logical_edges": 1,
+    "stored_edges": 2,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 1,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Sierpi\u0144ski pentagon",
+    "max_cell_length": 3,
+    "cells": 3,
+    "auxiliary_nodes": 2,
+    "logical_edges": 9,
+    "stored_edges": 9,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 3,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Sierpi\u0144ski hexagon",
+    "max_cell_length": 3,
+    "cells": 5,
+    "auxiliary_nodes": 11,
+    "logical_edges": 10,
+    "stored_edges": 25,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 2,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      3
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Minkowski sausage",
+    "max_cell_length": 3,
+    "cells": 4,
+    "auxiliary_nodes": 9,
+    "logical_edges": 8,
+    "stored_edges": 18,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 2,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      7
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Two-by-five Cantor product",
+    "max_cell_length": 2,
+    "cells": 3,
+    "auxiliary_nodes": 5,
+    "logical_edges": 7,
+    "stored_edges": 12,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 3,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": [
+      [
+        1,
+        8
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Three-by-four Cantor product",
+    "max_cell_length": 2,
+    "cells": 3,
+    "auxiliary_nodes": 6,
+    "logical_edges": 3,
+    "stored_edges": 11,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 1,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      4
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Four-by-five Cantor product",
+    "max_cell_length": 2,
+    "cells": 2,
+    "auxiliary_nodes": 4,
+    "logical_edges": 4,
+    "stored_edges": 8,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 2,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      4
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Eleven-of-thirteen Cantor set",
+    "max_cell_length": 2,
+    "cells": 2,
+    "auxiliary_nodes": 4,
+    "logical_edges": 2,
+    "stored_edges": 6,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 1,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      3
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Thirteen-of-fifteen Cantor set",
+    "max_cell_length": 2,
+    "cells": 1,
+    "auxiliary_nodes": 1,
+    "logical_edges": 1,
+    "stored_edges": 2,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 1,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      6
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Three-by-five Cantor product",
+    "max_cell_length": 2,
+    "cells": 5,
+    "auxiliary_nodes": 4,
+    "logical_edges": 25,
+    "stored_edges": 20,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 5,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      7
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Four-by-four Cantor product",
+    "max_cell_length": 2,
+    "cells": 3,
+    "auxiliary_nodes": 4,
+    "logical_edges": 6,
+    "stored_edges": 10,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 2,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      7
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Quadratic Koch",
+    "max_cell_length": 3,
+    "cells": 3,
+    "auxiliary_nodes": 3,
+    "logical_edges": 9,
+    "stored_edges": 12,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 3,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Revised Peano",
+    "max_cell_length": 2,
+    "cells": 2,
+    "auxiliary_nodes": 2,
+    "logical_edges": 4,
+    "stored_edges": 6,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 2,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Revised Sierpi\u0144ski arrowhead",
+    "max_cell_length": 3,
+    "cells": 1,
+    "auxiliary_nodes": 1,
+    "logical_edges": 1,
+    "stored_edges": 2,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 1,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 27,
+    "name": "17-of-35 Cantor",
+    "max_cell_length": 2,
+    "cells": 4,
+    "auxiliary_nodes": 2,
+    "logical_edges": 16,
+    "stored_edges": 12,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 4,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 28,
+    "name": "19-of-39 Cantor",
+    "max_cell_length": 2,
+    "cells": 1,
+    "auxiliary_nodes": 1,
+    "logical_edges": 1,
+    "stored_edges": 2,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 1,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 29,
+    "name": "23-of-47 Cantor",
+    "max_cell_length": 2,
+    "cells": 2,
+    "auxiliary_nodes": 2,
+    "logical_edges": 4,
+    "stored_edges": 6,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 2,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Hilbert octant",
+    "max_cell_length": 3,
+    "cells": 1,
+    "auxiliary_nodes": 1,
+    "logical_edges": 1,
+    "stored_edges": 2,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 1,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Vicsek corners and center",
+    "max_cell_length": 2,
+    "cells": 5,
+    "auxiliary_nodes": 1,
+    "logical_edges": 25,
+    "stored_edges": 10,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 5,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      0
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Ternary Cantor endpoints",
+    "max_cell_length": 3,
+    "cells": 2,
+    "auxiliary_nodes": 1,
+    "logical_edges": 4,
+    "stored_edges": 4,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 2,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      0
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Binary Sierpinski triangle",
+    "max_cell_length": 3,
+    "cells": 1,
+    "auxiliary_nodes": 1,
+    "logical_edges": 1,
+    "stored_edges": 2,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 1,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      3
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Deleted cells d=2",
+    "max_cell_length": 2,
+    "cells": 1,
+    "auxiliary_nodes": 1,
+    "logical_edges": 1,
+    "stored_edges": 2,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 1,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      4
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Deleted cells d=3",
+    "max_cell_length": 2,
+    "cells": 7,
+    "auxiliary_nodes": 1,
+    "logical_edges": 49,
+    "stored_edges": 14,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 7,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      4
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Deleted cells d=4",
+    "max_cell_length": 2,
+    "cells": 33,
+    "auxiliary_nodes": 1,
+    "logical_edges": 1089,
+    "stored_edges": 66,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 33,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      4
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Deleted cells d=5",
+    "max_cell_length": 1,
+    "cells": 131,
+    "auxiliary_nodes": 1,
+    "logical_edges": 17161,
+    "stored_edges": 262,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 131,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      4
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Deleted cells d=6",
+    "max_cell_length": 1,
+    "cells": 473,
+    "auxiliary_nodes": 1,
+    "logical_edges": 223729,
+    "stored_edges": 946,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 473,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      4
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Deleted cells d=7",
+    "max_cell_length": 1,
+    "cells": 1611,
+    "auxiliary_nodes": 1,
+    "logical_edges": 2595321,
+    "stored_edges": 3222,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 1611,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      4
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Deleted cells d=8",
+    "max_cell_length": 1,
+    "cells": 5281,
+    "auxiliary_nodes": 1,
+    "logical_edges": 27888961,
+    "stored_edges": 10562,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 5281,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      4
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Deleted cells d=9",
+    "max_cell_length": 1,
+    "cells": 16867,
+    "auxiliary_nodes": 1,
+    "logical_edges": 284495689,
+    "stored_edges": 33734,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 16867,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      4
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Deleted cells d=10",
+    "max_cell_length": 1,
+    "cells": 52905,
+    "auxiliary_nodes": 1,
+    "logical_edges": 2798939025,
+    "stored_edges": 105810,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 52905,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      4
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Thue-Morse d=2",
+    "max_cell_length": 3,
+    "cells": 2,
+    "auxiliary_nodes": 1,
+    "logical_edges": 4,
+    "stored_edges": 4,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 2,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Thue-Morse d=3",
+    "max_cell_length": 3,
+    "cells": 4,
+    "auxiliary_nodes": 1,
+    "logical_edges": 16,
+    "stored_edges": 8,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 4,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Thue-Morse d=4",
+    "max_cell_length": 2,
+    "cells": 8,
+    "auxiliary_nodes": 1,
+    "logical_edges": 64,
+    "stored_edges": 16,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 8,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Thue-Morse d=5",
+    "max_cell_length": 2,
+    "cells": 16,
+    "auxiliary_nodes": 1,
+    "logical_edges": 256,
+    "stored_edges": 32,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 16,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Thue-Morse d=6",
+    "max_cell_length": 2,
+    "cells": 32,
+    "auxiliary_nodes": 1,
+    "logical_edges": 1024,
+    "stored_edges": 64,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 32,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Thue-Morse d=7",
+    "max_cell_length": 1,
+    "cells": 64,
+    "auxiliary_nodes": 1,
+    "logical_edges": 4096,
+    "stored_edges": 128,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 64,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Thue-Morse d=8",
+    "max_cell_length": 1,
+    "cells": 128,
+    "auxiliary_nodes": 1,
+    "logical_edges": 16384,
+    "stored_edges": 256,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 128,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Thue-Morse d=9",
+    "max_cell_length": 1,
+    "cells": 256,
+    "auxiliary_nodes": 1,
+    "logical_edges": 65536,
+    "stored_edges": 512,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 256,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Thue-Morse d=10",
+    "max_cell_length": 1,
+    "cells": 512,
+    "auxiliary_nodes": 1,
+    "logical_edges": 262144,
+    "stored_edges": 1024,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 512,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Bedford-McMullen carpet",
+    "max_cell_length": 3,
+    "cells": 4,
+    "auxiliary_nodes": 1,
+    "logical_edges": 16,
+    "stored_edges": 8,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 4,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      0
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Pascal cells modulo 3",
+    "max_cell_length": 2,
+    "cells": 6,
+    "auxiliary_nodes": 1,
+    "logical_edges": 36,
+    "stored_edges": 12,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 6,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      0
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Fibonacci-word curve",
+    "max_cell_length": 2,
+    "cells": 5,
+    "auxiliary_nodes": 1,
+    "logical_edges": 25,
+    "stored_edges": 10,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 5,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Paperfolding dragon",
+    "max_cell_length": 2,
+    "cells": 8,
+    "auxiliary_nodes": 1,
+    "logical_edges": 64,
+    "stored_edges": 16,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 8,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Vicsek cross adjacency",
+    "max_cell_length": 3,
+    "cells": 5,
+    "auxiliary_nodes": 2,
+    "logical_edges": 25,
+    "stored_edges": 15,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 5,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      2
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Rauzy substitution",
+    "max_cell_length": 3,
+    "cells": 3,
+    "auxiliary_nodes": 1,
+    "logical_edges": 9,
+    "stored_edges": 6,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 3,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Sierpinski tetrahedron omitted-corner weights",
+    "max_cell_length": 3,
+    "cells": 4,
+    "auxiliary_nodes": 1,
+    "logical_edges": 16,
+    "stored_edges": 8,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 4,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      3
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Koch turns at two scales",
+    "max_cell_length": 2,
+    "cells": 5,
+    "auxiliary_nodes": 1,
+    "logical_edges": 25,
+    "stored_edges": 10,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 5,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      2
+    ]
+  },
+  {
+    "id": "0-shortcut",
+    "name": "Classical Collatz (shortcut)",
+    "max_cell_length": 3,
+    "cells": 2,
+    "auxiliary_nodes": 2,
+    "logical_edges": 4,
+    "stored_edges": 6,
+    "cyclic_sccs": 1,
+    "cyclic_cells": 2,
+    "pair_checks": 100,
+    "joint_checks": 90,
+    "triple_incompatibility": null,
+    "expanding_unit_self_loop": [
+      1
+    ]
+  }
+]

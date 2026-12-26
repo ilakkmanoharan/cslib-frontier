@@ -1,0 +1,54 @@
+name: GFG K-L record-cell graph and real height
+on:
+  pull_request:
+    paths:
+      - 'research/gfgcf-s7lmahijkl-20261225/**'
+      - '.github/workflows/gfgcf-s7lmahijkl.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: research/gfgcf-s7lmahijkl-20261225
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exact arithmetic and progression covers
+        run: |
+          set -eu
+          cc -O3 -Wall -Wextra -std=c11 cylinder_descent.c -o /tmp/gfgkl-cylinder
+          python3 record_graph.py > /tmp/kl-graph.json
+          cmp record_graph.json /tmp/kl-graph.json
+          python3 cycles_9_10.py > /tmp/kl-thresholds.json
+          cmp thresholds.json /tmp/kl-thresholds.json
+          python3 run_cycle_cover.py /tmp/gfgkl-cylinder > /tmp/kl-cycles.json
+          cmp cycle_cover.json /tmp/kl-cycles.json
+          python3 -m unittest -v test_kl
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: research/gfgcf-s7lmahijkl-20261225
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Lean and Mathlib
+        run: |
+          set -eu
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain leanprover/lean4:v4.19.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.elan/bin:$PATH"
+          lake update
+          lake exe cache get
+      - name: Kernel and axiom audit
+        run: |
+          set -eu
+          lake build GFG10PR7S7LMAHIJK
+          lake env lean GFG10PR7S7LMAHIJKL.lean > /tmp/gfgkl-core.log 2>&1 || { cat /tmp/gfgkl-core.log; exit 1; }
+          lake env lean RealDensityHeight.lean > /tmp/gfgkl-real.log 2>&1 || { cat /tmp/gfgkl-real.log; exit 1; }
+          cat /tmp/gfgkl-core.log /tmp/gfgkl-real.log
+          if grep -E 'sorryAx|Lean\.ofReduceBool|declaration uses .sorry.' /tmp/gfgkl-core.log /tmp/gfgkl-real.log; then exit 1; fi

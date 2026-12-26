@@ -1,0 +1,1 @@
+PASS: all 122 original exact rational thresholds independently match the release; Menger accelerated and independently reproduced. All 122 threshold exclusions and 93 distinct exact covers were replayed successfully.
