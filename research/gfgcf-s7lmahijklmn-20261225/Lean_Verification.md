@@ -1,0 +1,3 @@
+# Lean verification (intermediate receipt)
+Pinned Lean 4.19.0 / Mathlib v4.19.0. First run 51879268090, job 160394559016 at commit 8f14658109ae5090e21b2cff273f54de2afd10ef failed: extra tactic after solved goal, field-simp commutativity, and linarith normalization. It reported no custom axioms for record_count_bound, logarithmic_count_bound and last_exit; not_logSparse had sorryAx caused by unsolved proof. Do not treat failed run as verification.
+Repair commit 60283088cffaba2f082067a4e33a36355f77bfbb, run 51879671841: checker running at time of this receipt. Actual orbit membership, conditional convergence, finite barrier and epsilon/subsequence theorems added. Final pass/failure must be checked independently.
