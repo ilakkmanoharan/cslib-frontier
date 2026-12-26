@@ -1,0 +1,7 @@
+# Final release receipts — December 25, 2026 (Central time)
+- Zenodo **published** preprint (CC BY 4.0), https://doi.org/10.5281/zenodo.25643840, record https://zenodo.org/records/25643840. Verified PDF MD5 fec883b295c14392ce7ef7787c2ad88b and ZIP MD5 3cd514a65c43f3b84c152d24ba64cf6a in the public record.
+- SciLayer manuscript uploaded successfully for review: https://sci-layer.vercel.app/submissions?submitted=reverse-productive-preimage-trees-and-the-logarithmic-survivor-cardinality-obstruction-my3owwjc ; public indexing not verified.
+- CCChallenge bibliographic listing https://ccchallenge.org/#Manoharan2026-12-25n ; final DOI attached, not a formalization acceptance.
+- Canonical Lean CI PASS: https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51871526098/job/160369635314 ; four explicit new theorem axiom reports, no admitted/custom axioms. Full cycle audit 122/122 completed exact threshold and covers; unrestricted cycle count and L-M4 remain open.
+- alphaXiv: unrelated pending author/originality attestation draft preserved; no new submission. arXiv: requires author-controlled eligibility/review, not submitted. Figshare: avoid duplicate DOI deposit. External research fork PRs are personal fork archives, not upstream submissions. No claim of priority or peer-reviewed acceptance.
+- ZIP's publication.json dated at assembly records reservation before publication; this sidecar records the later successful publication without modifying the immutable deposited files.

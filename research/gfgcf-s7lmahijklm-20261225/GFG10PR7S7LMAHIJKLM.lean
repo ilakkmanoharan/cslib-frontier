@@ -73,7 +73,7 @@ theorem record_cardinality_certificate (f : ℕ → ℕ) (hf : Function.Injectiv
     exact ⟨recordTime f i, record_time_record f hf i, rfl⟩
 
 /-- Local gap ending at a true strict record is exactly a consecutive record gap. -/
-theorem reverse_gap_record (f : ℕ → ℕ) (i j : ℕ) (hij : i < j)
+theorem reverse_gap_record (f : ℕ → ℕ) (i j : ℕ) (_hij : i < j)
     (h : f i < f j) (hlocal : ∀ k, i < k → k < j → f j < f k)
     (hj : StrictRecord f j) :
     StrictRecord f i ∧ (∀ k, i < k → k < j → ¬ StrictRecord f k) := by
@@ -109,10 +109,10 @@ theorem short_gap_quantum (A D Q x y B : ℤ)
   · nlinarith
 
 /-- Real group budget: split the gaps into long-duration and short-gain events. -/
-theorem real_group_budget (g : ℕ → ℕ) (h : ℕ → ℝ) (K : ℕ) (λ : ℝ)
-    (hλ : 0 < λ) (hm : ∀ i, h i ≤ h (i+1))
-    (hs : ∀ i, g i ≤ K → λ ≤ h (i+1)-h i) :
-    ∀ n, (n:ℝ) ≤ (totalLag g n : ℝ)/((K:ℝ)+1)+(h n-h 0)/λ := by
+theorem real_group_budget (g : ℕ → ℕ) (h : ℕ → ℝ) (K : ℕ) (lam : ℝ)
+    (hlam : 0 < lam) (hm : ∀ i, h i ≤ h (i+1))
+    (hs : ∀ i, g i ≤ K → lam ≤ h (i+1)-h i) :
+    ∀ n : ℕ, (n:ℝ) ≤ (totalLag g n : ℝ)/((K:ℝ)+1)+(h n-h 0)/lam := by
   have hd : 0 < (K:ℝ)+1 := by positivity
   intro n
   induction n with
@@ -120,10 +120,10 @@ theorem real_group_budget (g : ℕ → ℕ) (h : ℕ → ℝ) (K : ℕ) (λ : �
   | succ n ih =>
     have hinc : 0 ≤ h (n+1)-h n := sub_nonneg.mpr (hm n)
     have hg : 0 ≤ (g n:ℝ)/((K:ℝ)+1) := by positivity
-    have hh : 0 ≤ (h (n+1)-h n)/λ := div_nonneg hinc (le_of_lt hλ)
-    have hstep : 1 ≤ (g n:ℝ)/((K:ℝ)+1)+(h (n+1)-h n)/λ := by
+    have hh : 0 ≤ (h (n+1)-h n)/lam := div_nonneg hinc (le_of_lt hlam)
+    have hstep : 1 ≤ (g n:ℝ)/((K:ℝ)+1)+(h (n+1)-h n)/lam := by
       by_cases hc : g n ≤ K
-      · have hg' : 1 ≤ (h (n+1)-h n)/λ := (le_div_iff₀ hλ).2 (by simpa using hs n hc)
+      · have hg' : 1 ≤ (h (n+1)-h n)/lam := (le_div_iff₀ hlam).2 (by simpa using hs n hc)
         linarith
       · have hc' : K+1 ≤ g n := by omega
         have hc'' : (K:ℝ)+1 ≤ (g n:ℝ) := by exact_mod_cast hc'

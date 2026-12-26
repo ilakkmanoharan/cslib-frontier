@@ -7,4 +7,4 @@ Repeat completed covers: python3 run_partial_cover.py /tmp/gfglm-cylinder > rebu
 Full threshold run (can be expensive): python3 cycles_11_12.py > thresholds.json
 Full cover (only after full thresholds): python3 run_cycle_cover.py /tmp/gfglm-cylinder > cycle_cover.json
 Lean: lake update; lake exe cache get; lake build GFG10PR7S7LMAHIJK; lake env lean GFG10PR7S7LMAHIJKLM.lean
-See Lean_Verification.md for actual verification status, CYCLE_AUDIT.md for partial cases, MILESTONES.md, and the paper. SHA256SUMS records exact files.
+See Lean_Verification.md for actual verification status, CYCLE_AUDIT.md for all 122 cases, MILESTONES.md, and the paper. SHA256SUMS records exact files.
