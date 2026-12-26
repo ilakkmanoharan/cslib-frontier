@@ -1,0 +1,4 @@
+RS-39 candidate Lean certificates (24 new restricted declarations).
+Canonical candidate commit: 77bf4b18c983d3e73d92b1d771d835d2cea98c8b
+Cumulative module Git blob: 1d664f3ad95bfa713ad832330dd8a66ee5db6a60
+Status: candidate source pushed to canonical PR; this revision has not yet been verified by a successful Lean checker run. No claim of new verified declarations is made. Prior RS-38 passing evidence is at https://github.com/ilakkmanoharan/mathlib4/actions/runs/51866939976.

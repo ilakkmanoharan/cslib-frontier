@@ -1,0 +1,132 @@
+{
+  "scope": "Synthetic discrete, exact algebra, representative scalar Jacobi ODEs and cutoff exponents. No actual spacetime simulation or detector data.",
+  "counts": {
+    "odd_centers_n1": 4,
+    "odd_centers_n3": 20,
+    "odd_centers_n5": 56,
+    "odd_centers_n7": 120,
+    "odd_centers_n9": 220,
+    "odd_centers_n11": 364,
+    "odd_centers_n13": 560,
+    "odd_centers_n15": 816,
+    "odd_centers_n17": 1140,
+    "odd_centers_n19": 1540,
+    "odd_centers_n21": 2024,
+    "odd_centers_n23": 2600,
+    "odd_centers_n25": 3276,
+    "odd_centers_n27": 4060,
+    "odd_centers_n29": 4960,
+    "odd_centers_n31": 5984,
+    "radial_rational": 1500,
+    "signed_mass_polynomials": 500,
+    "jacobi_ode_cases": 6,
+    "diagonal_exact": 312
+  },
+  "total": 30062,
+  "minimum_center_squared": {
+    "1": "9/16",
+    "3": "9/16",
+    "5": "9/16",
+    "7": "9/16",
+    "9": "9/16",
+    "11": "9/16",
+    "13": "9/16",
+    "15": "9/16",
+    "17": "9/16",
+    "19": "9/16",
+    "21": "9/16",
+    "23": "9/16",
+    "25": "9/16",
+    "27": "9/16",
+    "29": "9/16",
+    "31": "9/16"
+  },
+  "max_radial_bound_ratio": "739925/1019494",
+  "jacobi": [
+    {
+      "a": -0.45,
+      "b": 0.45,
+      "end_normalized_map": 1.406955160867657,
+      "max_deviation": 0.40695516086765693,
+      "bound": 0.8181818181818181,
+      "step_halving_error": 1.5567547251293945e-12
+    },
+    {
+      "a": -0.2,
+      "b": 0.2,
+      "end_normalized_map": 1.1726173117713807,
+      "max_deviation": 0.17261731177138073,
+      "bound": 0.25,
+      "step_halving_error": 3.377298440909726e-13
+    },
+    {
+      "a": -0.05,
+      "b": 0.05,
+      "end_normalized_map": 1.041955498857574,
+      "max_deviation": 0.0419554988575741,
+      "bound": 0.052631578947368425,
+      "step_halving_error": 8.815170815523743e-14
+    },
+    {
+      "a": 0.05,
+      "b": 0.05,
+      "end_normalized_map": 0.9588278574039668,
+      "max_deviation": 0.04117214259603319,
+      "bound": 0.052631578947368425,
+      "step_halving_error": 2.6989521728637555e-13
+    },
+    {
+      "a": 0.2,
+      "b": 0.2,
+      "end_normalized_map": 0.839918051541766,
+      "max_deviation": 0.16008194845823398,
+      "bound": 0.25,
+      "step_halving_error": 3.9324099532223045e-13
+    },
+    {
+      "a": 0.45,
+      "b": 0.45,
+      "end_normalized_map": 0.6565416047241314,
+      "max_deviation": 0.34345839527586863,
+      "bound": 0.8181818181818181,
+      "step_halving_error": 2.738920201750261e-13
+    }
+  ],
+  "example_diagonal_rates": [
+    {
+      "k": "1",
+      "p": "1/4",
+      "d": "1/2",
+      "s": "8/3",
+      "rate": "1/3"
+    },
+    {
+      "k": "1",
+      "p": "1/4",
+      "d": "3/4",
+      "s": "2",
+      "rate": "1/2"
+    },
+    {
+      "k": "1",
+      "p": "1/4",
+      "d": "1",
+      "s": "8/5",
+      "rate": "3/5"
+    },
+    {
+      "k": "1",
+      "p": "1/4",
+      "d": "5/4",
+      "s": "4/3",
+      "rate": "2/3"
+    },
+    {
+      "k": "1",
+      "p": "1/4",
+      "d": "3/2",
+      "s": "8/7",
+      "rate": "5/7"
+    }
+  ]
+}
