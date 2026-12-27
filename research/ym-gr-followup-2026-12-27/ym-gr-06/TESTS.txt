@@ -1,0 +1,9 @@
+test_averages_fail (__main__.Collapse.test_averages_fail) ... ok
+test_equal_threshold (__main__.Collapse.test_equal_threshold) ... ok
+test_margin (__main__.Collapse.test_margin) ... ok
+test_prefix (__main__.Collapse.test_prefix) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.051s
+
+OK

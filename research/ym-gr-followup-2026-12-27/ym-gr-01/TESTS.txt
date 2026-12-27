@@ -1,0 +1,9 @@
+test_flux_stress (__main__.Stress.test_flux_stress) ... ok
+test_integrated_error (__main__.Stress.test_integrated_error) ... ok
+test_polarization (__main__.Stress.test_polarization) ... ok
+test_sharpness (__main__.Stress.test_sharpness) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.220s
+
+OK

@@ -1,0 +1,9 @@
+test_amplifying_euler (__main__.Feedback.test_amplifying_euler) ... ok
+test_small_gain (__main__.Feedback.test_small_gain) ... ok
+test_stable_euler (__main__.Feedback.test_stable_euler) ... ok
+test_telescoping (__main__.Feedback.test_telescoping) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.018s
+
+OK
