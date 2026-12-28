@@ -1,0 +1,26 @@
+Verified source commit 939c507879a6e7bed7666c4cc8f32f69d4d8f5e9
+Job 161671093536; https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52278042031
+2026-12-28T10:42:01.9704633Z leanprover/lean4:v4.33.1 installed - Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2026-12-28T10:42:02.0515590Z CONJECTURES.md: OK
+2026-12-28T10:42:02.0516203Z HYPOTHESES.md: OK
+2026-12-28T10:42:02.0516691Z LEAN_AUDIT.md: OK
+2026-12-28T10:42:02.0517149Z OPEN_PROBLEMS.md: OK
+2026-12-28T10:42:02.0517920Z PUBLICATION_RECEIPTS.md: OK
+2026-12-28T10:42:02.0518454Z README.md: OK
+2026-12-28T10:42:02.0518882Z REDUCTIONS.md: OK
+2026-12-28T10:42:02.0519330Z RELEASE.md: OK
+2026-12-28T10:42:02.0519924Z Research_Paper.pdf: OK
+2026-12-28T10:42:02.0522427Z evidence/tests.log: OK
+2026-12-28T10:42:02.0522799Z experiments/README.md: OK
+2026-12-28T10:42:02.0523208Z lean/Certificates.lean: OK
+2026-12-28T10:42:02.0523535Z lean-toolchain: OK
+2026-12-28T10:42:02.0524125Z manuscript.md: OK
+2026-12-28T10:42:02.0524799Z tests/test_reductions.py: OK
+2026-12-28T10:42:02.0924959Z Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2026-12-28T10:42:02.8934657Z 'W654.high_energy_budget' depends on axioms: [propext, Quot.sound]
+2026-12-28T10:42:02.8968338Z 'W654.low_mass_budget' depends on axioms: [propext, Quot.sound]
+2026-12-28T10:42:02.8969238Z 'W654.probe_remainder' depends on axioms: [propext, Quot.sound]
+2026-12-28T10:42:03.3591455Z test_quadrature_diagnostic (test_reductions.Tests.test_quadrature_diagnostic) ... ok
+2026-12-28T10:42:03.3592683Z test_resampling (test_reductions.Tests.test_resampling) ... ok
+2026-12-28T10:42:03.3593379Z test_spectral_probe (test_reductions.Tests.test_spectral_probe) ... ok
+2026-12-28T10:42:03.3594704Z Ran 3 tests in 0.060s
