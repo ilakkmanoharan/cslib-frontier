@@ -1,0 +1,5 @@
+# Actual verification 27 December 2026 CT
+Lean 4.19.0 (commit 6caaee842e94), Std only: ten CIRAC declarations compiled on exact CIRAC.lean. Reports in evidence/CIRAC_Lean.log. Only standard propext and Quot.sound (one no axiom); no sorryAx. Actual discrete statements included.
+AR-E6 fresh replay: compile GFGCF.lean then GFG10PR7D5ERARE6.lean with LEAN_PATH=.; fourteen AR-E6 reports plus seven GFGCF base reports in evidence/AR-E6_fresh_Lean.log. Standard propext, Quot.sound, Classical.choice only.
+Historical successful verification was 25 December 2026 CT. Full real-log and Fourier/Mantissa equidistribution, symbolic mechanical word combinatorics, global cycle/divergence exclusion not kernel checked. No Mathlib checkout available in local environment. Independent review not performed.
+First CIRAC compile exposed missing tactics/API and unresolved proofs; corrected them before the successful replay. Final reports reflect only the corrected source, not the failed draft. Re-run exact source with Lean version above.

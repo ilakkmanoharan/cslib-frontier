@@ -1,0 +1,2 @@
+# Research conjectures and hypotheses
+The arbitrary-real phase-decoding and density statement and the cyclic-balanced-word theorem are established analytically in the original AR-E6; their full formalizations are obligations, not new conjectures. The low-complexity and nested-threshold input in the Lean reductions is an explicit hypothesis, NOT known universally. Universal cycle exclusion, joint rotation-residue incompatibility and arbitrary divergence exclusion (CIRAC-07–10) remain open.
