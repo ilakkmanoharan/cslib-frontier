@@ -1,0 +1,7 @@
+2026-12-28T07:48:26.0652569Z leanprover/lean4:v4.33.1 installed - Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2026-12-28T07:48:26.1955799Z Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2026-12-28T07:48:27.8547932Z AUDIT YM-54-W4/lean/Certificates.lean
+2026-12-28T07:48:28.5744620Z 'YMW4.YM_54_W4.squareBudget' depends on axioms: [propext, Quot.sound]
+2026-12-28T07:48:28.5746240Z 'YMW4.YM_54_W4.spectralSplit' depends on axioms: [propext, Quot.sound]
+2026-12-28T07:48:28.5747280Z 'YMW4.YM_54_W4.normPersistence' depends on axioms: [propext, Quot.sound]
+2026-12-28T07:48:28.5748232Z 'YMW4.YM_54_W4.residualEnergyBudget' depends on axioms: [propext, Quot.sound]
