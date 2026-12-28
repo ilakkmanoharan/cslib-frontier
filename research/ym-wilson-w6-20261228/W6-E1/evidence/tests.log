@@ -1,0 +1,8 @@
+test_average_overlap_not_enough (test_reductions.Tests.test_average_overlap_not_enough) ... ok
+test_budget (test_reductions.Tests.test_budget) ... ok
+test_weighted_rows (test_reductions.Tests.test_weighted_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
