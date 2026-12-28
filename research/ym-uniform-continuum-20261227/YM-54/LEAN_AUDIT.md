@@ -1,0 +1,1 @@
+Four scoped discrete declarations for this module compiled successfully in hosted Lean 4.33.1. See parent LEAN_AUDIT.md for exact kernel and axiom log. The analytic proofs and actual Wilson/continuum hypotheses are not all Lean formalized.

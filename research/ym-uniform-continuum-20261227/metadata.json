@@ -1,0 +1,32 @@
+[
+  {
+    "id": "L5C2",
+    "title": "Global twist affinity obstruction and entropy-controlled collective revelation",
+    "abstract": "We show that exact unit seed affinity, positivity, and a uniform transfer gap do not imply uniform global twist affinity. A fully explicit reversible product family has gap $2/5$ for all dimensions and affinity $(4/5)^n$ after resolving the global twist; this rules out deriving the desired affinity from those assumptions alone. A relative-entropy chain rule and finite-prefix estimate give alternative sufficient criteria that isolate the unresolved Wilson collective-tail estimate.",
+    "open": "Open C2-W: uniform interacting conditional entropy or midpoint-tail loss for the actual renormalized Wilson pair laws."
+  },
+  {
+    "id": "L5D3",
+    "title": "Phase-holonomy path comparison for charged Wilson sectors",
+    "abstract": "We derive a charged-sector Poincare criterion that does not require matched transition overlap. A probability-weighted collection of relative-increment cycles with nontrivial character holonomy yields a coercive estimate from a computable directed-edge congestion constant. We give the simpler constant-phase local Fourier alternative and distinguish the remaining physical Wilson construction.",
+    "open": "Open D3-W: uniform actual Wilson phase-holonomy comparison or Fourier cancellation, every nontrivial character."
+  },
+  {
+    "id": "L5E3",
+    "title": "Bounded-conflict conditional-expectation sweeps and a neutral-sector gap reduction",
+    "abstract": "We establish a uniform finite-dimensional sweep contraction from approximate tensorization of variance and bounded noncommutation degree of conditional expectation projections. The proof telescopes orthogonal norm losses rather than averaging a growing number of single-block updates. A comparison with the physical-time Wilson form transfers the estimate, if established. The two real Wilson assumptions remain open.",
+    "open": "Open E3-W1\u2013W3: actual interacting approximate tensorization, locality/commutation, and physical-time form comparison."
+  },
+  {
+    "id": "YM-54",
+    "title": "Diagonal Schwinger limits and nontriviality witnesses for a continuum construction",
+    "abstract": "We give a countable-core compactness criterion for gauge-invariant Euclidean correlation functionals, establish passage of finite reflection positivity to compatible limits, and show a positive-time lower bound that prevents an entirely trivial or infinite-energy excited sector. The hypotheses demand actual renormalized correlation control; they do not follow from a transfer spectral gap.",
+    "open": "Open YM54-W: actual uniform Schwinger bounds, ordered limits, renormalized gauge-field content and nontriviality."
+  },
+  {
+    "id": "YM-55",
+    "title": "Reflection-positive reconstruction gates and transfer-gap survival",
+    "abstract": "We prove an abstract dense-core gap-transfer criterion for a compatible reconstructed Hilbert space and quantify a finite upper energy witness. A counterexample shows that positive discrete gaps can vanish in physical units. Reflection positivity and countable compactness are necessary components but do not by themselves prove relativistic reconstruction. The actual four-dimensional Yang-Mills construction remains open.",
+    "open": "Open YM55-W: verify full continuum reconstruction and gauge-field identification, then transfer physical gap for every compact simple G."
+  }
+]
