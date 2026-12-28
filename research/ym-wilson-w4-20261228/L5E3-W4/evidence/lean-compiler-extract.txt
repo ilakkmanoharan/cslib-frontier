@@ -1,0 +1,7 @@
+2026-12-28T07:48:26.0652569Z leanprover/lean4:v4.33.1 installed - Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2026-12-28T07:48:26.1955799Z Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2026-12-28T07:48:27.0496918Z AUDIT L5E3-W4/lean/Certificates.lean
+2026-12-28T07:48:27.7795347Z 'YMW4.L5E3_W4.conditionalResidual' depends on axioms: [propext, Quot.sound]
+2026-12-28T07:48:27.7832250Z 'YMW4.L5E3_W4.aggregateComparison' depends on axioms: [propext, Quot.sound]
+2026-12-28T07:48:27.7833282Z 'YMW4.L5E3_W4.twoBlockEnergy' depends on axioms: [propext, Quot.sound]
+2026-12-28T07:48:27.7834222Z 'YMW4.L5E3_W4.physicalTimeBudget' does not depend on any axioms
