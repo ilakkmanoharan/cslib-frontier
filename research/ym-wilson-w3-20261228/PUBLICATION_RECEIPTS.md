@@ -1,8 +1,19 @@
-# W3 publication and verification register
+# Wilson W3 publication and verification register
 
-2026-12-28. Four manuscripts, version 1.0. Public source release authorized by owner workflow; actual venue receipts pending. No new DOI, acceptance or compiler pass claimed yet.
+Version 1.0, December 28, 2026. Four distinct research manuscripts; restricted mathematical arguments and conditional reductions. Actual uniform Wilson coercivity and continuum construction remain open. Independent expert review pending.
 
-- L5D3-W3: [PDF](L5D3-W3/Research_Paper.pdf), [source](L5D3-W3/manuscript.md), [audit](L5D3-W3/LEAN_AUDIT.md).
-- L5E3-W3: [PDF](L5E3-W3/Research_Paper.pdf), [source](L5E3-W3/manuscript.md), [audit](L5E3-W3/LEAN_AUDIT.md).
-- YM-54-W3: [PDF](YM-54-W3/Research_Paper.pdf), [source](YM-54-W3/manuscript.md), [audit](YM-54-W3/LEAN_AUDIT.md).
-- YM-55-W3: [PDF](YM-55-W3/Research_Paper.pdf), [source](YM-55-W3/manuscript.md), [audit](YM-55-W3/LEAN_AUDIT.md).
+## Individual papers
+
+- **L5D3-W3**: [PDF](L5D3-W3/Research_Paper.pdf), [editable source](L5D3-W3/manuscript.md), [Lean audit](L5D3-W3/LEAN_AUDIT.md); SciLayer: https://sci-layer.vercel.app/articles/ym-w3-defect-transport (production publication committed; deployment read-back tracked separately); predecessor W2 DOI https://doi.org/10.5281/zenodo.25707413 (not W3); Zenodo W3: pending manuscript-specific author eligibility review and file verification; alphaXiv: unrelated active Single-Reality Commit Model II draft blocks fresh submissions, preserved. No W3 DOI or alphaXiv acceptance claimed.
+- **L5E3-W3**: [PDF](L5E3-W3/Research_Paper.pdf), [editable source](L5E3-W3/manuscript.md), [Lean audit](L5E3-W3/LEAN_AUDIT.md); SciLayer: https://sci-layer.vercel.app/articles/ym-w3-separator-influence (production publication committed; deployment read-back tracked separately); predecessor W2 DOI https://doi.org/10.5281/zenodo.25707413 (not W3); Zenodo W3: pending manuscript-specific author eligibility review and file verification; alphaXiv: unrelated active Single-Reality Commit Model II draft blocks fresh submissions, preserved. No W3 DOI or alphaXiv acceptance claimed.
+- **YM-54-W3**: [PDF](YM-54-W3/Research_Paper.pdf), [editable source](YM-54-W3/manuscript.md), [Lean audit](YM-54-W3/LEAN_AUDIT.md); SciLayer: https://sci-layer.vercel.app/articles/ym-w3-smeared-observables (production publication committed; deployment read-back tracked separately); predecessor W2 DOI https://doi.org/10.5281/zenodo.25707413 (not W3); Zenodo W3: pending manuscript-specific author eligibility review and file verification; alphaXiv: unrelated active Single-Reality Commit Model II draft blocks fresh submissions, preserved. No W3 DOI or alphaXiv acceptance claimed.
+- **YM-55-W3**: [PDF](YM-55-W3/Research_Paper.pdf), [editable source](YM-55-W3/manuscript.md), [Lean audit](YM-55-W3/LEAN_AUDIT.md); SciLayer: https://sci-layer.vercel.app/articles/ym-w3-rotation-ward-defects (production publication committed; deployment read-back tracked separately); predecessor W2 DOI https://doi.org/10.5281/zenodo.25707413 (not W3); Zenodo W3: pending manuscript-specific author eligibility review and file verification; alphaXiv: unrelated active Single-Reality Commit Model II draft blocks fresh submissions, preserved. No W3 DOI or alphaXiv acceptance claimed.
+
+## Verification
+
+Lean 4.33.1, kernel compiler commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6. Hosted audit run 52241616559 completed successfully on December 28, 2026; 16 discrete declarations (four per paper), 12 exact finite regressions. Axiom lists: only propext and Quot.sound; no sorryAx or unapproved axioms. First audit failed on a reserved identifier; corrected certificate is the one verified. Original and corrected revisions preserved. Compiler extract: evidence/lean-compiler-extract.txt. These are discrete supporting statements only; full analytic and continuum theorems are not Lean-formalized.
+
+
+## Integration
+
+Canonical public draft PR https://github.com/ilakkmanoharan/ilak-conjectures/pull/36. Ten owner-side PRs were created, stacked on existing W2 branches; backup synchronization and exact source read-back tracked in closeout. No external upstream acceptance. SciLayer direct main publication commit 71fa0e210fa4e3ae36fb3780926828dd33c58574; math-rendering repair commit 63163831d5a23ab7ce3ec633265c2634acb583be. Vercel deployment of original commit succeeded. No duplicate DOI. CCChallenge and FractalDynamicsAtlas excluded (not Collatz/fractal work); SpacetimeGeometryLab excluded (pure Wilson/QFT, not spacetime geometry). TauCeti: exact matching roadmap issue not established. arXiv: independent mathematical review and eligibility/endorsement requirements remain; Figshare: determine permissible version/related-record route before any duplicate archive. ORCID/Scholar await an eligible published record. Retrospective historical inventory beyond W3 not re-audited.

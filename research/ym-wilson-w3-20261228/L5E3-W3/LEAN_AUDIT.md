@@ -1,3 +1,3 @@
-# Lean audit — L5E3-W3
+# L5E3-W3 verification
 
-Source: lean/Certificates.lean. Toolchain leanprover/lean4:v4.33.1. The 4 discrete declarations have been written without placeholders. Compiler and axiom audit pending hosted CI; no verified status claimed yet. No formalization of analytic Wilson estimates, probability theory, or OS reconstruction is claimed.
+Four discrete declarations in lean/Certificates.lean compiled on Lean 4.33.1, hosted run 52241616559 succeeded. All four axiom lists are exactly [propext, Quot.sound]. See ../evidence/lean-compiler-extract.txt. The actual Wilson analysis is not formalized; no continuum proof claimed.

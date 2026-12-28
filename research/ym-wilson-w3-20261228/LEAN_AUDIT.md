@@ -1,3 +1,3 @@
-# W3 Lean audit
+# W3 Lean audit — actual hosted verification
 
-16 discrete certificate declarations across four files, pending actual compiler and axiom audit. Hosted workflow .github/workflows/ym-w3-audit.yml. Full analytical proofs not formalized.
+Lean 4.33.1, kernel compiler commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6. Hosted audit run 52241616559 completed successfully on December 28, 2026; 16 discrete declarations (four per paper), 12 exact finite regressions. Axiom lists: only propext and Quot.sound; no sorryAx or unapproved axioms. First audit failed on a reserved identifier; corrected certificate is the one verified. Original and corrected revisions preserved. Compiler extract: evidence/lean-compiler-extract.txt. These are discrete supporting statements only; full analytic and continuum theorems are not Lean-formalized.
