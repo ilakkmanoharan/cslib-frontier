@@ -1,0 +1,8 @@
+test_resampling_filter (test_reductions.W4.test_resampling_filter) ... ok
+test_resolvent_energy (test_reductions.W4.test_resolvent_energy) ... ok
+test_spectral_split (test_reductions.W4.test_spectral_split) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+OK

@@ -1,0 +1,3 @@
+# Conjectures
+## 5. Open obligations W4-54
+W4-54A: construct a consistent gauge-invariant smeared dense test family and prove uniform higher moments and positive finite-physical-energy spectral mass for at least one fixed physical test. W4-54B: establish locality or control time-support approximations, tightness, uniform integrability for mixed moments, compatible all-order distributional limits, reflection positivity and infinite-volume consistency. Identify a limiting nonzero observable of the required Yang–Mills theory, not merely a nonlocal temporal average. These are genuine unresolved hypotheses. The exact energy inequality and spectral characterization are finite-cutoff results.
