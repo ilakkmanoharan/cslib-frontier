@@ -1,0 +1,8 @@
+test_accumulation (test_reductions.Tests.test_accumulation) ... ok
+test_rotation_flux_diagnostic (test_reductions.Tests.test_rotation_flux_diagnostic) ... ok
+test_volume_weight_not_loop_weight (test_reductions.Tests.test_volume_weight_not_loop_weight) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK

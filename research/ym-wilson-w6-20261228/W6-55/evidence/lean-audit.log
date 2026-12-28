@@ -1,0 +1,26 @@
+Verified source commit e5a097e126fa7cd790e09ee2b2994dde9bb8afb4
+Job 161671268487; https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52278093174
+2026-12-28T10:42:20.7708973Z leanprover/lean4:v4.33.1 installed - Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2026-12-28T10:42:20.8897287Z CONJECTURES.md: OK
+2026-12-28T10:42:20.8898063Z HYPOTHESES.md: OK
+2026-12-28T10:42:20.8898526Z LEAN_AUDIT.md: OK
+2026-12-28T10:42:20.8898948Z OPEN_PROBLEMS.md: OK
+2026-12-28T10:42:20.8899409Z PUBLICATION_RECEIPTS.md: OK
+2026-12-28T10:42:20.8899860Z README.md: OK
+2026-12-28T10:42:20.8900227Z REDUCTIONS.md: OK
+2026-12-28T10:42:20.8900653Z RELEASE.md: OK
+2026-12-28T10:42:20.8901103Z Research_Paper.pdf: OK
+2026-12-28T10:42:20.8901576Z evidence/tests.log: OK
+2026-12-28T10:42:20.8903798Z experiments/README.md: OK
+2026-12-28T10:42:20.8904133Z lean/Certificates.lean: OK
+2026-12-28T10:42:20.8904393Z lean-toolchain: OK
+2026-12-28T10:42:20.8904612Z manuscript.md: OK
+2026-12-28T10:42:20.8905258Z tests/test_reductions.py: OK
+2026-12-28T10:42:20.9289887Z Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2026-12-28T10:42:21.7194938Z 'W655.accumulation' depends on axioms: [propext, Quot.sound]
+2026-12-28T10:42:21.7195863Z 'W655.scaled_accumulation' depends on axioms: [propext]
+2026-12-28T10:42:21.7196531Z 'W655.two_link_error' does not depend on any axioms
+2026-12-28T10:42:21.8777841Z test_accumulation (test_reductions.Tests.test_accumulation) ... ok
+2026-12-28T10:42:21.8792701Z test_rotation_flux_diagnostic (test_reductions.Tests.test_rotation_flux_diagnostic) ... ok
+2026-12-28T10:42:21.8794047Z test_volume_weight_not_loop_weight (test_reductions.Tests.test_volume_weight_not_loop_weight) ... ok
+2026-12-28T10:42:21.8796883Z Ran 3 tests in 0.002s
