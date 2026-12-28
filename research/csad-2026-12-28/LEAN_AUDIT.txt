@@ -1,0 +1,13 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'CSAD.iter_add' depends on axioms: [propext]
+'CSAD.T_pos' depends on axioms: [propext, Quot.sound]
+'CSAD.iter_pos' depends on axioms: [propext, Quot.sound]
+'CSAD.survive_mono' does not depend on any axioms
+'CSAD.descent_implies_collatz' depends on axioms: [propext, Quot.sound]
+'CSAD.collatz_implies_descent' depends on axioms: [propext, Quot.sound]
+'CSAD.no_persistent_iff_collatz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CSAD.lane_survival' does not depend on any axioms
+'CSAD.finite_cap' depends on axioms: [propext, Quot.sound]
+'CSAD.index_split' depends on axioms: [propext, Quot.sound]
+'CSAD.split_disjoint' depends on axioms: [propext, Quot.sound]
+'CSAD.persistent_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
