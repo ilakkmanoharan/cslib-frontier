@@ -1,0 +1,21 @@
+test_bernoulli_and_scaling (test_l5.AssemblyTests.test_bernoulli_and_scaling) ... ok
+test_ceil_bound (test_l5.AssemblyTests.test_ceil_bound) ... ok
+test_physical_positive_vs_vanishing (test_l5.AssemblyTests.test_physical_positive_vs_vanishing) ... ok
+test_dyadic_loss (test_l5.BudgetTests.test_dyadic_loss) ... ok
+test_exception_budget (test_l5.BudgetTests.test_exception_budget) ... ok
+test_single_bad_stage (test_l5.BudgetTests.test_single_bad_stage) ... ok
+test_overlap_mass (test_l5.ChargedTests.test_overlap_mass) ... ok
+test_pair_energy (test_l5.ChargedTests.test_pair_energy) ... ok
+test_exact_orbit_pair_marginal (test_l5.LabelTests.test_exact_orbit_pair_marginal) ... ok
+test_free_action (test_l5.LabelTests.test_free_action) ... ok
+test_relative_increment_covariance (test_l5.LabelTests.test_relative_increment_covariance) ... ok
+test_boundary_triangle_squared (test_l5.NeutralTests.test_boundary_triangle_squared) ... ok
+test_scale_preserving_gap (test_l5.NeutralTests.test_scale_preserving_gap) ... ok
+test_binary_overlap (test_l5.SeedTests.test_binary_overlap) ... ok
+test_hidden_charge (test_l5.SeedTests.test_hidden_charge) ... ok
+test_non_degenerate_event (test_l5.SeedTests.test_non_degenerate_event) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.096s
+
+OK
