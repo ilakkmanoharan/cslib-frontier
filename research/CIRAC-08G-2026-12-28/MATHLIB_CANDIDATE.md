@@ -1,0 +1,2 @@
+# Mathlib extraction candidate
+Generic weighted list count inequality (count_mass) and binary-word total weight (total_words) use core Lean only. Before upstream Mathlib submission, independently check for existing weighted counting / Finset sum lemmas, generalize to conventional Mathlib structures and names, run the upstream pinned toolchain and check scope. This packet is not a merge-ready Mathlib contribution.
