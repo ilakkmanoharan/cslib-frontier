@@ -1,0 +1,2 @@
+# Reusable lemma candidate
+Finite binary-word count via an arbitrary pair of Nat multipliers and threshold predicate. A candidate for general finite-tree/weighted path combinatorics, not a Collatz theorem or an upstream-ready Mathlib file. The natural-number induction in hitCount_bound is self-contained. Before upstream submission, compare existing binomial/finite-sum/maximal-inequality APIs, generalize to existing tree types if warranted, and avoid duplicate lemmas. Owner-fork draft only.
