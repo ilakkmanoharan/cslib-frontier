@@ -1,0 +1,14 @@
+test_average_bound (test_w2.W2.test_average_bound) ... ok
+test_average_not_minimum (test_w2.W2.test_average_not_minimum) ... ok
+test_defect_budget (test_w2.W2.test_defect_budget) ... ok
+test_hidden_separator (test_w2.W2.test_hidden_separator) ... ok
+test_rare_event (test_w2.W2.test_rare_event) ... ok
+test_recursion (test_w2.W2.test_recursion) ... ok
+test_semigroup (test_w2.W2.test_semigroup) ... ok
+test_spectral_jensen (test_w2.W2.test_spectral_jensen) ... ok
+test_weighted_cauchy (test_w2.W2.test_weighted_cauchy) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.304s
+
+OK
