@@ -1,0 +1,4 @@
+- CIRAC-07B: exclude all primitive positive unbalanced shortcut cycles; open.
+- CIRAC-08D: prove unbounded canonical residue representatives for every purported injective positive-orbit itinerary under the exact recurrence and global constraints; open.
+- CIRAC-09: exclude every divergent positive integer trajectory; open.
+- CIRAC-10: universal Collatz convergence; follows only after both global exclusions.

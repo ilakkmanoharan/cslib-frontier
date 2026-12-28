@@ -1,0 +1,12 @@
+{
+  "accelerated_valuation_patterns": 340,
+  "all_one_countermodel_prefixes": 24,
+  "binary_patterns": 8190,
+  "cyclic_words_checked": 8190,
+  "interval_checks": 24570,
+  "max_binary_length": 12,
+  "primitive_balanced_positive_cycles": 2,
+  "primitive_balanced_words": 376,
+  "single_seed_residue_stability_checks": 60,
+  "translation_checks": 24570
+}
