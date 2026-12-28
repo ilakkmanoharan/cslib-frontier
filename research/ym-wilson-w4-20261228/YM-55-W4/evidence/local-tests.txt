@@ -1,0 +1,8 @@
+test_degree_bound (test_reductions.W4.test_degree_bound) ... ok
+test_edge_bound (test_reductions.W4.test_edge_bound) ... ok
+test_four_dimensional_score_scaling (test_reductions.W4.test_four_dimensional_score_scaling) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
