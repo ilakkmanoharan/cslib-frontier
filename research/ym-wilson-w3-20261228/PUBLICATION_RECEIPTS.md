@@ -11,11 +11,11 @@ December 28, 2026 · Version 1.0 · Ilakkuvaselvi Manoharan · ORCID 0009-0008-8
 
 ## Publication verification
 
-Zenodo published December 28, 2026, version 1.0, CC BY 4.0; four individually named PDFs and reproducibility source ZIP bundled under one archival DOI. Author's manuscript-specific publication/rights/originality/metadata and human-directed research review/responsibility confirmations received for all four papers. Five public file MD5 checksums independently matched. ORCID is present in Zenodo metadata; adding to ORCID works and Scholar remains unverified. alphaXiv: author attestations confirmed; existing unrelated draft must finish without overwrite before W3 can enter AI Track. No alphaXiv publication claimed.
+Zenodo published December 28, 2026, version 1.0, CC BY 4.0; four individually named PDFs and reproducibility source ZIP bundled under one archival DOI. Author's manuscript-specific publication/rights/originality/metadata and human-directed research review/responsibility confirmations received for all four papers. Five public file MD5 checksums independently matched. ORCID work entry manually added as a public Preprint, DOI and title verified on https://orcid.org/0009-0008-8073-5416. Google Scholar grouped preprint manually added and visible at https://scholar.google.com/citations?user=15tm5G8AAAAJ; email verification and automatic indexing remain unconfirmed. alphaXiv: author attestations confirmed; existing unrelated draft must finish without overwrite before W3 can enter AI Track. No alphaXiv publication claimed.
 
 - DOI: https://doi.org/10.5281/zenodo.25708119; public record https://zenodo.org/records/25708119.
 - Source ZIP: https://zenodo.org/records/25708119/files/YM_W3_Reproducibility_Source.zip?download=1 — MD5 `f557ea3f04772194ac9056063bc9ca91`.
-- SciLayer direct main production commit `c1b28dfb076db294391239a7c6035c5edc502f65`, production deployment verified https://vercel.com/ilakkmanoharans-projects/sci-layer/GRV47v4b9J4Uf4c8EAjKh4i1qveB; all four live articles read back.
+- SciLayer direct main production commit `c1b28dfb076db294391239a7c6035c5edc502f65`, production deployment verified https://vercel.com/ilakkmanoharans-projects/sci-layer/GRV47v4b9J4Uf4c8EAjKh4i1qveB; all four live articles read back. DOI-link follow-up main commit 419c35c08e904364672ae0639517c311f19463bb; all four metadata records read back, live article DOI link verified.
 - The deposited source ZIP preserves original evidence and pre-publication receipts; this register supersedes those statuses.
 
 ## Lean verification
