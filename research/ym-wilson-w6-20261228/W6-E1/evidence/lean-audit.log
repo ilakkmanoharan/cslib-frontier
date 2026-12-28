@@ -1,0 +1,26 @@
+Verified source commit 422a0dfaaea4c7fda75fa954f8476f975e9b7f95
+Job 161670017496; https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52277718758
+2026-12-28T10:40:03.8230954Z leanprover/lean4:v4.33.1 installed - Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2026-12-28T10:40:04.4549523Z CONJECTURES.md: OK
+2026-12-28T10:40:04.4549928Z HYPOTHESES.md: OK
+2026-12-28T10:40:04.4550225Z LEAN_AUDIT.md: OK
+2026-12-28T10:40:04.4551427Z OPEN_PROBLEMS.md: OK
+2026-12-28T10:40:04.4552261Z PUBLICATION_RECEIPTS.md: OK
+2026-12-28T10:40:04.4552627Z README.md: OK
+2026-12-28T10:40:04.4552922Z REDUCTIONS.md: OK
+2026-12-28T10:40:04.4553203Z RELEASE.md: OK
+2026-12-28T10:40:04.4553490Z Research_Paper.pdf: OK
+2026-12-28T10:40:04.4553796Z evidence/tests.log: OK
+2026-12-28T10:40:04.4554091Z experiments/README.md: OK
+2026-12-28T10:40:04.4554408Z lean/Certificates.lean: OK
+2026-12-28T10:40:04.4554862Z lean-toolchain: OK
+2026-12-28T10:40:04.4555135Z manuscript.md: OK
+2026-12-28T10:40:04.4555413Z tests/test_reductions.py: OK
+2026-12-28T10:40:04.4937674Z Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2026-12-28T10:40:05.2250914Z 'W6E1.absorb_budget' depends on axioms: [propext]
+2026-12-28T10:40:05.2258817Z 'W6E1.weighted_first' does not depend on any axioms
+2026-12-28T10:40:05.2259306Z 'W6E1.weighted_second' does not depend on any axioms
+2026-12-28T10:40:05.6703761Z test_average_overlap_not_enough (test_reductions.Tests.test_average_overlap_not_enough) ... ok
+2026-12-28T10:40:05.6704673Z test_budget (test_reductions.Tests.test_budget) ... ok
+2026-12-28T10:40:05.6705168Z test_weighted_rows (test_reductions.Tests.test_weighted_rows) ... ok
+2026-12-28T10:40:05.6705904Z Ran 3 tests in 0.000s
