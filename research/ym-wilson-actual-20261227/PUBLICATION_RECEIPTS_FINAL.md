@@ -52,7 +52,7 @@ Author: Ilakkuvaselvi Manoharan (ORCID 0009-0008-8073-5416). AI-assisted restric
 - Public kernel audit: https://github.com/ilakkmanoharan/ilak-conjectures/blob/9a5b61c01e1804c29324185699e5c822f56b97a1/research/ym-wilson-actual-20261227/LEAN_AUDIT.md
 - Lean 4.33.1: 20 scoped supporting declarations compiler/kernel checked; 15 exact regression tests passed. First CI run failed due to unavailable tactic; corrected and re-run successfully. No custom axioms, sorry or admit in the verified declarations. The independent analytical results remain reviewable claims, not complete formal verification.
 - Draft PRs are stacked on existing open Yang–Mills research branches; contribution acceptance/merge not asserted. Reusable lemmas and proof obligations are available for scope and duplicate review before upstream submission. No CCChallenge or fractal routing; no gravity-only or unrelated TauCeti routing.
-- ORCID included in manuscript metadata, not a verified works-list addition. Scholar indexing not claimed. arXiv requires author and expert review and venue prerequisites; Figshare duplicate DOI avoidance applies. Zenodo published and all five public-record checksums matched. ORCID metadata is present but no newly verified works-list entry; Google Scholar indexing not verified.
+- ORCID collection DOI was imported and the public preprint entry verified. Google Scholar manual collection entry verified; this is not automatic indexing. arXiv requires author and expert review and venue prerequisites; Figshare duplicate DOI avoidance applies. Zenodo published and all five public-record checksums matched. ORCID works-list entry verified as public preprint. Google Scholar manual collection entry verified; profile email is unverified and indexing is not claimed.
 
 ## Next decisive gates
 
@@ -72,3 +72,9 @@ Author: Ilakkuvaselvi Manoharan (ORCID 0009-0008-8073-5416). AI-assisted restric
   - Original research packet ZIP: a09905d3cadfd06f20dbb4d8b6ad9211
 - The deposited ZIP is the immutable pre-deposit snapshot and its initial receipt is historical; this later receipt records the final DOI. Author review was confirmed by the author after manuscript preparation; independent mathematical review remains pending. The author expressly approved the four alphaXiv AI Track papers and Zenodo CC BY 4.0. No separate DOI requested at alphaXiv or Figshare.
 - SciLayer formula-layout follow-up commit https://github.com/ilakkmanoharan/SciLayer/commit/8a322183483d3bb7aa7b925f8817ac0a687a456b was successfully deployed; all four display-math article layouts and Published Preprint status rechecked.
+
+## Researcher profiles and DOI cross-link verification
+
+- ORCID: https://orcid.org/0009-0008-8073-5416 — verified new public preprint entry (Works count 42 after saving); imported DOI 10.5281/zenodo.25706511, selected and verified Preprint type, confirmed title, author, date and DOI. No separate individual DOI asserted.
+- Google Scholar: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=15tm5G8AAAAJ&citation_for_view=15tm5G8AAAAJ:WF5omc3nYNoC — added and verified a manual collection citation with date, author, Zenodo preprint collection and DOI. The profile displays an unverified-email warning, hence automated search indexing and profile discoverability are unconfirmed.
+- SciLayer DOI cross-links: https://github.com/ilakkmanoharan/SciLayer/commit/f708f1863e4a462d7414e7a323874760b3d69501. All four live published preprint pages independently displayed the link to the verified DOI.
