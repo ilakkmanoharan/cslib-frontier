@@ -266,3 +266,70 @@ Automate manuscript checks, reference verification, proof audit, metadata/AI dis
 The owner expressly approved applying **Creative Commons Attribution 4.0 International (CC BY 4.0)** to eligible Zenodo drafts explicitly awaiting the author's license confirmation, and publishing them once the files and metadata have been checked. Record this as the default manuscript-license choice for eligible author-owned research; do not request the same license confirmation again for the approved pending drafts. This does not relicense other people's work, third-party software, existing published records, or restricted/private-only material; it does not waive any separate authorship, originality, AI disclosure, author-review, consent, independent-review or venue requirements.
 
 Before publishing: confirm the draft identity, complete manuscript and associated files, author/ORCID and metadata, appropriate license and rights, AI disclosure and truthful proof/review status, absence of duplicate deposition, and eligibility for public release. Publish only ready, authorized outputs (use a version of an existing record when appropriate); verify the public DOI, license, files, checksums and public record afterward. Register receipts and any actual blockers. Continue other eligible work without waiting on an ineligible record. Do not fabricate or make personal attestations on the author's behalf.
+
+## Mandatory Research, Formal Verification, Publication and Repository Synchronization Workflow (owner directive — 2026-12-27)
+
+Apply this workflow to **every research task, conjecture, hypothesis, reduction, mathematical proof, formalization, research milestone, and historical reconciliation**. This is the consolidated governing workflow for research in this repository; preserve upstream contribution rules, existing access restrictions, historical provenance, and topic-specific routing. The owner authorizes public release of owner-approved CSBAD (Computational Spacetime and Biological Agent Dynamics) and other eligible author-owned public research, including its modular papers, reductions, conjectures and verified results. Do not retain sole copies of authorized verified research in private repositories. Do not infer authorization for explicitly restricted/private-only material, personal data, credentials, leases, third-party material, or unrelated drafts.
+
+### 1. Paper-first research development
+
+Before creating or updating a research PR, prepare a self-contained paper (PDF plus editable manuscript source) for each genuinely independent contribution or modular research unit. Include title, unique identifier, author, date, version, abstract, theoretical context and relevant literature, numbered objectives/questions/conjectures, precise definitions and assumptions, reductions/lemmas/theorems with proofs, counterexamples and experiments with reproduction instructions, exact Lean formalizations and evidence where possible, unresolved hypotheses/limitations/next steps, references, AI-assistance disclosure, author/ORCID and publication metadata. Use a coherent parent paper and uniquely identified standalone subpapers for tiny research contributions; do not manufacture repetitive or trivial papers merely to increase publication count. Write research papers before opening corresponding PRs. Attribute author-owned research to Ilakkuvaselvi Manoharan, ORCID 0009-0008-8073-5416, and preserve coauthor credit.
+
+### 2. Formal verification and reproducibility
+
+Formalize eligible mathematical results in Lean; run compiler, kernel/type checking, axiom audit and regression tests. No sorry, admit or unjustified axioms in a result designated verified. Preserve exact Lean files, pinned toolchain/dependencies, source and commit hashes, build and CI logs, test outputs and checksums. Distinguish proved mathematical statements, conditional reductions, computational or empirical evidence, and open conjectures. Never call a restricted theorem proof of a larger unresolved conjecture or empirical physical law. An unavailable compiler, missing dependency, skipped job or failed check is an explicit blocker, not verification. No fabricated evidence. Independent proof and statement review is separate from compilation.
+
+### 3. Primary research repositories (highest priority)
+
+Synchronize applicable materials, paper/source/PDF, Lean, tests, experiments, evidence and registers in:
+- https://github.com/ilakkmanoharan/SpacetimeGeometryLab — spacetime, gravity, relativity and related mathematical physics only.
+- https://github.com/ilakkmanoharan/LemmaPilot — complete research and private source of record.
+- https://github.com/ilakkmanoharan/LemmaPilot-backup — corresponding exact private refs; use native backup automation and verify IDs.
+- https://github.com/ilakkmanoharan/lemmalib — authorized public-safe reusable lemmas, reductions, formalizations and related papers.
+- https://github.com/ilakkmanoharan/lemmalib-backup — corresponding exact LemmaLib refs, verify consistency; preserve private-origin backup refs separately.
+- https://github.com/ilakkmanoharan/ilak-conjectures — authorized public research archive.
+- https://github.com/ilakkmanoharan/FractalDynamicsAtlas — Collatz/fractal-inspired arithmetic and dynamical systems only.
+- https://github.com/ilakkmanoharan/LemmaPilot-evidence — authorized public verification/provenance and reproducibility evidence.
+- https://github.com/ilakkmanoharan/book_writing — complete research manuscripts, books and source materials.
+
+Route by substantive topic, not keywords. Sync all applicable authorized destinations; label excluded/blocked ones and the reason, continue eligible work. Do not disclose restricted work in public repositories. Use source-repository changes and established replication workflow rather than divergent edits to mirrored refs; verify native backup commit IDs and content checksums. Public PR links must refer only to approved public material. Do not merge owner forks' instructions into third-party upstream repositories.
+
+### 4. Pull requests
+
+Search existing open and closed PRs/branches before creating new ones. Update the matching PR when advancing established work; create narrowly scoped modular PRs only for independent results. Every research PR must link its standalone paper and editable source, mathematical statement/proof status, dependencies, evidence and publication receipts or explicit blockers. Preserve original verification timestamps and prior versions. Monitor CI, reviewer feedback, status and merge history; fix genuine failures and verify merges. Personal-fork PRs, upstream submission, checker acceptance and merged contribution are distinct. Archive authorized eligible verified results publicly promptly without waiting for upstream merge, preserving scope and provenance.
+
+### 5. External mathematical research platforms
+
+Check current upstream rules, AI/authorship policy, exact statement, eligibility and duplicate submissions before routing:
+- LeftToSolve / Open Math Agents: https://lefttosolve.com/a/ilakkmanoharan (honor claim, desk, checker and proposal rules; search math and physics targets).
+- Mathlib: https://github.com/leanprover-community/mathlib4 (in-scope reusable library lemmas, not unrelated research packets).
+- CSLib Frontier: https://github.com/ilakkmanoharan/cslib-frontier (scope, API and tests).
+- Google DeepMind Formal Conjectures: https://github.com/google-deepmind/formal-conjectures (faithful eligible statements).
+- Formal Papers: https://github.com/ilakkmanoharan/formal-papers-2026 (exact source paper to verified scope).
+- TauCeti: https://github.com/ilakkmanoharan/TauCetiRoadmap (exact matching roadmap/approved scoped proposals).
+
+Document per-venue status and blockers. Do not force unsolicited, duplicate, out-of-scope or invalid solutions; do not represent personal fork archives as accepted upstream work.
+
+### 6. Research paper publication
+
+Process and publish eligible authorized papers at SciLayer (https://sci-layer.vercel.app — highest priority alongside primary GitHub repositories), Zenodo (https://zenodo.org), alphaXiv (https://www.alphaxiv.org), ORCID (https://orcid.org/0009-0008-8073-5416), Google Scholar (https://scholar.google.com/citations?user=15tm5G8AAAAJ), arXiv (https://arxiv.org), Figshare (https://figshare.com), and CCChallenge (https://ccchallenge.org — Collatz only). Check rules, duplicates, licensing, metadata, author name/ORCID, AI disclosure, reproducibility and exact verification scope. Use appropriate AI Track and truthful disclosure. Preserve pending drafts, version canonical records, avoid competing DOI records; verify publication and public files, status and receipts. Author-only attestations require truthful, applicable owner confirmation; do not reuse author-review attestations for different manuscripts. Prepared is not submitted; submitted is not accepted or published. Process eligible ready submissions promptly; record concrete blockers rather than stop at preparation.
+
+**Standing Zenodo license authorization:** The owner expressly authorizes applying CC BY 4.0 to eligible Zenodo drafts explicitly awaiting the author's license confirmation and publishing them once files and metadata have been checked. Do not ask for this license confirmation again for covered drafts. Confirm identity, files, author/ORCID, metadata, appropriate rights/license, AI disclosure, truthful review/verification status, duplicate/version checks, and public-release eligibility. This is not a blanket author-review, originality, third-party rights or author-consent attestation, and does not waive venue requirements. Do not relicense third-party software or restricted works. Verify DOI, license, public files/checksums and record receipts; continue eligible drafts independently.
+
+### 7. Standard research directories
+
+Use research/<research-id>/ (or theory/<research-id>/ for conceptual/foundational programs). Include README.md, manuscript.md, Research_Paper.pdf, CONJECTURES.md, REDUCTIONS.md, OPEN_PROBLEMS.md, lean/, experiments/, tests/, evidence/, LEAN_AUDIT.md, PUBLICATION_RECEIPTS.md, RELEASE.md, and SHA256SUMS. Include explicit placeholders/status for not-applicable or unavailable evidence, not invented data. Preserve historical versions, exact source and checked artifact hashes. Create standalone subdirectories for independent modular papers and proofs; preserve cross-links and dependency graph.
+
+### 8. Publication and verification register
+
+Maintain an updated register across applicable primary repositories and backups with research ID/title, paper/source links, proof status, Lean/CI results, GitHub repo/branch/commit/PR links, upstream submission/merge status, SciLayer article, Zenodo DOI and checksum verification, other publication receipts, ORCID/Scholar status, blockers and next research objective. Distinguish public archive, peer review, acceptance, manual profile entry and indexing. Public registers must be public-safe.
+
+### 9. Historical reconciliation
+
+Retrospectively identify historical PRs missing papers; prepare missing manuscripts and verification records; identify eligible papers absent formal submissions; reconcile missing links, receipts and proof artifacts; preserve attribution, historical evidence, prior versions and original timestamps. Dedupe by exact statement, title, DOI and source hash. Never invent dates, submissions or checks.
+
+### 10. Definition of done
+
+A task is complete only when the investigation is documented, standalone PDF and editable source exist, eligible results are formally verified, all applicable primary repositories and backups are updated, required PRs are created or updated, eligible venues are processed, successful actions are independently verified, receipts and reproducibility evidence are recorded, remaining mathematical/publication blockers are explicit, and the next decisive research objective is identified. Clearly label incomplete stages and avoid declaring full completion while blocked.
+
+**Guiding principle:** Every contribution must be traceable from conception through mathematical development, formal verification, repository integration, publication and subsequent milestones. No verified result should remain undocumented and no unverified conjecture should be represented as an established proof.
