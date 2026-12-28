@@ -1,0 +1,26 @@
+Verified source commit eb918981011ac63f540a2414a46b0e38f609a889
+Job 161670019407; https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52277719505
+2026-12-28T10:40:04.0298092Z leanprover/lean4:v4.33.1 installed - Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2026-12-28T10:40:04.0962605Z CONJECTURES.md: OK
+2026-12-28T10:40:04.0963579Z HYPOTHESES.md: OK
+2026-12-28T10:40:04.0964087Z LEAN_AUDIT.md: OK
+2026-12-28T10:40:04.0964500Z OPEN_PROBLEMS.md: OK
+2026-12-28T10:40:04.0964984Z PUBLICATION_RECEIPTS.md: OK
+2026-12-28T10:40:04.0965462Z README.md: OK
+2026-12-28T10:40:04.0965867Z REDUCTIONS.md: OK
+2026-12-28T10:40:04.0966509Z RELEASE.md: OK
+2026-12-28T10:40:04.0967079Z Research_Paper.pdf: OK
+2026-12-28T10:40:04.0967668Z evidence/tests.log: OK
+2026-12-28T10:40:04.0968276Z experiments/README.md: OK
+2026-12-28T10:40:04.0968946Z lean/Certificates.lean: OK
+2026-12-28T10:40:04.0969373Z lean-toolchain: OK
+2026-12-28T10:40:04.0969834Z manuscript.md: OK
+2026-12-28T10:40:04.0970965Z tests/test_reductions.py: OK
+2026-12-28T10:40:04.1367436Z Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2026-12-28T10:40:04.8018032Z 'W6D1.prod_cap' depends on axioms: [propext, Quot.sound]
+2026-12-28T10:40:04.8019099Z 'W6D1.selected_product_cap' depends on axioms: [propext, Quot.sound]
+2026-12-28T10:40:04.8020162Z 'W6D1.two_stage_budget' does not depend on any axioms
+2026-12-28T10:40:04.9025980Z test_product (test_reductions.Tests.test_product) ... ok
+2026-12-28T10:40:04.9027228Z test_quadratic_bound (test_reductions.Tests.test_quadratic_bound) ... ok
+2026-12-28T10:40:04.9027807Z test_rare_tail (test_reductions.Tests.test_rare_tail) ... ok
+2026-12-28T10:40:04.9028825Z Ran 3 tests in 0.000s

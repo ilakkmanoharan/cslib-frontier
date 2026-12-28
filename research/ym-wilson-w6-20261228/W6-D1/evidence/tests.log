@@ -1,0 +1,8 @@
+test_product (test_reductions.Tests.test_product) ... ok
+test_quadratic_bound (test_reductions.Tests.test_quadratic_bound) ... ok
+test_rare_tail (test_reductions.Tests.test_rare_tail) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
