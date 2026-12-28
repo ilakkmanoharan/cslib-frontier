@@ -1,0 +1,8 @@
+test_quadrature_diagnostic (test_reductions.Tests.test_quadrature_diagnostic) ... ok
+test_resampling (test_reductions.Tests.test_resampling) ... ok
+test_spectral_probe (test_reductions.Tests.test_spectral_probe) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.069s
+
+OK
