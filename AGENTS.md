@@ -385,3 +385,26 @@ This policy supersedes earlier instructions to bundle independent papers or defa
 5. **Correct upstream routing.** An owner-fork PR is a reviewable PR in the author's copy, not an official upstream submission. Use upstream one-file conventions and the official assignment/batch/checker workflow when eligible; use a paper link rather than adding archive files where upstream forbids them. Check competing work, parent registration, scope, and duplication first. Submit eligible verified proofs to the actual upstream project promptly; maintain owner-repo PRs even when upstream is blocked. Never bypass platform requirements or submit open hypotheses as solved.
 6. **Always return direct links.** Every completion report and publication register must list, individually for each research ID, the paper/preprint URL (and PDF/DOI when available), the corresponding PR URL in every applicable repository, the verified Lean source and CI/evidence link, and the exact review/merge/upstream status. If a destination is ineligible or blocked, state why and the next concrete action. No vague "published" or "submitted" claims without receipts. Continue all eligible destinations independently.
 <!-- ilak-atomic-research-v1:end -->
+
+
+<!-- ilak-atomic-batch-v2:start -->
+## Mandatory Atomic Reduction–Hypothesis–Proof Batching — owner directive, 2026-12-28
+
+This is the controlling refinement of earlier atomic one-paper/one-PR instructions: one coherent batch may contain several tightly related atomic reductions and one or more hypotheses per reduction; one batch paper and one owner-side review PR per coherent batch, not one paper per trivial helper. Independent batches/papers still get distinct PRs. Official upstream batch rules take precedence; do not combine unrelated work or duplicate pending files.
+
+1. Decompose every research concept into the smallest meaningful mathematical reductions, each with a stable identifier and precise assumptions.
+2. Derive one or more individually numbered hypotheses from each reduction, with explicit mathematical statements and dependencies.
+3. Provide a separate Lean theorem and kernel-verified proof for each hypothesis that can be established. Preserve unresolved hypotheses as open statements, not verified results. Do not introduce unjustified axioms or mislabel a conditional lemma.
+4. Prepare one self-contained preprint covering each coherent batch of reductions, hypotheses, proofs, limitations and reproducibility evidence.
+5. Organize each batch as independently inspectable Lean modules, with pinned dependencies, axiom audits, regression tests, checksums and a dependency manifest.
+6. Commit and push the complete batch together, with its paper, mathematical statements, proofs and verification results.
+7. Submit eligible parent reductions and verified child hypotheses together through the official upstream batching mechanism whenever permitted.
+8. If a parent has already been submitted, preserve the new downstream batch immediately in a stacked owner-fork PR. Do not duplicate the pending parent.
+9. Maintain individual traceability from every reduction and hypothesis to its Lean theorem, manuscript, commit, PR and upstream acceptance status.
+10. Publish the batch across eligible venues, synchronize backups and independently verify all receipts.
+
+A batch is a single submission unit, not a single mathematical proof. Every component must remain separately identifiable and reviewable. Maintain a per-atom verification matrix (ID, statement, exact Lean declaration/file, dependencies, proof and axiom status, open obligation, evidence, timestamp). A batch can be review-ready with clearly labeled residual open hypotheses, but no open hypothesis may be transmitted upstream as a solved proof. Use normal non-draft owner-side PRs when the package is reviewable, including stacked work; distinguish merge-readiness from review-readiness.
+
+### Author-profile reconciliation
+After actual publication, deduplicate and reconcile eligible public scholarly outputs with the author's ORCID and Google Scholar profiles; prefer canonical DOI/record, exact byline, date, version and public URL. Link public PR provenance to the corresponding scholarly work, not as artificial publications or duplicate citation records. Independently verify any added record, distinguish manually added Scholar profile entries from indexed papers and citations, and preserve privacy, genuine authorship, venue scope and existing records. Use a per-paper receipt/blocker and continue other eligible tasks.
+<!-- ilak-atomic-batch-v2:end -->
