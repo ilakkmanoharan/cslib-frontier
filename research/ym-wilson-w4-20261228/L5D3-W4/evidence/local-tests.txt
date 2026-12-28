@@ -1,0 +1,8 @@
+test_good_event (test_reductions.W4.test_good_event) ... ok
+test_posterior_overlap (test_reductions.W4.test_posterior_overlap) ... ok
+test_variance_bound (test_reductions.W4.test_variance_bound) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
