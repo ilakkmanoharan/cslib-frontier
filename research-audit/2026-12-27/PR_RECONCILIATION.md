@@ -1,3 +1,7 @@
+# Follow-up
+
+[Second-pass associations](SECOND_PASS_ASSOCIATIONS.md) supplements this historical snapshot with later evidence and scoped unresolved obligations. This link is local to the same repository. The original records are retained below.
+
 # Historical research PR reconciliation — cslib-frontier
 
 Snapshot: 2026-12-27 (America/Chicago). Owner PRs retrieved across all states. This is a provenance and remediation register, not a new proof or acceptance claim. Existing closed/merged history is not rewritten. The paper-first policy is in [AGENTS.md](../../AGENTS.md). Cases classified as maintenance need no standalone paper unless they introduce research. One manuscript may cover multiple PRs only with explicit scope mapping. An observed path is not a kernel check; a recorded DOI/URL is not independent live publication verification. No missing result is declared proved. Re-run exact Lean declarations on the pinned toolchain and record axioms/CI before upgrading proof status. Review author/privacy/venue scope before release. No private holdout data may leave its repository.
