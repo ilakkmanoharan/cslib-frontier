@@ -233,3 +233,7 @@ PRs ([details](policy/build-and-files.md#staying-current-with-upstream)).
 
 `type(scope): description`, `type` ∈ `feat|fix|doc|style|refactor|test|chore|perf|ci`, no trailing
 period. Disclose AI assistance per cslib policy.
+
+
+## Yang–Mills archive and official upstream batching
+Synchronize approved public Yang–Mills research with https://github.com/ilakkmanoharan/YangMillsResearch. Follow paper-first, exact verification and venue receipts. Preserve raw private chat. For eligible LeftToSolve parent and child files check official batch rules, existing work and assignment before submission; otherwise preserve downstream proofs in stacked owner-side PRs with source hash, verification timestamp, DOI or blocker and dependency, then rerun when registered. No duplicate or bypass. Attribute other researchers' results. Continue eligible venues when blocked; never claim upstream acceptance on the basis of a fork.

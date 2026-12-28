@@ -1,0 +1,17 @@
+test_degree_bound (test_reductions.W4.test_degree_bound) ... ok
+test_edge_bound (test_reductions.W4.test_edge_bound) ... ok
+test_four_dimensional_score_scaling (test_reductions.W4.test_four_dimensional_score_scaling) ... ok
+test_good_event (test_reductions.W4.test_good_event) ... ok
+test_minorization_loss (test_reductions.W4.test_minorization_loss) ... ok
+test_physical_time (test_reductions.W4.test_physical_time) ... ok
+test_posterior_overlap (test_reductions.W4.test_posterior_overlap) ... ok
+test_product_single_sites (test_reductions.W4.test_product_single_sites) ... ok
+test_resampling_filter (test_reductions.W4.test_resampling_filter) ... ok
+test_resolvent_energy (test_reductions.W4.test_resolvent_energy) ... ok
+test_spectral_split (test_reductions.W4.test_spectral_split) ... ok
+test_variance_bound (test_reductions.W4.test_variance_bound) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.018s
+
+OK
