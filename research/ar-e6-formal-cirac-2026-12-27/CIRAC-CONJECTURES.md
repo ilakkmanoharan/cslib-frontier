@@ -1,0 +1,11 @@
+# CIRAC small research units and dependency DAG
+- 01A: parity separation powers 2/3 -> 01B real-log irrationality (Lean arithmetic core checked; logarithmic deduction analytic).
+- 02A: exact odd step -> 02B circle lift (analytic).
+- 03A: telescope logarithms -> 03B positive gap (analytic).
+- 04A: monotone correction -> 04B min bound -> 04C distinct odd-state product bound (analytic).
+- 05A: recursive affine exact identity -> 05B positive denominator -> 05C factor/divisibility -> 05D one-step fixed point (Lean checked).
+- 06A: complex exponential increment -> 06B quantitative Fourier bound -> 06C conditional uniform arc returns (analytic, no novelty claim).
+- 07A: k<=A<=2k -> 07B finite composition census -> 07C unrestricted cyclic words (07A analytic, 07B 244,994 exact candidates, 07C OPEN).
+- 08A: AR-E6 residue context and mechanical words -> 08B jointly necessary mantissa return and binary residue constraints (restricted analytical and discrete helpers) -> 08C universal incompatibility (OPEN).
+- 09A: divergent valuation mean <= log2(3) (analytic) -> 09B arbitrary irregular divergence exclusion (OPEN).
+- 10A: deterministic repeat propagation (Lean checked) -> 10B bounded-orbit/escape dichotomy (analytic) -> 10C full conjecture (OPEN).

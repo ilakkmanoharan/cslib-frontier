@@ -1,0 +1,1 @@
+Exact finite arithmetic regression: run ../tests/regression.py (Python 3). Counts: 2,046 binary words; 18,434 canonical lifts; 94,206 slope pairs; 8,184 translated runs; 4,097 adjacent swaps; 40,890 distinct positive prefix budget checks. Ten positive cycle *words* in tested lengths are repetitions/rotations of the known shortcut cycle, not ten distinct cycles.

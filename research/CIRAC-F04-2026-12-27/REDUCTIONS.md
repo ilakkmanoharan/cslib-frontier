@@ -1,0 +1,6 @@
+- F04.01 and F04.02: analytical arbitrary-real lower/upper floor phase and irrational frequency; finite threshold core replayed.
+- F04.03: analytical liminf bound and conditional subexponential/polynomial complexity; exact finite threshold replayed.
+- F04.04: analytical primitive cyclically balanced cycle exclusion. Rational phase sandwich and jump checked; full chain remains partial Lean.
+- CIRAC-08A: every binary word has unique residue modulo 2^L; translation and realization checked, prior uniqueness replayed.
+- CIRAC-08B: any fixed phase arc and finite accelerated word compatible; real reduction, exact arithmetic checks.
+- CIRAC-08C: fixed-seed iff bounded representatives, Lean checked; injective implies eventually exceeds each bound, Lean checked.

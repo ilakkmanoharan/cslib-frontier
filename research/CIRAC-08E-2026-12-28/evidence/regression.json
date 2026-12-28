@@ -1,0 +1,9 @@
+{
+  "residue_classes_checked": 50000,
+  "allowed_odd_projection_checks": 33333,
+  "finite_injective_prefixes": 3000,
+  "distinct_completed_odd_tail_checks": 70214,
+  "exact_rational_packing_checks": 300,
+  "scope": "finite tests only",
+  "result": "PASS"
+}

@@ -1,0 +1,32 @@
+{
+  "word_censuses": 275,
+  "word_evaluations": 51175,
+  "distinct_parity_residues": 8191,
+  "orbit_envelope_checks": 12657,
+  "actual_hit_checks": 2010,
+  "dyadic_crossing_checks": 8190,
+  "all_odd_prefix_lengths": 20,
+  "samples": [
+    {
+      "M": 32,
+      "h": 4,
+      "L": 12,
+      "hit_words": 598,
+      "total_words": 4096
+    },
+    {
+      "M": 128,
+      "h": 8,
+      "L": 16,
+      "hit_words": 4702,
+      "total_words": 65536
+    },
+    {
+      "M": 1024,
+      "h": 16,
+      "L": 24,
+      "hit_words": 621254,
+      "total_words": 16777216
+    }
+  ]
+}

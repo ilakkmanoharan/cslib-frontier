@@ -1,0 +1,2 @@
+# Next decisive target: CIRAC-08G
+Prove orbit-conditioned incompatibility of successive fast-excursion cylinders along tail minima. Density modulo 2^L alone says nothing decisive about intersections with the actual small dyadic interval, or the orbit-conditioned selection of its next minimum. Proving this while retaining all positive seeds would rule out injective trajectories by Section 5. Independently exclude every nontrivial cycle to finish Collatz.

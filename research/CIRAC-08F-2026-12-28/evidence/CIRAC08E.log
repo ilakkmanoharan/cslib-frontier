@@ -1,0 +1,18 @@
+'CIRAC08E.odd_step_not_three' depends on axioms: [propext, Quot.sound]
+'CIRAC08E.preserve_not_three' depends on axioms: [propext, Quot.sound]
+'CIRAC08E.iter_not_three' depends on axioms: [propext, Quot.sound]
+'CIRAC08E.tail_one' depends on axioms: [propext, Quot.sound]
+'CIRAC08E.grow_odd_step' depends on axioms: [propext, Quot.sound]
+'CIRAC08E.grow_second' depends on axioms: [propext, Quot.sound]
+'CIRAC08E.grow_third' depends on axioms: [propext, Quot.sound]
+'CIRAC08E.grow_iter' depends on axioms: [propext, Quot.sound]
+'CIRAC08E.tail_grow' depends on axioms: [propext, Quot.sound]
+'CIRAC08E.lane_direct' does not depend on any axioms
+'CIRAC08E.lane_after_three' depends on axioms: [propext, Quot.sound]
+'CIRAC08E.lane_projection' depends on axioms: [propext, Quot.sound]
+'CIRAC08E.separate_odd_tails' depends on axioms: [propext, Quot.sound]
+'CIRAC08E.distinct_projected_representatives' depends on axioms: [propext, Quot.sound]
+'CIRAC08E.laneResidues_length' does not depend on any axioms
+'CIRAC08E.lane_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CIRAC08E.laneResidues_exact' depends on axioms: [propext, Quot.sound]
+'CIRAC08E.lane_list' depends on axioms: [propext, Classical.choice, Quot.sound]

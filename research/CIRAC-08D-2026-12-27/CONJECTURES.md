@@ -1,0 +1,7 @@
+- CIRAC-08D.1: canonical lift recursion and exact unboundedness iff arbitrarily late one-lifts — verified.
+- CIRAC-08D.2: each pair of finite states has at most one exceptional lift parameter — verified; finite union and phase compatibility analytic.
+- CIRAC-08D.3: global logarithmic record-drift necessary lower bound 5/(6 ln 3) for injective orbits — proved analytically, discrete record and square-budget support verified.
+- CIRAC-08D.4: universal exclusion of every eventually-zero-lift injective itinerary — OPEN. In particular no universal subcritical drift upper envelope is established.
+- F04.04: realized adjacent-swap cycle closure — verified; balance-to-realized-swap argument still analytic.
+- F04.03: conditional complexity lower bound under logarithmic drift envelope — analytical.
+- CIRAC-07B arbitrary nontrivial cycles, CIRAC-09 unrestricted divergence, CIRAC-10 full Collatz convergence — OPEN.
