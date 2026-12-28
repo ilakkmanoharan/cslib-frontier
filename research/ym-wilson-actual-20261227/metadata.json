@@ -1,0 +1,22 @@
+{
+  "L5D3-W": {
+    "title": "Cut-supported center twists and charged Wilson transfer coercivity",
+    "abstract": "For the actual gauge-averaged Wilson time-slice kernel, a nontrivial central cut gives an explicit endpoint minorization and uniformity over the characters of a fixed finite center subgroup. We prove a charged gap at every positive finite cutoff without assuming global collective affinity. The bound deteriorates with the cut size and coupling, so it does not prove physical-scale coercivity along the four-dimensional weak-coupling trajectory. We define a sharper measurable transport certificate and give exact finite tests.",
+    "open": "Uniform integrated endpoint lower bound or phase-holonomy congestion at running weak coupling; complete sector decomposition including neutral and trivial center."
+  },
+  "L5E3-W": {
+    "title": "Explicit Wilson Gibbs influences, variance factorization and strong-coupling transfer bounds",
+    "abstract": "We derive an explicit Dobrushin influence bound for the four-dimensional Wilson plaquette law, prove a uniform variance factorization at small beta and use conditional temporal decorrelation to obtain a physical transfer estimate at strong coupling. The argument controls the actual Wilson measure, not an artificial product law. It explains the failure of this elementary local bound at weak coupling and formulates the missing block-influence criterion.",
+    "open": "Uniform physical-block influence matrix, locality after marginalization, and temporal comparison at running weak coupling."
+  },
+  "YM-54-W": {
+    "title": "Wilson partition entropy, bare plaquette moment bounds and a renormalized tightness gate",
+    "abstract": "A direct small-ball lower bound on the actual finite-volume Wilson partition function yields a uniform action-density estimate of order log(beta)/beta at weak coupling. We obtain all unrenormalized smeared plaquette moment bounds and subsequential tightness of positive action measures at a logarithmically corrected normalization. The bare observables vanish in the weak-coupling limit. This demonstrates why nonzero renormalized local correlations require additional estimates, not compactness alone.",
+    "open": "Actual uniformly bounded renormalized local-field moments at physical normalization, nonzero separated correlations, field identities, rotation restoration and full volume limit."
+  },
+  "YM-55-W": {
+    "title": "Constructing the time semigroup from lattice reflection forms: gap transfer and reconstruction obstructions",
+    "abstract": "We strengthen the earlier conditional gap-transfer statement by constructing the continuum Euclidean time-translation semigroup directly from compatible limiting lattice reflection forms and a continuity condition. We prove a positive spectral gap under uniform physical-time contraction and show why lattice reflection positivity and hypercubic covariance still do not imply relativistic reconstruction. A reflection-positive anisotropic Gaussian example separates these gates.",
+    "open": "Compatible lattice-word Gram limits and shift norms, small-time continuity, nonzero centered vector, weak-coupling transfer estimate and corrected full OS reconstruction hypotheses."
+  }
+}

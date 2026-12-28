@@ -1,0 +1,20 @@
+test_4d_incidence (test_wilson.WilsonTests.test_4d_incidence) ... ok
+test_bare_action_moment (test_wilson.WilsonTests.test_bare_action_moment) ... ok
+test_center_pair_energy (test_wilson.WilsonTests.test_center_pair_energy) ... ok
+test_cut_gauge_geometry (test_wilson.WilsonTests.test_cut_gauge_geometry) ... ok
+test_exact_gauge_averaged_temporal_dominance (test_wilson.WilsonTests.test_exact_gauge_averaged_temporal_dominance) ... ok
+test_finite_gram_null_and_shift (test_wilson.WilsonTests.test_finite_gram_null_and_shift) ... ok
+test_gap_power (test_wilson.WilsonTests.test_gap_power) ... ok
+test_influence_row_recursion (test_wilson.WilsonTests.test_influence_row_recursion) ... ok
+test_local_Z2_conditional_influence (test_wilson.WilsonTests.test_local_Z2_conditional_influence) ... ok
+test_minorization_character (test_wilson.WilsonTests.test_minorization_character) ... ok
+test_partition_concavity_discrete (test_wilson.WilsonTests.test_partition_concavity_discrete) ... ok
+test_random_scan_contraction (test_wilson.WilsonTests.test_random_scan_contraction) ... ok
+test_rare_event_first_not_second (test_wilson.WilsonTests.test_rare_event_first_not_second) ... ok
+test_rational_rotation (test_wilson.WilsonTests.test_rational_rotation) ... ok
+test_spectral_band_violation (test_wilson.WilsonTests.test_spectral_band_violation) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.025s
+
+OK

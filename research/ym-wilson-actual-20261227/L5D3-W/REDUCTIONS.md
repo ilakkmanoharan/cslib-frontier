@@ -1,0 +1,3 @@
+# Reduction and proof scope
+
+For the actual gauge-averaged Wilson time-slice kernel, a nontrivial central cut gives an explicit endpoint minorization and uniformity over the characters of a fixed finite center subgroup. We prove a charged gap at every positive finite cutoff without assuming global collective affinity. The bound deteriorates with the cut size and coupling, so it does not prove physical-scale coercivity along the four-dimensional weak-coupling trajectory. We define a sharper measurable transport certificate and give exact finite tests. See manuscript.md for proofs and assumptions.
