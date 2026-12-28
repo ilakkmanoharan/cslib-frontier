@@ -1,0 +1,8 @@
+test_filter_band (test_reductions.Tests.test_filter_band) ... ok
+test_filter_energy (test_reductions.Tests.test_filter_energy) ... ok
+test_resampling (test_reductions.Tests.test_resampling) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.066s
+
+OK
