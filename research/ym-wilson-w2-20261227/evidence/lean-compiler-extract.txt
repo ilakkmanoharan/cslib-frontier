@@ -1,0 +1,24 @@
+2026-12-28T06:10:20.6200296Z leanprover/lean4:v4.33.1 installed - Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2026-12-28T06:10:20.7029515Z Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2026-12-28T06:10:20.7061898Z AUDIT L5D3-W2/lean/Certificates.lean
+2026-12-28T06:10:21.3399843Z 'YMW2.Charged.averageBudget' depends on axioms: [propext, Quot.sound]
+2026-12-28T06:10:21.3402325Z 'YMW2.Charged.combinedBudget' depends on axioms: [propext, Quot.sound]
+2026-12-28T06:10:21.3402986Z 'YMW2.Charged.edgeTelescopes' depends on axioms: [propext, Quot.sound]
+2026-12-28T06:10:21.3403557Z 'YMW2.Charged.sumBudget' depends on axioms: [propext, Quot.sound]
+2026-12-28T06:10:21.4114665Z AUDIT L5E3-W2/lean/Certificates.lean
+2026-12-28T06:10:21.9737350Z 'YMW2.Block.twoBlockBudget' depends on axioms: [propext, Quot.sound]
+2026-12-28T06:10:21.9737984Z 'YMW2.Block.aggregate' depends on axioms: [propext, Quot.sound]
+2026-12-28T06:10:21.9738708Z 'YMW2.Block.factorCompare' does not depend on any axioms
+2026-12-28T06:10:21.9739371Z 'YMW2.Block.sumBudget' depends on axioms: [propext, Quot.sound]
+2026-12-28T06:10:22.0420270Z AUDIT YM-54-W2/lean/Certificates.lean
+2026-12-28T06:10:22.6061407Z 'YMW2.Witness.variancePositive' depends on axioms: [propext, Quot.sound]
+2026-12-28T06:10:22.6062219Z 'YMW2.Witness.momentBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-28T06:10:22.6063080Z 'YMW2.Witness.centeredError' depends on axioms: [propext, Quot.sound]
+2026-12-28T06:10:22.6078828Z 'YMW2.Witness.sumBudget' depends on axioms: [propext, Quot.sound]
+2026-12-28T06:10:22.6759464Z AUDIT YM-55-W2/lean/Certificates.lean
+2026-12-28T06:10:23.2370341Z 'YMW2.Reconstruction.threeDefects' depends on axioms: [propext, Quot.sound]
+2026-12-28T06:10:23.2378908Z 'YMW2.Reconstruction.strictContraction' depends on axioms: [propext, Quot.sound]
+2026-12-28T06:10:23.2379506Z 'YMW2.Reconstruction.limitBudget' depends on axioms: [propext, Quot.sound]
+2026-12-28T06:10:23.2380111Z 'YMW2.Reconstruction.sumBudget' depends on axioms: [propext, Quot.sound]
+2026-12-28T06:10:23.5604153Z Ran 9 tests in 0.144s
+2026-12-28T06:10:23.5604514Z OK
