@@ -32,7 +32,7 @@ Private primary manuscript and research repositories synchronized and their back
 
 - Zenodo: four PDFs and source packet prepared, proposed CC BY 4.0; manuscript-specific human-conducted research/author responsibility confirmation requested. No W4 DOI or deposit claim. Policy: https://support.zenodo.org/help/en-gb/13-policies/227.
 - alphaXiv AI Track: manuscript-specific publication rights, consent, originality and metadata confirmations requested; prior active draft must not be overwritten. Policy https://www.alphaxiv.org/docs/submission-policy. No W4 published article claimed.
-- ORCID and Scholar: existing author profiles linked; W4-specific addition not completed. Update after archival publication or use verified SciLayer publication with accurate bibliographic metadata and no indexing claim.
+- ORCID and Scholar: all four W4 SciLayer preprints individually added and verified on the public ORCID works profile and on the Google Scholar profile, respectively. Scholar email verification remains pending; manual additions do not imply automatic indexing. Each individual receipt includes its citation link. ORCID: https://orcid.org/0009-0008-8073-5416 ; Scholar: https://scholar.google.com/citations?user=15tm5G8AAAAJ.
 - arXiv: submit only after author review and relevant category/endorsement/policy eligibility, with AI disclosure; no submission asserted.
 - Figshare: avoid conflicting DOI/duplicate archival paper deposits; reassess after Zenodo resolution.
 - CCChallenge and FractalDynamicsAtlas excluded as pure Wilson QFT, not Collatz/fractal; SpacetimeGeometryLab excluded for this stage (related IRC and CCGV work separately included in chapter 08).

@@ -6,3 +6,6 @@
 - Live PDF link: https://sci-layer.vercel.app/papers/ym-w4-endpoint-entropy/Research_Paper.pdf
 - Verified Lean [CI](https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52250892916), 4 discrete declarations, actual analytical results not fully formalized.
 - W4 DOI and alphaXiv publication not issued/verified. Author confirmation requested. See [shared register](../PUBLICATION_RECEIPTS.md).
+
+- ORCID public preprint entry verified (SciLayer, 2026-12-28): https://orcid.org/0009-0008-8073-5416
+- Manual Google Scholar preprint entry verified: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=15tm5G8AAAAJ&citation_for_view=15tm5G8AAAAJ:Se3iqnhoufwC. Profile email remains unverified; indexing is unconfirmed.
