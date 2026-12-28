@@ -1,0 +1,7 @@
+2026-12-28T07:48:26.0652569Z leanprover/lean4:v4.33.1 installed - Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2026-12-28T07:48:26.1955799Z Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2026-12-28T07:48:26.1990541Z AUDIT L5D3-W4/lean/Certificates.lean
+2026-12-28T07:48:26.9744310Z 'YMW4.L5D3_W4.bridgeBudget' depends on axioms: [propext, Quot.sound]
+2026-12-28T07:48:26.9745421Z 'YMW4.L5D3_W4.commonEventBudget' does not depend on any axioms
+2026-12-28T07:48:26.9746337Z 'YMW4.L5D3_W4.posteriorDeficit' depends on axioms: [propext, Quot.sound]
+2026-12-28T07:48:26.9747168Z 'YMW4.L5D3_W4.averagedBudget' depends on axioms: [propext, Quot.sound]

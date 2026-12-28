@@ -1,0 +1,3 @@
+# Conjectures
+## 5. Open conjecture W4-D and next steps
+Prove a uniform integrable small-posterior tail at fixed physical time along continuum scaling $\beta(a)$ and the required volume regime. Alternatively prove a positive-measure common-overlap event and identify the relevant charged-sector energy comparison. Try revealing physical separators successively and bounding conditional likelihood ratios without exposing the whole microscopic cut. Finite posterior quantile experiments may calibrate the target but cannot prove uniformity. The precise uniform Wilson cancellation and charge-sector coverage remain open.
