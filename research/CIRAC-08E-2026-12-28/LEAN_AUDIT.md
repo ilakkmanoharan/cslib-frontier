@@ -1,0 +1,3 @@
+# Lean audit
+Lean 4.19.0; replayed five files using isolated temporary .olean build.
+Newly checked: 18 named CIRAC08E declarations and one MarkerTail declaration, all audited; standard axioms only (propext, Quot.sound, Classical.choice, or none). No sorry/admit/custom axioms in new files. Prior ARE6, CIRACF04 and CIRAC08D source copied unchanged and replayed. Exact lane projection, preservation of nondivisibility by 3, even-tail separation, periodicity and enumeration checked. Analytic sorting, logarithms, real asymptotic limits, Garcia–Tal estimate and cyclic balance remain outside this kernel certificate. Tests are not proof.

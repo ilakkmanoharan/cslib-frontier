@@ -1,0 +1,2 @@
+# Standalone reusable lemma
+lean/MarkerTail.lean is independent of all Collatz declarations, imports only Std, and proves the general sequence lemma MarkerTail.separated_endpoints by omega. It can be adapted to Function.Injective or Function.iterate in Mathlib. This is a kernel-verified candidate, not a claim of upstream novelty, scope approval or Mathlib CI acceptance. Upstream review should check equivalent lemmas and whether the elementary lemma adds sufficient reusable value. Owner-fork PR 17 is stacked and open.
