@@ -1,0 +1,8 @@
+test_minorization_loss (test_reductions.W4.test_minorization_loss) ... ok
+test_physical_time (test_reductions.W4.test_physical_time) ... ok
+test_product_single_sites (test_reductions.W4.test_product_single_sites) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
