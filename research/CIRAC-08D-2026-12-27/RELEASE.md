@@ -1,0 +1,1 @@
+CIRAC-08D v0.3, 2026-12-27. AI-assisted preprint, CC BY 4.0 manuscript. 32 newly checked Lean declarations plus 43 replayed dependencies. Independent peer review outstanding. The universal Collatz conjecture is not resolved. Regression, logs, PDF, editable source, and exact source checksums are included.

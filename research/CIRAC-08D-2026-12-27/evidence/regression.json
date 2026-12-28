@@ -1,0 +1,9 @@
+{
+  "canonical_lift_steps": 18434,
+  "distinct_prefix_budget_checks": 40890,
+  "positive_cycle_words": 10,
+  "slope_pairs": 94206,
+  "swaps": 4097,
+  "translation_runs": 8184,
+  "words": 2046
+}
