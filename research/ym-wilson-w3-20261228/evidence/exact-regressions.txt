@@ -1,0 +1,17 @@
+test_bridge (test_w3.W3Tests.test_bridge) ... ok
+test_centered_difference (test_w3.W3Tests.test_centered_difference) ... ok
+test_central_sheet_plaquette_multiplier (test_w3.W3Tests.test_central_sheet_plaquette_multiplier) ... ok
+test_hypercubic_not_rotational (test_w3.W3Tests.test_hypercubic_not_rotational) ... ok
+test_markov_product (test_w3.W3Tests.test_markov_product) ... ok
+test_minorization (test_w3.W3Tests.test_minorization) ... ok
+test_moment_partitions (test_w3.W3Tests.test_moment_partitions) ... ok
+test_nested_time_schedule (test_w3.W3Tests.test_nested_time_schedule) ... ok
+test_rotation_summation_by_parts (test_w3.W3Tests.test_rotation_summation_by_parts) ... ok
+test_sheet_prefix (test_w3.W3Tests.test_sheet_prefix) ... ok
+test_sparse_links (test_w3.W3Tests.test_sparse_links) ... ok
+test_spectral_jensen (test_w3.W3Tests.test_spectral_jensen) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.075s
+
+OK
