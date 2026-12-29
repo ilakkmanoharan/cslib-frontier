@@ -1,0 +1,18 @@
+test_affinity_vanishes_exact_threshold (test_uniform.UniformTests.test_affinity_vanishes_exact_threshold) ... ok
+test_band_exclusion (test_uniform.UniformTests.test_band_exclusion) ... ok
+test_commuting_product_sweep (test_uniform.UniformTests.test_commuting_product_sweep) ... ok
+test_exact_product_affinity (test_uniform.UniformTests.test_exact_product_affinity) ... ok
+test_phase_path_telescope (test_uniform.UniformTests.test_phase_path_telescope) ... ok
+test_positive_discrete_form (test_uniform.UniformTests.test_positive_discrete_form) ... ok
+test_positive_time_lower_energy (test_uniform.UniformTests.test_positive_time_lower_energy) ... ok
+test_product_transition_normalized (test_uniform.UniformTests.test_product_transition_normalized) ... ok
+test_sector_eigenvalues (test_uniform.UniformTests.test_sector_eigenvalues) ... ok
+test_single_coordinate_gap (test_uniform.UniformTests.test_single_coordinate_gap) ... ok
+test_sweep_arithmetic (test_uniform.UniformTests.test_sweep_arithmetic) ... ok
+test_two_edge_path (test_uniform.UniformTests.test_two_edge_path) ... ok
+test_witness_tail (test_uniform.UniformTests.test_witness_tail) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.015s
+
+OK

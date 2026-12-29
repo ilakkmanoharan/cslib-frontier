@@ -1,0 +1,13 @@
+test_affinity_squared_bound (test_localized_midpoint.LocalMidpointTests.test_affinity_squared_bound) ... ok
+test_chord_pointwise (test_localized_midpoint.LocalMidpointTests.test_chord_pointwise) ... ok
+test_chord_sharp (test_localized_midpoint.LocalMidpointTests.test_chord_sharp) ... ok
+test_conditional_midpoint_identity (test_localized_midpoint.LocalMidpointTests.test_conditional_midpoint_identity) ... ok
+test_dyadic_row_tail (test_localized_midpoint.LocalMidpointTests.test_dyadic_row_tail) ... ok
+test_hidden_charge_and_walsh (test_localized_midpoint.LocalMidpointTests.test_hidden_charge_and_walsh) ... ok
+test_scaled_budget (test_localized_midpoint.LocalMidpointTests.test_scaled_budget) ... ok
+test_union_deficit (test_localized_midpoint.LocalMidpointTests.test_union_deficit) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.048s
+
+OK
