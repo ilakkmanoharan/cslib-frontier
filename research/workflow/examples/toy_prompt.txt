@@ -1,0 +1,1 @@
+Suppose a finite system has two independent coordinates. Can observing both coordinates uniquely identify the pair? Can a single coordinate identify it without additional constraints?

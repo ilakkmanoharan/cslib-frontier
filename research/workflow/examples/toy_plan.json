@@ -1,0 +1,22 @@
+{
+  "title":"Toy finite record reconstruction",
+  "abstract":"Synthetic example demonstrating workflow shape only.",
+  "author_intuition":"Observe two coordinates of a pair.",
+  "theory_summary":"Projection maps and product extensionality.",
+  "established_background":["Product types have projections."],
+  "proposed_extension":"None; calibration fixture only.",
+  "limitations":["Toy finite exercise, no novelty claim or external submission."],
+  "related_work":[],
+  "foundational_hypotheses":["A complete pair of coordinates identifies a product value."],
+  "areas":[{
+    "title":"Finite records","scope":"Toy type theory",
+    "questions":[{"question":"When are projections jointly injective?",
+      "lemmas":[{"title":"Product record reconstruction","statement":"Pair equality follows from equality of each coordinate.","assumptions":["Two product elements."],"significance":"Test atomic parent/companion layout.",
+        "reductions":[{"title":"Equality of projections","statement":"Use coordinate equality.","reduction_argument":"Product extensionality.",
+          "hypotheses":[
+            {"title":"Pair extensionality","statement":"For p q : Nat × Nat, p.1 = q.1 and p.2 = q.2 imply p = q.","assumptions":["Both projection equalities."],"dependency_notes":[],"proof_strategy":"cases and congruence or Prod.ext.","lean_declaration":"Toy.pair_ext","lean_candidate":"import Std\nnamespace Toy\ntheorem pair_ext (p q : Nat × Nat) (h₁ : p.1 = q.1) (h₂ : p.2 = q.2) : p = q := Prod.ext h₁ h₂\nend Toy\n"},
+            {"title":"Restricted observation","statement":"Determine additional assumptions under which a single projection identifies a product value.","assumptions":["Restricted subset not yet specified."],"dependency_notes":["Define admissible subset first."],"proof_strategy":"Study injectivity restriction; open in this fixture.","lean_declaration":"","lean_candidate":""}
+          ]}]
+      }]}]
+  }]
+}

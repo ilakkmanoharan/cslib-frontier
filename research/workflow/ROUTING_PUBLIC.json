@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "owner": "ilakkmanoharan",
+  "visibility": "public-safe",
+  "targets": [
+    {
+      "name": "lemmalib",
+      "role": "archive",
+      "branch": "main"
+    },
+    {
+      "name": "ilak-conjectures",
+      "role": "archive",
+      "branch": "main"
+    },
+    {
+      "name": "LemmaPilot-evidence",
+      "role": "evidence",
+      "branch": "main"
+    },
+    {
+      "name": "LemmaPilot-PR-Watch",
+      "role": "watch",
+      "branch": "main"
+    },
+    {
+      "name": "YangMillsResearch",
+      "role": "topic",
+      "branch": "main"
+    },
+    {
+      "name": "YangMillsMassGapLab",
+      "role": "topic",
+      "branch": "main"
+    },
+    {
+      "name": "ComputationalSpacetimeResearch",
+      "role": "topic",
+      "branch": "main"
+    },
+    {
+      "name": "UniversalProbabilisticStateAssignmentModel",
+      "role": "topic",
+      "branch": "main"
+    },
+    {
+      "name": "collatz-finite-odd-window",
+      "role": "topic",
+      "branch": "main"
+    },
+    {
+      "name": "open-math-agents",
+      "role": "fork",
+      "branch": "main"
+    },
+    {
+      "name": "mathlib4",
+      "role": "fork",
+      "branch": "master"
+    },
+    {
+      "name": "formal-conjectures",
+      "role": "fork",
+      "branch": "main"
+    },
+    {
+      "name": "formal-papers-2026",
+      "role": "fork",
+      "branch": "main"
+    },
+    {
+      "name": "cslib-frontier",
+      "role": "fork",
+      "branch": "main"
+    },
+    {
+      "name": "TauCetiRoadmap",
+      "role": "fork",
+      "branch": "main"
+    },
+    {
+      "name": "ccchallenge",
+      "role": "fork",
+      "branch": "main"
+    },
+    {
+      "name": "SciLayer",
+      "role": "publication",
+      "branch": "main"
+    },
+    {
+      "name": "ResearchGraph-OS",
+      "role": "tooling",
+      "branch": "main"
+    },
+    {
+      "name": "ilak-thought-lab",
+      "role": "concept",
+      "branch": "main"
+    },
+    {
+      "name": "GraphTheory",
+      "role": "adjacent",
+      "branch": "master"
+    },
+    {
+      "name": "physics-digest",
+      "role": "adjacent",
+      "branch": "main"
+    },
+    {
+      "name": "Quantum-Entanglement-Animation",
+      "role": "adjacent",
+      "branch": "main"
+    },
+    {
+      "name": "NSFPitch2-QuantumDotsManufacturing",
+      "role": "adjacent",
+      "branch": "main"
+    },
+    {
+      "name": "NSFPitch-SpinQubitsAndQuantumDots",
+      "role": "adjacent",
+      "branch": "main"
+    },
+    {
+      "name": "NSFPitch5-PINNQuantumMaterialSysthesis",
+      "role": "adjacent",
+      "branch": "main"
+    }
+  ],
+  "private_routing": "Private source-of-record and backup/holdout inventories remain private. Do not infer publication permission.",
+  "roles": {
+    "control": "private canonical writer; existing hourly cloud worker",
+    "archive": "authorized archive consumer",
+    "topic": "domain-specific research, not blanket cross posting",
+    "backup": "passive; preserve exact source where possible",
+    "fork": "owner-only policy branch, never official submission",
+    "evidence": "public-safe evidence",
+    "watch": "public-safe status only",
+    "publication": "preprint infrastructure",
+    "benchmark": "development only",
+    "restricted": "policy-only; no holdout ingestion or release",
+    "tooling": "consumer",
+    "concept": "public-safe concept only",
+    "adjacent": "policy-only; no automatic ingestion/submission of educational, legacy or proposal files"
+  }
+}

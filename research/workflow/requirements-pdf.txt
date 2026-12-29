@@ -1,0 +1,2 @@
+# Optional safe draft renderer; verify dependency and install on isolated worker.
+reportlab==4.4.10
