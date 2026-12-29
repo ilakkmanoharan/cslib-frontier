@@ -1,0 +1,9 @@
+test_average_not_domination (test_reductions.Tests.test_average_not_domination) ... ok
+test_charged_two_state (test_reductions.Tests.test_charged_two_state) ... ok
+test_exact_markov_count (test_reductions.Tests.test_exact_markov_count) ... ok
+test_multiplicative_budget (test_reductions.Tests.test_multiplicative_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
