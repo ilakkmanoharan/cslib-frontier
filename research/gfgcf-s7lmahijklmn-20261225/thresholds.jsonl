@@ -1,0 +1,122 @@
+{"N": 16, "contractions": 20, "status": "threshold", "id": 0, "name": "Classical Collatz (ordinary)", "expansions": 13}
+{"N": 128, "contractions": 3, "status": "threshold", "id": 2, "name": "Sierpi\u0144ski triangle", "expansions": 13}
+{"N": 64, "contractions": 2, "status": "threshold", "id": 4, "name": "Cantor dust", "expansions": 13}
+{"N": 64, "contractions": 3, "status": "threshold", "id": 1, "name": "Ternary seven-cycle", "expansions": 13}
+{"N": 256, "contractions": 5, "status": "threshold", "id": 3, "name": "Koch curve", "expansions": 13}
+{"N": 8192, "contractions": 4, "status": "threshold", "id": 9, "name": "Pentaflake", "expansions": 13}
+{"N": 16384, "contractions": 8, "status": "threshold", "id": 7, "name": "Sierpi\u0144ski carpet", "expansions": 13}
+{"N": 128, "contractions": 3, "status": "threshold", "id": 12, "name": "Terdragon", "expansions": 13}
+{"N": 64, "contractions": 2, "status": "threshold", "id": 13, "name": "Hilbert curve", "expansions": 13}
+{"N": 16384, "contractions": 14, "status": "threshold", "id": 14, "name": "Sierpi\u0144ski pentagon", "expansions": 13}
+{"N": 32768, "contractions": 4, "status": "threshold", "id": 5, "name": "Vicsek fractal", "expansions": 13}
+{"N": 262144, "contractions": 17, "status": "threshold", "id": 6, "name": "Hexaflake", "expansions": 13}
+{"N": 524288, "contractions": 23, "status": "threshold", "id": 10, "name": "Gosper curve", "expansions": 13}
+{"N": 16384, "contractions": 11, "status": "threshold", "id": 16, "name": "Minkowski sausage", "expansions": 13}
+{"N": 32768, "contractions": 19, "status": "threshold", "id": 15, "name": "Sierpi\u0144ski hexagon", "expansions": 13}
+{"N": 16384, "contractions": 5, "status": "threshold", "id": 20, "name": "Eleven-of-thirteen Cantor set", "expansions": 13}
+{"N": 1048576, "contractions": 5, "status": "threshold", "id": 21, "name": "Thirteen-of-fifteen Cantor set", "expansions": 13}
+{"N": 4194304, "contractions": 11, "status": "threshold", "id": 19, "name": "Four-by-five Cantor product", "expansions": 13}
+{"N": 1048576, "contractions": 15, "status": "threshold", "id": 17, "name": "Two-by-five Cantor product", "expansions": 13}
+{"N": 131072, "contractions": 19, "status": "threshold", "id": 24, "name": "Quadratic Koch", "expansions": 13}
+{"N": 524288, "contractions": 22, "status": "threshold", "id": 25, "name": "Revised Peano", "expansions": 13}
+{"N": 128, "contractions": 3, "status": "threshold", "id": 26, "name": "Revised Sierpi\u0144ski arrowhead", "expansions": 13}
+{"N": 16777216, "contractions": 21, "status": "threshold", "id": 27, "name": "17-of-35 Cantor", "expansions": 13}
+{"N": 16384, "contractions": 11, "status": "threshold", "id": 28, "name": "19-of-39 Cantor", "expansions": 13}
+{"N": 262144, "contractions": 17, "status": "threshold", "id": 29, "name": "23-of-47 Cantor", "expansions": 13}
+{"N": 256, "contractions": 0, "status": "threshold", "id": 30, "name": "Hilbert octant", "expansions": 13}
+{"N": 64, "contractions": 0, "status": "threshold", "id": 31, "name": "Vicsek corners and center", "expansions": 13}
+{"N": 64, "contractions": 3, "status": "threshold", "id": 32, "name": "Ternary Cantor endpoints", "expansions": 13}
+{"N": 32, "contractions": 2, "status": "threshold", "id": 33, "name": "Binary Sierpinski triangle", "expansions": 13}
+{"N": 64, "contractions": 0, "status": "threshold", "id": 34, "name": "Deleted cells d=2", "expansions": 13}
+{"N": 32, "contractions": 0, "status": "threshold", "id": 35, "name": "Deleted cells d=3", "expansions": 13}
+{"N": 64, "contractions": 0, "status": "threshold", "id": 36, "name": "Deleted cells d=4", "expansions": 13}
+{"N": 256, "contractions": 0, "status": "threshold", "id": 37, "name": "Deleted cells d=5", "expansions": 13}
+{"N": 512, "contractions": 0, "status": "threshold", "id": 38, "name": "Deleted cells d=6", "expansions": 13}
+{"N": 2048, "contractions": 0, "status": "threshold", "id": 39, "name": "Deleted cells d=7", "expansions": 13}
+{"N": 4096, "contractions": 0, "status": "threshold", "id": 40, "name": "Deleted cells d=8", "expansions": 13}
+{"N": 16384, "contractions": 0, "status": "threshold", "id": 41, "name": "Deleted cells d=9", "expansions": 13}
+{"N": 32768, "contractions": 0, "status": "threshold", "id": 42, "name": "Deleted cells d=10", "expansions": 13}
+{"N": 16, "contractions": 2, "status": "threshold", "id": 43, "name": "Thue-Morse d=2", "expansions": 13}
+{"N": 32, "contractions": 0, "status": "threshold", "id": 44, "name": "Thue-Morse d=3", "expansions": 13}
+{"N": 16, "contractions": 0, "status": "threshold", "id": 45, "name": "Thue-Morse d=4", "expansions": 13}
+{"N": 8, "contractions": 0, "status": "threshold", "id": 46, "name": "Thue-Morse d=5", "expansions": 13}
+{"N": 8, "contractions": 0, "status": "threshold", "id": 47, "name": "Thue-Morse d=6", "expansions": 13}
+{"N": 8, "contractions": 0, "status": "threshold", "id": 48, "name": "Thue-Morse d=7", "expansions": 13}
+{"N": 8, "contractions": 0, "status": "threshold", "id": 49, "name": "Thue-Morse d=8", "expansions": 13}
+{"N": 8, "contractions": 0, "status": "threshold", "id": 50, "name": "Thue-Morse d=9", "expansions": 13}
+{"N": 8, "contractions": 0, "status": "threshold", "id": 51, "name": "Thue-Morse d=10", "expansions": 13}
+{"N": 16, "contractions": 1, "status": "threshold", "id": 52, "name": "Bedford-McMullen carpet", "expansions": 13}
+{"N": 1024, "contractions": 4, "status": "threshold", "id": 53, "name": "Pascal cells modulo 3", "expansions": 13}
+{"N": 16, "contractions": 0, "status": "threshold", "id": 54, "name": "Fibonacci-word curve", "expansions": 13}
+{"N": 32, "contractions": 0, "status": "threshold", "id": 55, "name": "Paperfolding dragon", "expansions": 13}
+{"N": 2048, "contractions": 14, "status": "threshold", "id": 56, "name": "Vicsek cross adjacency", "expansions": 13}
+{"N": 256, "contractions": 5, "status": "threshold", "id": 57, "name": "Rauzy substitution", "expansions": 13}
+{"N": 1024, "contractions": 4, "status": "threshold", "id": 58, "name": "Sierpinski tetrahedron omitted-corner weights", "expansions": 13}
+{"N": 4096, "contractions": 3, "status": "threshold", "id": 59, "name": "Koch turns at two scales", "expansions": 13}
+{"N": 16, "contractions": 7, "status": "threshold", "id": "0-shortcut", "name": "Classical Collatz (shortcut)", "expansions": 13}
+{"N": 16, "contractions": 22, "status": "threshold", "id": 0, "name": "Classical Collatz (ordinary)", "expansions": 14}
+{"N": 128, "contractions": 3, "status": "threshold", "id": 1, "name": "Ternary seven-cycle", "expansions": 14}
+{"N": 256, "contractions": 3, "status": "threshold", "id": 2, "name": "Sierpi\u0144ski triangle", "expansions": 14}
+{"N": 4096, "contractions": 5, "status": "threshold", "id": 3, "name": "Koch curve", "expansions": 14}
+{"N": 128, "contractions": 2, "status": "threshold", "id": 4, "name": "Cantor dust", "expansions": 14}
+{"N": 32768, "contractions": 5, "status": "threshold", "id": 5, "name": "Vicsek fractal", "expansions": 14}
+{"N": 16384, "contractions": 18, "status": "threshold", "id": 6, "name": "Hexaflake", "expansions": 14}
+{"N": 16384, "contractions": 9, "status": "threshold", "id": 7, "name": "Sierpi\u0144ski carpet", "expansions": 14}
+{"N": 131072, "contractions": 24, "status": "threshold", "id": 18, "name": "Three-by-four Cantor product", "expansions": 13}
+{"N": 4096, "contractions": 5, "status": "threshold", "id": 9, "name": "Pentaflake", "expansions": 14}
+{"N": 1048576, "contractions": 22, "status": "threshold", "id": 23, "name": "Four-by-four Cantor product", "expansions": 13}
+{"N": 65536, "contractions": 25, "status": "threshold", "id": 10, "name": "Gosper curve", "expansions": 14}
+{"N": 256, "contractions": 3, "status": "threshold", "id": 12, "name": "Terdragon", "expansions": 14}
+{"N": 64, "contractions": 2, "status": "threshold", "id": 13, "name": "Hilbert curve", "expansions": 14}
+{"N": 16384, "contractions": 16, "status": "threshold", "id": 14, "name": "Sierpi\u0144ski pentagon", "expansions": 14}
+{"N": 16384, "contractions": 20, "status": "threshold", "id": 15, "name": "Sierpi\u0144ski hexagon", "expansions": 14}
+{"N": 8192, "contractions": 12, "status": "threshold", "id": 16, "name": "Minkowski sausage", "expansions": 14}
+{"N": 131072, "contractions": 16, "status": "threshold", "id": 17, "name": "Two-by-five Cantor product", "expansions": 14}
+{"N": 524288, "contractions": 26, "status": "threshold", "id": 18, "name": "Three-by-four Cantor product", "expansions": 14}
+{"N": 16777216, "contractions": 12, "status": "threshold", "id": 19, "name": "Four-by-five Cantor product", "expansions": 14}
+{"N": 32768, "contractions": 6, "status": "threshold", "id": 20, "name": "Eleven-of-thirteen Cantor set", "expansions": 14}
+{"N": 65536, "contractions": 5, "status": "threshold", "id": 21, "name": "Thirteen-of-fifteen Cantor set", "expansions": 14}
+{"N": 2097152, "contractions": 32, "status": "threshold", "id": 8, "name": "Three-of-four Cantor product", "expansions": 13}
+{"N": 2097152, "contractions": 24, "status": "threshold", "id": 23, "name": "Four-by-four Cantor product", "expansions": 14}
+{"N": 65536, "contractions": 21, "status": "threshold", "id": 24, "name": "Quadratic Koch", "expansions": 14}
+{"N": 524288, "contractions": 23, "status": "threshold", "id": 25, "name": "Revised Peano", "expansions": 14}
+{"N": 256, "contractions": 3, "status": "threshold", "id": 26, "name": "Revised Sierpi\u0144ski arrowhead", "expansions": 14}
+{"N": 16777216, "contractions": 23, "status": "threshold", "id": 27, "name": "17-of-35 Cantor", "expansions": 14}
+{"N": 65536, "contractions": 11, "status": "threshold", "id": 28, "name": "19-of-39 Cantor", "expansions": 14}
+{"N": 131072, "contractions": 18, "status": "threshold", "id": 29, "name": "23-of-47 Cantor", "expansions": 14}
+{"N": 512, "contractions": 0, "status": "threshold", "id": 30, "name": "Hilbert octant", "expansions": 14}
+{"N": 128, "contractions": 0, "status": "threshold", "id": 31, "name": "Vicsek corners and center", "expansions": 14}
+{"N": 64, "contractions": 3, "status": "threshold", "id": 32, "name": "Ternary Cantor endpoints", "expansions": 14}
+{"N": 32, "contractions": 2, "status": "threshold", "id": 33, "name": "Binary Sierpinski triangle", "expansions": 14}
+{"N": 64, "contractions": 0, "status": "threshold", "id": 34, "name": "Deleted cells d=2", "expansions": 14}
+{"N": 64, "contractions": 0, "status": "threshold", "id": 35, "name": "Deleted cells d=3", "expansions": 14}
+{"N": 64, "contractions": 0, "status": "threshold", "id": 36, "name": "Deleted cells d=4", "expansions": 14}
+{"N": 256, "contractions": 0, "status": "threshold", "id": 37, "name": "Deleted cells d=5", "expansions": 14}
+{"N": 512, "contractions": 0, "status": "threshold", "id": 38, "name": "Deleted cells d=6", "expansions": 14}
+{"N": 2048, "contractions": 0, "status": "threshold", "id": 39, "name": "Deleted cells d=7", "expansions": 14}
+{"N": 4096, "contractions": 0, "status": "threshold", "id": 40, "name": "Deleted cells d=8", "expansions": 14}
+{"N": 16384, "contractions": 0, "status": "threshold", "id": 41, "name": "Deleted cells d=9", "expansions": 14}
+{"N": 32768, "contractions": 0, "status": "threshold", "id": 42, "name": "Deleted cells d=10", "expansions": 14}
+{"N": 16, "contractions": 2, "status": "threshold", "id": 43, "name": "Thue-Morse d=2", "expansions": 14}
+{"N": 64, "contractions": 0, "status": "threshold", "id": 44, "name": "Thue-Morse d=3", "expansions": 14}
+{"N": 16, "contractions": 0, "status": "threshold", "id": 45, "name": "Thue-Morse d=4", "expansions": 14}
+{"N": 16, "contractions": 0, "status": "threshold", "id": 46, "name": "Thue-Morse d=5", "expansions": 14}
+{"N": 8, "contractions": 0, "status": "threshold", "id": 47, "name": "Thue-Morse d=6", "expansions": 14}
+{"N": 8, "contractions": 0, "status": "threshold", "id": 48, "name": "Thue-Morse d=7", "expansions": 14}
+{"N": 8, "contractions": 0, "status": "threshold", "id": 49, "name": "Thue-Morse d=8", "expansions": 14}
+{"N": 8, "contractions": 0, "status": "threshold", "id": 50, "name": "Thue-Morse d=9", "expansions": 14}
+{"N": 8, "contractions": 0, "status": "threshold", "id": 51, "name": "Thue-Morse d=10", "expansions": 14}
+{"N": 16, "contractions": 1, "status": "threshold", "id": 52, "name": "Bedford-McMullen carpet", "expansions": 14}
+{"N": 512, "contractions": 4, "status": "threshold", "id": 53, "name": "Pascal cells modulo 3", "expansions": 14}
+{"N": 16, "contractions": 0, "status": "threshold", "id": 54, "name": "Fibonacci-word curve", "expansions": 14}
+{"N": 64, "contractions": 0, "status": "threshold", "id": 55, "name": "Paperfolding dragon", "expansions": 14}
+{"N": 128, "contractions": 16, "status": "threshold", "id": 56, "name": "Vicsek cross adjacency", "expansions": 14}
+{"N": 512, "contractions": 5, "status": "threshold", "id": 57, "name": "Rauzy substitution", "expansions": 14}
+{"N": 1024, "contractions": 5, "status": "threshold", "id": 58, "name": "Sierpinski tetrahedron omitted-corner weights", "expansions": 14}
+{"N": 8192, "contractions": 3, "status": "threshold", "id": 59, "name": "Koch turns at two scales", "expansions": 14}
+{"N": 16, "contractions": 8, "status": "threshold", "id": "0-shortcut", "name": "Classical Collatz (shortcut)", "expansions": 14}
+{"N": 8388608, "contractions": 35, "status": "threshold", "id": 8, "name": "Three-of-four Cantor product", "expansions": 14}
+{"N": 67108864, "contractions": 124, "status": "threshold", "id": 22, "name": "Three-by-five Cantor product", "expansions": 13}
+{"N": 268435456, "contractions": 133, "status": "threshold", "id": 22, "name": "Three-by-five Cantor product", "expansions": 14}
+{"N": 1073741824, "contractions": 38, "status": "threshold", "id": 11, "name": "Menger sponge", "expansions": 13}
+{"N": 1073741824, "contractions": 41, "status": "threshold", "id": 11, "name": "Menger sponge", "expansions": 14}

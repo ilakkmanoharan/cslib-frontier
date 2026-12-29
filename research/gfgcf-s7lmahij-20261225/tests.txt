@@ -1,0 +1,12 @@
+test_center (test_pressure_height.PressureHeightTests.test_center) ... ok
+test_center_varies (test_pressure_height.PressureHeightTests.test_center_varies) ... ok
+test_centered_height (test_pressure_height.PressureHeightTests.test_centered_height) ... ok
+test_dual_limit_barrier (test_pressure_height.PressureHeightTests.test_dual_limit_barrier) ... ok
+test_graph_potential (test_pressure_height.PressureHeightTests.test_graph_potential) ... ok
+test_record_definition (test_pressure_height.PressureHeightTests.test_record_definition) ... ok
+test_small_induction (test_pressure_height.PressureHeightTests.test_small_induction) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.019s
+
+OK

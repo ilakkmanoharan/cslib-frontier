@@ -1,0 +1,11 @@
+test_full_catalogue (test_plateau.TestPlateau.test_full_catalogue) ... ok
+test_linear_crt_exhaustive (test_plateau.TestPlateau.test_linear_crt_exhaustive) ... ok
+test_nonmatching_packing (test_plateau.TestPlateau.test_nonmatching_packing) ... ok
+test_nonunit_failure (test_plateau.TestPlateau.test_nonunit_failure) ... ok
+test_union (test_plateau.TestPlateau.test_union) ... ok
+test_unit_terminal (test_plateau.TestPlateau.test_unit_terminal) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.686s
+
+OK

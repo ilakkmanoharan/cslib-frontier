@@ -1,0 +1,6 @@
+name = "gfgij"
+version = "0.1.0"
+defaultTargets = ["GFG10PR7S7LMAHIJ"]
+
+[[lean_lib]]
+name = "GFG10PR7S7LMAHIJ"

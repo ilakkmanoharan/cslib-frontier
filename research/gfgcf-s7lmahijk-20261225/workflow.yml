@@ -1,0 +1,39 @@
+name: GFG H-I-J-K future-minimum certificates
+on:
+  pull_request:
+    paths:
+      - 'research/gfgcf-s7lmahijk-20261225/**'
+      - '.github/workflows/gfgcf-s7lmahijk.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: research/gfgcf-s7lmahijk-20261225
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: research/gfgcf-s7lmahijk-20261225
+          use-mathlib-cache: "false"
+          use-github-cache: "false"
+      - name: Kernel and axiom audit
+        run: |
+          set -eu
+          lake env lean GFG10PR7S7LMAHIJK.lean > /tmp/gfgjk-lean.log 2>&1 || { cat /tmp/gfgjk-lean.log; exit 1; }
+          cat /tmp/gfgjk-lean.log
+          if grep -E 'sorryAx|Lean\.ofReduceBool|declaration uses .sorry.' /tmp/gfgjk-lean.log; then exit 1; fi
+      - name: Exact replay of record and cycle certificates
+        run: |
+          set -eu
+          sha256sum -c SHA256SUMS
+          cc -O3 -std=c11 -Wall -Wextra descent.c -o /tmp/gfgjk-descent
+          python3 -m unittest -v test_records
+          python3 records.py > /tmp/gfgjk-records.json
+          cmp records.json /tmp/gfgjk-records.json
+          python3 complete_cycles.py /tmp/gfgjk-descent > /tmp/gfgjk-cycles.json
+          cmp complete_cycles.json /tmp/gfgjk-cycles.json

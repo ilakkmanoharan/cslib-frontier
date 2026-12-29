@@ -1,0 +1,4182 @@
+{
+  "two_expansion": [
+    {
+      "N": 2,
+      "contractions": 3,
+      "status": "threshold",
+      "basin": {
+        "checked": 1,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 0,
+      "name": "Classical Collatz (ordinary)",
+      "expansions": 2
+    },
+    {
+      "N": 8,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 7,
+        "success": true,
+        "max_uncached_path": 2
+      },
+      "excluded": true,
+      "id": 1,
+      "name": "Ternary seven-cycle",
+      "expansions": 2
+    },
+    {
+      "N": 32,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 31,
+        "success": true,
+        "max_uncached_path": 5
+      },
+      "excluded": true,
+      "id": 2,
+      "name": "Sierpi\u0144ski triangle",
+      "expansions": 2
+    },
+    {
+      "N": 64,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 14
+      },
+      "excluded": true,
+      "id": 3,
+      "name": "Koch curve",
+      "expansions": 2
+    },
+    {
+      "N": 16,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 3
+      },
+      "excluded": true,
+      "id": 4,
+      "name": "Cantor dust",
+      "expansions": 2
+    },
+    {
+      "N": 64,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 12
+      },
+      "excluded": true,
+      "id": 5,
+      "name": "Vicsek fractal",
+      "expansions": 2
+    },
+    {
+      "N": 512,
+      "contractions": 2,
+      "status": "threshold",
+      "basin": {
+        "checked": 511,
+        "success": true,
+        "max_uncached_path": 14
+      },
+      "excluded": true,
+      "id": 6,
+      "name": "Hexaflake",
+      "expansions": 2
+    },
+    {
+      "N": 256,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 255,
+        "success": true,
+        "max_uncached_path": 7
+      },
+      "excluded": true,
+      "id": 7,
+      "name": "Sierpi\u0144ski carpet",
+      "expansions": 2
+    },
+    {
+      "N": 2048,
+      "contractions": 5,
+      "status": "threshold",
+      "basin": {
+        "checked": 2047,
+        "success": true,
+        "max_uncached_path": 13
+      },
+      "excluded": true,
+      "id": 8,
+      "name": "Three-of-four Cantor product",
+      "expansions": 2
+    },
+    {
+      "N": 512,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 511,
+        "success": true,
+        "max_uncached_path": 8
+      },
+      "excluded": true,
+      "id": 9,
+      "name": "Pentaflake",
+      "expansions": 2
+    },
+    {
+      "N": 4096,
+      "contractions": 3,
+      "status": "threshold",
+      "basin": {
+        "checked": 4095,
+        "success": true,
+        "max_uncached_path": 14
+      },
+      "excluded": true,
+      "id": 10,
+      "name": "Gosper curve",
+      "expansions": 2
+    },
+    {
+      "N": 262144,
+      "contractions": 5,
+      "status": "threshold",
+      "basin": {
+        "checked": 262143,
+        "success": true,
+        "max_uncached_path": 30
+      },
+      "excluded": true,
+      "id": 11,
+      "name": "Menger sponge",
+      "expansions": 2
+    },
+    {
+      "N": 32,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 31,
+        "success": true,
+        "max_uncached_path": 6
+      },
+      "excluded": true,
+      "id": 12,
+      "name": "Terdragon",
+      "expansions": 2
+    },
+    {
+      "N": 16,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 4
+      },
+      "excluded": true,
+      "id": 13,
+      "name": "Hilbert curve",
+      "expansions": 2
+    },
+    {
+      "N": 128,
+      "contractions": 2,
+      "status": "threshold",
+      "basin": {
+        "checked": 127,
+        "success": true,
+        "max_uncached_path": 5
+      },
+      "excluded": true,
+      "id": 14,
+      "name": "Sierpi\u0144ski pentagon",
+      "expansions": 2
+    },
+    {
+      "N": 8192,
+      "contractions": 2,
+      "status": "threshold",
+      "basin": {
+        "checked": 8191,
+        "success": true,
+        "max_uncached_path": 12
+      },
+      "excluded": true,
+      "id": 15,
+      "name": "Sierpi\u0144ski hexagon",
+      "expansions": 2
+    },
+    {
+      "N": 256,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 255,
+        "success": true,
+        "max_uncached_path": 4
+      },
+      "excluded": true,
+      "id": 16,
+      "name": "Minkowski sausage",
+      "expansions": 2
+    },
+    {
+      "N": 1024,
+      "contractions": 2,
+      "status": "threshold",
+      "basin": {
+        "checked": 1023,
+        "success": true,
+        "max_uncached_path": 10
+      },
+      "excluded": true,
+      "id": 17,
+      "name": "Two-by-five Cantor product",
+      "expansions": 2
+    },
+    {
+      "N": 2048,
+      "contractions": 3,
+      "status": "threshold",
+      "basin": {
+        "checked": 2047,
+        "success": true,
+        "max_uncached_path": 5
+      },
+      "excluded": true,
+      "id": 18,
+      "name": "Three-by-four Cantor product",
+      "expansions": 2
+    },
+    {
+      "N": 8192,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 8191,
+        "success": true,
+        "max_uncached_path": 9
+      },
+      "excluded": true,
+      "id": 19,
+      "name": "Four-by-five Cantor product",
+      "expansions": 2
+    },
+    {
+      "N": 4096,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 4095,
+        "success": true,
+        "max_uncached_path": 6
+      },
+      "excluded": true,
+      "id": 20,
+      "name": "Eleven-of-thirteen Cantor set",
+      "expansions": 2
+    },
+    {
+      "N": 1024,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 1023,
+        "success": true,
+        "max_uncached_path": 4
+      },
+      "excluded": true,
+      "id": 21,
+      "name": "Thirteen-of-fifteen Cantor set",
+      "expansions": 2
+    },
+    {
+      "N": 32768,
+      "contractions": 19,
+      "status": "threshold",
+      "basin": {
+        "checked": 32767,
+        "success": true,
+        "max_uncached_path": 12
+      },
+      "excluded": true,
+      "id": 22,
+      "name": "Three-by-five Cantor product",
+      "expansions": 2
+    },
+    {
+      "N": 2048,
+      "contractions": 3,
+      "status": "threshold",
+      "basin": {
+        "checked": 2047,
+        "success": true,
+        "max_uncached_path": 8
+      },
+      "excluded": true,
+      "id": 23,
+      "name": "Four-by-four Cantor product",
+      "expansions": 2
+    },
+    {
+      "N": 4096,
+      "contractions": 3,
+      "status": "threshold",
+      "basin": {
+        "checked": 4095,
+        "success": true,
+        "max_uncached_path": 11
+      },
+      "excluded": true,
+      "id": 24,
+      "name": "Quadratic Koch",
+      "expansions": 2
+    },
+    {
+      "N": 256,
+      "contractions": 3,
+      "status": "threshold",
+      "basin": {
+        "checked": 255,
+        "success": true,
+        "max_uncached_path": 4
+      },
+      "excluded": true,
+      "id": 25,
+      "name": "Revised Peano",
+      "expansions": 2
+    },
+    {
+      "N": 32,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 31,
+        "success": true,
+        "max_uncached_path": 6
+      },
+      "excluded": true,
+      "id": 26,
+      "name": "Revised Sierpi\u0144ski arrowhead",
+      "expansions": 2
+    },
+    {
+      "N": 8192,
+      "contractions": 3,
+      "status": "threshold",
+      "basin": {
+        "checked": 8191,
+        "success": true,
+        "max_uncached_path": 7
+      },
+      "excluded": true,
+      "id": 27,
+      "name": "17-of-35 Cantor",
+      "expansions": 2
+    },
+    {
+      "N": 1024,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 1023,
+        "success": true,
+        "max_uncached_path": 8
+      },
+      "excluded": true,
+      "id": 28,
+      "name": "19-of-39 Cantor",
+      "expansions": 2
+    },
+    {
+      "N": 4096,
+      "contractions": 2,
+      "status": "threshold",
+      "basin": {
+        "checked": 4095,
+        "success": true,
+        "max_uncached_path": 4
+      },
+      "excluded": true,
+      "id": 29,
+      "name": "23-of-47 Cantor",
+      "expansions": 2
+    },
+    {
+      "N": 16,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 3
+      },
+      "excluded": true,
+      "id": 30,
+      "name": "Hilbert octant",
+      "expansions": 2
+    },
+    {
+      "N": 8,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 7,
+        "success": true,
+        "max_uncached_path": 1
+      },
+      "excluded": true,
+      "id": 31,
+      "name": "Vicsek corners and center",
+      "expansions": 2
+    },
+    {
+      "N": 16,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 13
+      },
+      "excluded": true,
+      "id": 32,
+      "name": "Ternary Cantor endpoints",
+      "expansions": 2
+    },
+    {
+      "N": 8,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 7,
+        "success": true,
+        "max_uncached_path": 2
+      },
+      "excluded": true,
+      "id": 33,
+      "name": "Binary Sierpinski triangle",
+      "expansions": 2
+    },
+    {
+      "N": 8,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 7,
+        "success": true,
+        "max_uncached_path": 1
+      },
+      "excluded": true,
+      "id": 34,
+      "name": "Deleted cells d=2",
+      "expansions": 2
+    },
+    {
+      "N": 32,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 31,
+        "success": true,
+        "max_uncached_path": 2
+      },
+      "excluded": true,
+      "id": 35,
+      "name": "Deleted cells d=3",
+      "expansions": 2
+    },
+    {
+      "N": 64,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 4
+      },
+      "excluded": true,
+      "id": 36,
+      "name": "Deleted cells d=4",
+      "expansions": 2
+    },
+    {
+      "N": 128,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 127,
+        "success": true,
+        "max_uncached_path": 13
+      },
+      "excluded": true,
+      "id": 37,
+      "name": "Deleted cells d=5",
+      "expansions": 2
+    },
+    {
+      "N": 512,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 511,
+        "success": true,
+        "max_uncached_path": 40
+      },
+      "excluded": true,
+      "id": 38,
+      "name": "Deleted cells d=6",
+      "expansions": 2
+    },
+    {
+      "N": 2048,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 2047,
+        "success": true,
+        "max_uncached_path": 121
+      },
+      "excluded": true,
+      "id": 39,
+      "name": "Deleted cells d=7",
+      "expansions": 2
+    },
+    {
+      "N": 4096,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 4095,
+        "success": true,
+        "max_uncached_path": 364
+      },
+      "excluded": true,
+      "id": 40,
+      "name": "Deleted cells d=8",
+      "expansions": 2
+    },
+    {
+      "N": 16384,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 16383,
+        "success": true,
+        "max_uncached_path": 1093
+      },
+      "excluded": true,
+      "id": 41,
+      "name": "Deleted cells d=9",
+      "expansions": 2
+    },
+    {
+      "N": 32768,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 32767,
+        "success": true,
+        "max_uncached_path": 3280
+      },
+      "excluded": true,
+      "id": 42,
+      "name": "Deleted cells d=10",
+      "expansions": 2
+    },
+    {
+      "N": 2,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 1,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 43,
+      "name": "Thue-Morse d=2",
+      "expansions": 2
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 44,
+      "name": "Thue-Morse d=3",
+      "expansions": 2
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 45,
+      "name": "Thue-Morse d=4",
+      "expansions": 2
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 46,
+      "name": "Thue-Morse d=5",
+      "expansions": 2
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 47,
+      "name": "Thue-Morse d=6",
+      "expansions": 2
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 48,
+      "name": "Thue-Morse d=7",
+      "expansions": 2
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 49,
+      "name": "Thue-Morse d=8",
+      "expansions": 2
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 50,
+      "name": "Thue-Morse d=9",
+      "expansions": 2
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 51,
+      "name": "Thue-Morse d=10",
+      "expansions": 2
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 52,
+      "name": "Bedford-McMullen carpet",
+      "expansions": 2
+    },
+    {
+      "N": 32,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 31,
+        "success": true,
+        "max_uncached_path": 7
+      },
+      "excluded": true,
+      "id": 53,
+      "name": "Pascal cells modulo 3",
+      "expansions": 2
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 1
+      },
+      "excluded": true,
+      "id": 54,
+      "name": "Fibonacci-word curve",
+      "expansions": 2
+    },
+    {
+      "N": 16,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 3
+      },
+      "excluded": true,
+      "id": 55,
+      "name": "Paperfolding dragon",
+      "expansions": 2
+    },
+    {
+      "N": 32,
+      "contractions": 2,
+      "status": "threshold",
+      "basin": {
+        "checked": 31,
+        "success": true,
+        "max_uncached_path": 5
+      },
+      "excluded": true,
+      "id": 56,
+      "name": "Vicsek cross adjacency",
+      "expansions": 2
+    },
+    {
+      "N": 64,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 5
+      },
+      "excluded": true,
+      "id": 57,
+      "name": "Rauzy substitution",
+      "expansions": 2
+    },
+    {
+      "N": 32,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 31,
+        "success": true,
+        "max_uncached_path": 5
+      },
+      "excluded": true,
+      "id": 58,
+      "name": "Sierpinski tetrahedron omitted-corner weights",
+      "expansions": 2
+    },
+    {
+      "N": 64,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 8
+      },
+      "excluded": true,
+      "id": 59,
+      "name": "Koch turns at two scales",
+      "expansions": 2
+    },
+    {
+      "N": 2,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 1,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": "0-shortcut",
+      "name": "Classical Collatz (shortcut)",
+      "expansions": 2
+    }
+  ],
+  "joint_collision": [
+    {
+      "id": 0,
+      "comparisons": 660,
+      "positive_collision_pairs": 9
+    },
+    {
+      "id": 1,
+      "comparisons": 660,
+      "positive_collision_pairs": 4
+    },
+    {
+      "id": 2,
+      "comparisons": 660,
+      "positive_collision_pairs": 50
+    },
+    {
+      "id": 3,
+      "comparisons": 660,
+      "positive_collision_pairs": 44
+    },
+    {
+      "id": 4,
+      "comparisons": 660,
+      "positive_collision_pairs": 4
+    },
+    {
+      "id": 5,
+      "comparisons": 660,
+      "positive_collision_pairs": 0
+    },
+    {
+      "id": 6,
+      "comparisons": 660,
+      "positive_collision_pairs": 26
+    },
+    {
+      "id": 7,
+      "comparisons": 660,
+      "positive_collision_pairs": 19
+    },
+    {
+      "id": 8,
+      "comparisons": 660,
+      "positive_collision_pairs": 2
+    },
+    {
+      "id": 9,
+      "comparisons": 660,
+      "positive_collision_pairs": 13
+    },
+    {
+      "id": 10,
+      "comparisons": 660,
+      "positive_collision_pairs": 10
+    },
+    {
+      "id": 11,
+      "comparisons": 660,
+      "positive_collision_pairs": 16
+    },
+    {
+      "id": 12,
+      "comparisons": 660,
+      "positive_collision_pairs": 21
+    },
+    {
+      "id": 13,
+      "comparisons": 660,
+      "positive_collision_pairs": 39
+    },
+    {
+      "id": 14,
+      "comparisons": 660,
+      "positive_collision_pairs": 43
+    },
+    {
+      "id": 15,
+      "comparisons": 660,
+      "positive_collision_pairs": 0
+    },
+    {
+      "id": 16,
+      "comparisons": 660,
+      "positive_collision_pairs": 2
+    },
+    {
+      "id": 17,
+      "comparisons": 660,
+      "positive_collision_pairs": 53
+    },
+    {
+      "id": 18,
+      "comparisons": 660,
+      "positive_collision_pairs": 5
+    },
+    {
+      "id": 19,
+      "comparisons": 660,
+      "positive_collision_pairs": 5
+    },
+    {
+      "id": 20,
+      "comparisons": 660,
+      "positive_collision_pairs": 14
+    },
+    {
+      "id": 21,
+      "comparisons": 660,
+      "positive_collision_pairs": 0
+    },
+    {
+      "id": 22,
+      "comparisons": 660,
+      "positive_collision_pairs": 27
+    },
+    {
+      "id": 23,
+      "comparisons": 660,
+      "positive_collision_pairs": 36
+    },
+    {
+      "id": 24,
+      "comparisons": 660,
+      "positive_collision_pairs": 11
+    },
+    {
+      "id": 25,
+      "comparisons": 660,
+      "positive_collision_pairs": 10
+    },
+    {
+      "id": 26,
+      "comparisons": 660,
+      "positive_collision_pairs": 53
+    },
+    {
+      "id": 27,
+      "comparisons": 660,
+      "positive_collision_pairs": 1
+    },
+    {
+      "id": 28,
+      "comparisons": 660,
+      "positive_collision_pairs": 0
+    },
+    {
+      "id": 29,
+      "comparisons": 660,
+      "positive_collision_pairs": 3
+    },
+    {
+      "id": 30,
+      "comparisons": 660,
+      "positive_collision_pairs": 69
+    },
+    {
+      "id": 31,
+      "comparisons": 660,
+      "positive_collision_pairs": 16
+    },
+    {
+      "id": 32,
+      "comparisons": 660,
+      "positive_collision_pairs": 6
+    },
+    {
+      "id": 33,
+      "comparisons": 660,
+      "positive_collision_pairs": 42
+    },
+    {
+      "id": 34,
+      "comparisons": 660,
+      "positive_collision_pairs": 173
+    },
+    {
+      "id": 35,
+      "comparisons": 660,
+      "positive_collision_pairs": 109
+    },
+    {
+      "id": 36,
+      "comparisons": 660,
+      "positive_collision_pairs": 44
+    },
+    {
+      "id": 37,
+      "comparisons": 660,
+      "positive_collision_pairs": 0
+    },
+    {
+      "id": 38,
+      "comparisons": 660,
+      "positive_collision_pairs": 0
+    },
+    {
+      "id": 39,
+      "comparisons": 660,
+      "positive_collision_pairs": 0
+    },
+    {
+      "id": 40,
+      "comparisons": 660,
+      "positive_collision_pairs": 0
+    },
+    {
+      "id": 41,
+      "comparisons": 660,
+      "positive_collision_pairs": 0
+    },
+    {
+      "id": 42,
+      "comparisons": 660,
+      "positive_collision_pairs": 0
+    },
+    {
+      "id": 43,
+      "comparisons": 660,
+      "positive_collision_pairs": 57
+    },
+    {
+      "id": 44,
+      "comparisons": 660,
+      "positive_collision_pairs": 79
+    },
+    {
+      "id": 45,
+      "comparisons": 660,
+      "positive_collision_pairs": 85
+    },
+    {
+      "id": 46,
+      "comparisons": 660,
+      "positive_collision_pairs": 107
+    },
+    {
+      "id": 47,
+      "comparisons": 660,
+      "positive_collision_pairs": 124
+    },
+    {
+      "id": 48,
+      "comparisons": 660,
+      "positive_collision_pairs": 115
+    },
+    {
+      "id": 49,
+      "comparisons": 660,
+      "positive_collision_pairs": 123
+    },
+    {
+      "id": 50,
+      "comparisons": 660,
+      "positive_collision_pairs": 127
+    },
+    {
+      "id": 51,
+      "comparisons": 660,
+      "positive_collision_pairs": 116
+    },
+    {
+      "id": 52,
+      "comparisons": 660,
+      "positive_collision_pairs": 46
+    },
+    {
+      "id": 53,
+      "comparisons": 660,
+      "positive_collision_pairs": 29
+    },
+    {
+      "id": 54,
+      "comparisons": 660,
+      "positive_collision_pairs": 174
+    },
+    {
+      "id": 55,
+      "comparisons": 660,
+      "positive_collision_pairs": 76
+    },
+    {
+      "id": 56,
+      "comparisons": 660,
+      "positive_collision_pairs": 57
+    },
+    {
+      "id": 57,
+      "comparisons": 660,
+      "positive_collision_pairs": 53
+    },
+    {
+      "id": 58,
+      "comparisons": 660,
+      "positive_collision_pairs": 90
+    },
+    {
+      "id": 59,
+      "comparisons": 660,
+      "positive_collision_pairs": 100
+    },
+    {
+      "id": "0-shortcut",
+      "comparisons": 660,
+      "positive_collision_pairs": 2
+    }
+  ],
+  "three_expansion": [
+    {
+      "N": 8,
+      "contractions": 4,
+      "status": "threshold",
+      "basin": {
+        "checked": 7,
+        "success": true,
+        "max_uncached_path": 10
+      },
+      "excluded": true,
+      "id": 0,
+      "name": "Classical Collatz (ordinary)",
+      "expansions": 3
+    },
+    {
+      "N": 32,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 31,
+        "success": true,
+        "max_uncached_path": 8
+      },
+      "excluded": true,
+      "id": 1,
+      "name": "Ternary seven-cycle",
+      "expansions": 3
+    },
+    {
+      "N": 64,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 5
+      },
+      "excluded": true,
+      "id": 2,
+      "name": "Sierpi\u0144ski triangle",
+      "expansions": 3
+    },
+    {
+      "N": 512,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 511,
+        "success": true,
+        "max_uncached_path": 24
+      },
+      "excluded": true,
+      "id": 3,
+      "name": "Koch curve",
+      "expansions": 3
+    },
+    {
+      "N": 32,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 31,
+        "success": true,
+        "max_uncached_path": 5
+      },
+      "excluded": true,
+      "id": 4,
+      "name": "Cantor dust",
+      "expansions": 3
+    },
+    {
+      "N": 512,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 511,
+        "success": true,
+        "max_uncached_path": 25
+      },
+      "excluded": true,
+      "id": 5,
+      "name": "Vicsek fractal",
+      "expansions": 3
+    },
+    {
+      "N": 128,
+      "contractions": 4,
+      "status": "threshold",
+      "basin": {
+        "checked": 127,
+        "success": true,
+        "max_uncached_path": 14
+      },
+      "excluded": true,
+      "id": 6,
+      "name": "Hexaflake",
+      "expansions": 3
+    },
+    {
+      "N": 1024,
+      "contractions": 2,
+      "status": "threshold",
+      "basin": {
+        "checked": 1023,
+        "success": true,
+        "max_uncached_path": 7
+      },
+      "excluded": true,
+      "id": 7,
+      "name": "Sierpi\u0144ski carpet",
+      "expansions": 3
+    },
+    {
+      "N": 131072,
+      "contractions": 7,
+      "status": "threshold",
+      "basin": {
+        "checked": 131071,
+        "success": true,
+        "max_uncached_path": 33
+      },
+      "excluded": true,
+      "id": 8,
+      "name": "Three-of-four Cantor product",
+      "expansions": 3
+    },
+    {
+      "N": 256,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 255,
+        "success": true,
+        "max_uncached_path": 8
+      },
+      "excluded": true,
+      "id": 9,
+      "name": "Pentaflake",
+      "expansions": 3
+    },
+    {
+      "N": 8192,
+      "contractions": 5,
+      "status": "threshold",
+      "basin": {
+        "checked": 8191,
+        "success": true,
+        "max_uncached_path": 15
+      },
+      "excluded": true,
+      "id": 10,
+      "name": "Gosper curve",
+      "expansions": 3
+    },
+    {
+      "N": 524288,
+      "contractions": 8,
+      "status": "threshold",
+      "basin": {
+        "checked": 524287,
+        "success": true,
+        "max_uncached_path": 30
+      },
+      "excluded": true,
+      "id": 11,
+      "name": "Menger sponge",
+      "expansions": 3
+    },
+    {
+      "N": 64,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 6
+      },
+      "excluded": true,
+      "id": 12,
+      "name": "Terdragon",
+      "expansions": 3
+    },
+    {
+      "N": 32,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 31,
+        "success": true,
+        "max_uncached_path": 4
+      },
+      "excluded": true,
+      "id": 13,
+      "name": "Hilbert curve",
+      "expansions": 3
+    },
+    {
+      "N": 256,
+      "contractions": 3,
+      "status": "threshold",
+      "basin": {
+        "checked": 255,
+        "success": true,
+        "max_uncached_path": 6
+      },
+      "excluded": true,
+      "id": 14,
+      "name": "Sierpi\u0144ski pentagon",
+      "expansions": 3
+    },
+    {
+      "N": 1024,
+      "contractions": 4,
+      "status": "threshold",
+      "basin": {
+        "checked": 1023,
+        "success": true,
+        "max_uncached_path": 7
+      },
+      "excluded": true,
+      "id": 15,
+      "name": "Sierpi\u0144ski hexagon",
+      "expansions": 3
+    },
+    {
+      "N": 1024,
+      "contractions": 2,
+      "status": "threshold",
+      "basin": {
+        "checked": 1023,
+        "success": true,
+        "max_uncached_path": 5
+      },
+      "excluded": true,
+      "id": 16,
+      "name": "Minkowski sausage",
+      "expansions": 3
+    },
+    {
+      "N": 2048,
+      "contractions": 3,
+      "status": "threshold",
+      "basin": {
+        "checked": 2047,
+        "success": true,
+        "max_uncached_path": 10
+      },
+      "excluded": true,
+      "id": 17,
+      "name": "Two-by-five Cantor product",
+      "expansions": 3
+    },
+    {
+      "N": 4096,
+      "contractions": 5,
+      "status": "threshold",
+      "basin": {
+        "checked": 4095,
+        "success": true,
+        "max_uncached_path": 5
+      },
+      "excluded": true,
+      "id": 18,
+      "name": "Three-by-four Cantor product",
+      "expansions": 3
+    },
+    {
+      "N": 16384,
+      "contractions": 2,
+      "status": "threshold",
+      "basin": {
+        "checked": 16383,
+        "success": true,
+        "max_uncached_path": 9
+      },
+      "excluded": true,
+      "id": 19,
+      "name": "Four-by-five Cantor product",
+      "expansions": 3
+    },
+    {
+      "N": 1024,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 1023,
+        "success": true,
+        "max_uncached_path": 6
+      },
+      "excluded": true,
+      "id": 20,
+      "name": "Eleven-of-thirteen Cantor set",
+      "expansions": 3
+    },
+    {
+      "N": 512,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 511,
+        "success": true,
+        "max_uncached_path": 4
+      },
+      "excluded": true,
+      "id": 21,
+      "name": "Thirteen-of-fifteen Cantor set",
+      "expansions": 3
+    },
+    {
+      "N": 262144,
+      "contractions": 28,
+      "status": "threshold",
+      "basin": {
+        "checked": 262143,
+        "success": true,
+        "max_uncached_path": 15
+      },
+      "excluded": true,
+      "id": 22,
+      "name": "Three-by-five Cantor product",
+      "expansions": 3
+    },
+    {
+      "N": 8192,
+      "contractions": 5,
+      "status": "threshold",
+      "basin": {
+        "checked": 8191,
+        "success": true,
+        "max_uncached_path": 8
+      },
+      "excluded": true,
+      "id": 23,
+      "name": "Four-by-four Cantor product",
+      "expansions": 3
+    },
+    {
+      "N": 4096,
+      "contractions": 4,
+      "status": "threshold",
+      "basin": {
+        "checked": 4095,
+        "success": true,
+        "max_uncached_path": 11
+      },
+      "excluded": true,
+      "id": 24,
+      "name": "Quadratic Koch",
+      "expansions": 3
+    },
+    {
+      "N": 16384,
+      "contractions": 5,
+      "status": "threshold",
+      "basin": {
+        "checked": 16383,
+        "success": true,
+        "max_uncached_path": 7
+      },
+      "excluded": true,
+      "id": 25,
+      "name": "Revised Peano",
+      "expansions": 3
+    },
+    {
+      "N": 128,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 127,
+        "success": true,
+        "max_uncached_path": 6
+      },
+      "excluded": true,
+      "id": 26,
+      "name": "Revised Sierpi\u0144ski arrowhead",
+      "expansions": 3
+    },
+    {
+      "N": 32768,
+      "contractions": 5,
+      "status": "threshold",
+      "basin": {
+        "checked": 32767,
+        "success": true,
+        "max_uncached_path": 7
+      },
+      "excluded": true,
+      "id": 27,
+      "name": "17-of-35 Cantor",
+      "expansions": 3
+    },
+    {
+      "N": 1024,
+      "contractions": 2,
+      "status": "threshold",
+      "basin": {
+        "checked": 1023,
+        "success": true,
+        "max_uncached_path": 8
+      },
+      "excluded": true,
+      "id": 28,
+      "name": "19-of-39 Cantor",
+      "expansions": 3
+    },
+    {
+      "N": 2048,
+      "contractions": 4,
+      "status": "threshold",
+      "basin": {
+        "checked": 2047,
+        "success": true,
+        "max_uncached_path": 4
+      },
+      "excluded": true,
+      "id": 29,
+      "name": "23-of-47 Cantor",
+      "expansions": 3
+    },
+    {
+      "N": 16,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 3
+      },
+      "excluded": true,
+      "id": 30,
+      "name": "Hilbert octant",
+      "expansions": 3
+    },
+    {
+      "N": 16,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 5
+      },
+      "excluded": true,
+      "id": 31,
+      "name": "Vicsek corners and center",
+      "expansions": 3
+    },
+    {
+      "N": 32,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 31,
+        "success": true,
+        "max_uncached_path": 13
+      },
+      "excluded": true,
+      "id": 32,
+      "name": "Ternary Cantor endpoints",
+      "expansions": 3
+    },
+    {
+      "N": 16,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 3
+      },
+      "excluded": true,
+      "id": 33,
+      "name": "Binary Sierpinski triangle",
+      "expansions": 3
+    },
+    {
+      "N": 8,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 7,
+        "success": true,
+        "max_uncached_path": 1
+      },
+      "excluded": true,
+      "id": 34,
+      "name": "Deleted cells d=2",
+      "expansions": 3
+    },
+    {
+      "N": 32,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 31,
+        "success": true,
+        "max_uncached_path": 2
+      },
+      "excluded": true,
+      "id": 35,
+      "name": "Deleted cells d=3",
+      "expansions": 3
+    },
+    {
+      "N": 64,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 4
+      },
+      "excluded": true,
+      "id": 36,
+      "name": "Deleted cells d=4",
+      "expansions": 3
+    },
+    {
+      "N": 128,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 127,
+        "success": true,
+        "max_uncached_path": 13
+      },
+      "excluded": true,
+      "id": 37,
+      "name": "Deleted cells d=5",
+      "expansions": 3
+    },
+    {
+      "N": 512,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 511,
+        "success": true,
+        "max_uncached_path": 40
+      },
+      "excluded": true,
+      "id": 38,
+      "name": "Deleted cells d=6",
+      "expansions": 3
+    },
+    {
+      "N": 2048,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 2047,
+        "success": true,
+        "max_uncached_path": 121
+      },
+      "excluded": true,
+      "id": 39,
+      "name": "Deleted cells d=7",
+      "expansions": 3
+    },
+    {
+      "N": 4096,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 4095,
+        "success": true,
+        "max_uncached_path": 364
+      },
+      "excluded": true,
+      "id": 40,
+      "name": "Deleted cells d=8",
+      "expansions": 3
+    },
+    {
+      "N": 16384,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 16383,
+        "success": true,
+        "max_uncached_path": 1093
+      },
+      "excluded": true,
+      "id": 41,
+      "name": "Deleted cells d=9",
+      "expansions": 3
+    },
+    {
+      "N": 32768,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 32767,
+        "success": true,
+        "max_uncached_path": 3280
+      },
+      "excluded": true,
+      "id": 42,
+      "name": "Deleted cells d=10",
+      "expansions": 3
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 43,
+      "name": "Thue-Morse d=2",
+      "expansions": 3
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 44,
+      "name": "Thue-Morse d=3",
+      "expansions": 3
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 45,
+      "name": "Thue-Morse d=4",
+      "expansions": 3
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 46,
+      "name": "Thue-Morse d=5",
+      "expansions": 3
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 47,
+      "name": "Thue-Morse d=6",
+      "expansions": 3
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 48,
+      "name": "Thue-Morse d=7",
+      "expansions": 3
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 49,
+      "name": "Thue-Morse d=8",
+      "expansions": 3
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 50,
+      "name": "Thue-Morse d=9",
+      "expansions": 3
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 51,
+      "name": "Thue-Morse d=10",
+      "expansions": 3
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 52,
+      "name": "Bedford-McMullen carpet",
+      "expansions": 3
+    },
+    {
+      "N": 64,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 11
+      },
+      "excluded": true,
+      "id": 53,
+      "name": "Pascal cells modulo 3",
+      "expansions": 3
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 1
+      },
+      "excluded": true,
+      "id": 54,
+      "name": "Fibonacci-word curve",
+      "expansions": 3
+    },
+    {
+      "N": 16,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 3
+      },
+      "excluded": true,
+      "id": 55,
+      "name": "Paperfolding dragon",
+      "expansions": 3
+    },
+    {
+      "N": 64,
+      "contractions": 3,
+      "status": "threshold",
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 14
+      },
+      "excluded": true,
+      "id": 56,
+      "name": "Vicsek cross adjacency",
+      "expansions": 3
+    },
+    {
+      "N": 64,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 5
+      },
+      "excluded": true,
+      "id": 57,
+      "name": "Rauzy substitution",
+      "expansions": 3
+    },
+    {
+      "N": 64,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 5
+      },
+      "excluded": true,
+      "id": 58,
+      "name": "Sierpinski tetrahedron omitted-corner weights",
+      "expansions": 3
+    },
+    {
+      "N": 256,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 255,
+        "success": true,
+        "max_uncached_path": 8
+      },
+      "excluded": true,
+      "id": 59,
+      "name": "Koch turns at two scales",
+      "expansions": 3
+    },
+    {
+      "N": 8,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 7,
+        "success": true,
+        "max_uncached_path": 7
+      },
+      "excluded": true,
+      "id": "0-shortcut",
+      "name": "Classical Collatz (shortcut)",
+      "expansions": 3
+    }
+  ],
+  "four_expansion": [
+    {
+      "N": 4,
+      "contractions": 6,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 5
+      },
+      "excluded": true,
+      "id": 0,
+      "name": "Classical Collatz (ordinary)",
+      "expansions": 4
+    },
+    {
+      "N": 8,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 7,
+        "success": true,
+        "max_uncached_path": 2
+      },
+      "excluded": true,
+      "id": 1,
+      "name": "Ternary seven-cycle",
+      "expansions": 4
+    },
+    {
+      "N": 32,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 31,
+        "success": true,
+        "max_uncached_path": 5
+      },
+      "excluded": true,
+      "id": 2,
+      "name": "Sierpi\u0144ski triangle",
+      "expansions": 4
+    },
+    {
+      "N": 128,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 127,
+        "success": true,
+        "max_uncached_path": 14
+      },
+      "excluded": true,
+      "id": 3,
+      "name": "Koch curve",
+      "expansions": 4
+    },
+    {
+      "N": 64,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 8
+      },
+      "excluded": true,
+      "id": 4,
+      "name": "Cantor dust",
+      "expansions": 4
+    },
+    {
+      "N": 4096,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 4095,
+        "success": true,
+        "max_uncached_path": 45
+      },
+      "excluded": true,
+      "id": 5,
+      "name": "Vicsek fractal",
+      "expansions": 4
+    },
+    {
+      "N": 512,
+      "contractions": 5,
+      "status": "threshold",
+      "basin": {
+        "checked": 511,
+        "success": true,
+        "max_uncached_path": 14
+      },
+      "excluded": true,
+      "id": 6,
+      "name": "Hexaflake",
+      "expansions": 4
+    },
+    {
+      "N": 256,
+      "contractions": 2,
+      "status": "threshold",
+      "basin": {
+        "checked": 255,
+        "success": true,
+        "max_uncached_path": 7
+      },
+      "excluded": true,
+      "id": 7,
+      "name": "Sierpi\u0144ski carpet",
+      "expansions": 4
+    },
+    {
+      "N": 4096,
+      "contractions": 10,
+      "status": "threshold",
+      "basin": {
+        "checked": 4095,
+        "success": true,
+        "max_uncached_path": 20
+      },
+      "excluded": true,
+      "id": 8,
+      "name": "Three-of-four Cantor product",
+      "expansions": 4
+    },
+    {
+      "N": 512,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 511,
+        "success": true,
+        "max_uncached_path": 8
+      },
+      "excluded": true,
+      "id": 9,
+      "name": "Pentaflake",
+      "expansions": 4
+    },
+    {
+      "N": 4096,
+      "contractions": 7,
+      "status": "threshold",
+      "basin": {
+        "checked": 4095,
+        "success": true,
+        "max_uncached_path": 14
+      },
+      "excluded": true,
+      "id": 10,
+      "name": "Gosper curve",
+      "expansions": 4
+    },
+    {
+      "status": "unresolved",
+      "last_N": 2097152,
+      "profile": [
+        31,
+        32,
+        32,
+        32,
+        9,
+        7
+      ],
+      "limiting_ceiling": 11,
+      "excluded": false,
+      "id": 11,
+      "name": "Menger sponge",
+      "expansions": 4
+    },
+    {
+      "N": 32,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 31,
+        "success": true,
+        "max_uncached_path": 6
+      },
+      "excluded": true,
+      "id": 12,
+      "name": "Terdragon",
+      "expansions": 4
+    },
+    {
+      "N": 32,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 31,
+        "success": true,
+        "max_uncached_path": 4
+      },
+      "excluded": true,
+      "id": 13,
+      "name": "Hilbert curve",
+      "expansions": 4
+    },
+    {
+      "N": 512,
+      "contractions": 4,
+      "status": "threshold",
+      "basin": {
+        "checked": 511,
+        "success": true,
+        "max_uncached_path": 11
+      },
+      "excluded": true,
+      "id": 14,
+      "name": "Sierpi\u0144ski pentagon",
+      "expansions": 4
+    },
+    {
+      "N": 8192,
+      "contractions": 5,
+      "status": "threshold",
+      "basin": {
+        "checked": 8191,
+        "success": true,
+        "max_uncached_path": 12
+      },
+      "excluded": true,
+      "id": 15,
+      "name": "Sierpi\u0144ski hexagon",
+      "expansions": 4
+    },
+    {
+      "N": 512,
+      "contractions": 3,
+      "status": "threshold",
+      "basin": {
+        "checked": 511,
+        "success": true,
+        "max_uncached_path": 4
+      },
+      "excluded": true,
+      "id": 16,
+      "name": "Minkowski sausage",
+      "expansions": 4
+    },
+    {
+      "N": 4096,
+      "contractions": 4,
+      "status": "threshold",
+      "basin": {
+        "checked": 4095,
+        "success": true,
+        "max_uncached_path": 10
+      },
+      "excluded": true,
+      "id": 17,
+      "name": "Two-by-five Cantor product",
+      "expansions": 4
+    },
+    {
+      "N": 4096,
+      "contractions": 7,
+      "status": "threshold",
+      "basin": {
+        "checked": 4095,
+        "success": true,
+        "max_uncached_path": 5
+      },
+      "excluded": true,
+      "id": 18,
+      "name": "Three-by-four Cantor product",
+      "expansions": 4
+    },
+    {
+      "N": 8192,
+      "contractions": 3,
+      "status": "threshold",
+      "basin": {
+        "checked": 8191,
+        "success": true,
+        "max_uncached_path": 9
+      },
+      "excluded": true,
+      "id": 19,
+      "name": "Four-by-five Cantor product",
+      "expansions": 4
+    },
+    {
+      "N": 4096,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 4095,
+        "success": true,
+        "max_uncached_path": 6
+      },
+      "excluded": true,
+      "id": 20,
+      "name": "Eleven-of-thirteen Cantor set",
+      "expansions": 4
+    },
+    {
+      "N": 1024,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 1023,
+        "success": true,
+        "max_uncached_path": 4
+      },
+      "excluded": true,
+      "id": 21,
+      "name": "Thirteen-of-fifteen Cantor set",
+      "expansions": 4
+    },
+    {
+      "N": 524288,
+      "contractions": 38,
+      "status": "threshold",
+      "basin": {
+        "checked": 524287,
+        "success": true,
+        "max_uncached_path": 15
+      },
+      "excluded": true,
+      "id": 22,
+      "name": "Three-by-five Cantor product",
+      "expansions": 4
+    },
+    {
+      "N": 131072,
+      "contractions": 6,
+      "status": "threshold",
+      "basin": {
+        "checked": 131071,
+        "success": true,
+        "max_uncached_path": 8
+      },
+      "excluded": true,
+      "id": 23,
+      "name": "Four-by-four Cantor product",
+      "expansions": 4
+    },
+    {
+      "N": 4096,
+      "contractions": 6,
+      "status": "threshold",
+      "basin": {
+        "checked": 4095,
+        "success": true,
+        "max_uncached_path": 11
+      },
+      "excluded": true,
+      "id": 24,
+      "name": "Quadratic Koch",
+      "expansions": 4
+    },
+    {
+      "N": 8192,
+      "contractions": 6,
+      "status": "threshold",
+      "basin": {
+        "checked": 8191,
+        "success": true,
+        "max_uncached_path": 6
+      },
+      "excluded": true,
+      "id": 25,
+      "name": "Revised Peano",
+      "expansions": 4
+    },
+    {
+      "N": 32,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 31,
+        "success": true,
+        "max_uncached_path": 6
+      },
+      "excluded": true,
+      "id": 26,
+      "name": "Revised Sierpi\u0144ski arrowhead",
+      "expansions": 4
+    },
+    {
+      "N": 65536,
+      "contractions": 6,
+      "status": "threshold",
+      "basin": {
+        "checked": 65535,
+        "success": true,
+        "max_uncached_path": 9
+      },
+      "excluded": true,
+      "id": 27,
+      "name": "17-of-35 Cantor",
+      "expansions": 4
+    },
+    {
+      "N": 1024,
+      "contractions": 3,
+      "status": "threshold",
+      "basin": {
+        "checked": 1023,
+        "success": true,
+        "max_uncached_path": 8
+      },
+      "excluded": true,
+      "id": 28,
+      "name": "19-of-39 Cantor",
+      "expansions": 4
+    },
+    {
+      "N": 32768,
+      "contractions": 5,
+      "status": "threshold",
+      "basin": {
+        "checked": 32767,
+        "success": true,
+        "max_uncached_path": 6
+      },
+      "excluded": true,
+      "id": 29,
+      "name": "23-of-47 Cantor",
+      "expansions": 4
+    },
+    {
+      "N": 32,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 31,
+        "success": true,
+        "max_uncached_path": 3
+      },
+      "excluded": true,
+      "id": 30,
+      "name": "Hilbert octant",
+      "expansions": 4
+    },
+    {
+      "N": 16,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 5
+      },
+      "excluded": true,
+      "id": 31,
+      "name": "Vicsek corners and center",
+      "expansions": 4
+    },
+    {
+      "N": 16,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 13
+      },
+      "excluded": true,
+      "id": 32,
+      "name": "Ternary Cantor endpoints",
+      "expansions": 4
+    },
+    {
+      "N": 32,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 31,
+        "success": true,
+        "max_uncached_path": 3
+      },
+      "excluded": true,
+      "id": 33,
+      "name": "Binary Sierpinski triangle",
+      "expansions": 4
+    },
+    {
+      "N": 16,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 2
+      },
+      "excluded": true,
+      "id": 34,
+      "name": "Deleted cells d=2",
+      "expansions": 4
+    },
+    {
+      "N": 32,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 31,
+        "success": true,
+        "max_uncached_path": 2
+      },
+      "excluded": true,
+      "id": 35,
+      "name": "Deleted cells d=3",
+      "expansions": 4
+    },
+    {
+      "N": 64,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 4
+      },
+      "excluded": true,
+      "id": 36,
+      "name": "Deleted cells d=4",
+      "expansions": 4
+    },
+    {
+      "N": 128,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 127,
+        "success": true,
+        "max_uncached_path": 13
+      },
+      "excluded": true,
+      "id": 37,
+      "name": "Deleted cells d=5",
+      "expansions": 4
+    },
+    {
+      "N": 512,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 511,
+        "success": true,
+        "max_uncached_path": 40
+      },
+      "excluded": true,
+      "id": 38,
+      "name": "Deleted cells d=6",
+      "expansions": 4
+    },
+    {
+      "N": 2048,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 2047,
+        "success": true,
+        "max_uncached_path": 121
+      },
+      "excluded": true,
+      "id": 39,
+      "name": "Deleted cells d=7",
+      "expansions": 4
+    },
+    {
+      "N": 4096,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 4095,
+        "success": true,
+        "max_uncached_path": 364
+      },
+      "excluded": true,
+      "id": 40,
+      "name": "Deleted cells d=8",
+      "expansions": 4
+    },
+    {
+      "N": 16384,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 16383,
+        "success": true,
+        "max_uncached_path": 1093
+      },
+      "excluded": true,
+      "id": 41,
+      "name": "Deleted cells d=9",
+      "expansions": 4
+    },
+    {
+      "N": 32768,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 32767,
+        "success": true,
+        "max_uncached_path": 3280
+      },
+      "excluded": true,
+      "id": 42,
+      "name": "Deleted cells d=10",
+      "expansions": 4
+    },
+    {
+      "N": 8,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 7,
+        "success": true,
+        "max_uncached_path": 2
+      },
+      "excluded": true,
+      "id": 43,
+      "name": "Thue-Morse d=2",
+      "expansions": 4
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 44,
+      "name": "Thue-Morse d=3",
+      "expansions": 4
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 45,
+      "name": "Thue-Morse d=4",
+      "expansions": 4
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 46,
+      "name": "Thue-Morse d=5",
+      "expansions": 4
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 47,
+      "name": "Thue-Morse d=6",
+      "expansions": 4
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 48,
+      "name": "Thue-Morse d=7",
+      "expansions": 4
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 49,
+      "name": "Thue-Morse d=8",
+      "expansions": 4
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 50,
+      "name": "Thue-Morse d=9",
+      "expansions": 4
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 0
+      },
+      "excluded": true,
+      "id": 51,
+      "name": "Thue-Morse d=10",
+      "expansions": 4
+    },
+    {
+      "N": 8,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 7,
+        "success": true,
+        "max_uncached_path": 3
+      },
+      "excluded": true,
+      "id": 52,
+      "name": "Bedford-McMullen carpet",
+      "expansions": 4
+    },
+    {
+      "N": 64,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 11
+      },
+      "excluded": true,
+      "id": 53,
+      "name": "Pascal cells modulo 3",
+      "expansions": 4
+    },
+    {
+      "N": 4,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 1
+      },
+      "excluded": true,
+      "id": 54,
+      "name": "Fibonacci-word curve",
+      "expansions": 4
+    },
+    {
+      "N": 16,
+      "contractions": 0,
+      "status": "threshold",
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 3
+      },
+      "excluded": true,
+      "id": 55,
+      "name": "Paperfolding dragon",
+      "expansions": 4
+    },
+    {
+      "N": 64,
+      "contractions": 4,
+      "status": "threshold",
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 14
+      },
+      "excluded": true,
+      "id": 56,
+      "name": "Vicsek cross adjacency",
+      "expansions": 4
+    },
+    {
+      "N": 128,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 127,
+        "success": true,
+        "max_uncached_path": 8
+      },
+      "excluded": true,
+      "id": 57,
+      "name": "Rauzy substitution",
+      "expansions": 4
+    },
+    {
+      "N": 64,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 5
+      },
+      "excluded": true,
+      "id": 58,
+      "name": "Sierpinski tetrahedron omitted-corner weights",
+      "expansions": 4
+    },
+    {
+      "N": 256,
+      "contractions": 1,
+      "status": "threshold",
+      "basin": {
+        "checked": 255,
+        "success": true,
+        "max_uncached_path": 8
+      },
+      "excluded": true,
+      "id": 59,
+      "name": "Koch turns at two scales",
+      "expansions": 4
+    },
+    {
+      "N": 4,
+      "contractions": 2,
+      "status": "threshold",
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 4
+      },
+      "excluded": true,
+      "id": "0-shortcut",
+      "name": "Classical Collatz (shortcut)",
+      "expansions": 4
+    }
+  ],
+  "menger_hybrid_four": {
+    "excluded_above": true,
+    "N": 32768,
+    "contractions": 11,
+    "profiles": [
+      {
+        "exhausted": true,
+        "visited": 104,
+        "words": 40,
+        "cycles": [],
+        "profile": [
+          23,
+          23,
+          23,
+          31,
+          13,
+          13
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 612,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          23,
+          23,
+          31,
+          39,
+          16,
+          16,
+          16,
+          15,
+          13
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 139,
+        "words": 12,
+        "cycles": [],
+        "profile": [
+          23,
+          31,
+          31,
+          32,
+          15,
+          6
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 22,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          23,
+          31,
+          31,
+          32,
+          15,
+          15,
+          8
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 1002,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          23,
+          31,
+          32,
+          39,
+          16,
+          16,
+          16,
+          7
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 6008,
+        "words": 1440,
+        "cycles": [],
+        "profile": [
+          23,
+          31,
+          32,
+          39,
+          13,
+          13,
+          13,
+          13
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 1388,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          23,
+          31,
+          32,
+          39,
+          15,
+          15,
+          15,
+          13,
+          13
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 5047,
+        "words": 960,
+        "cycles": [],
+        "profile": [
+          23,
+          31,
+          39,
+          39,
+          15,
+          13,
+          6
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 742,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          23,
+          31,
+          39,
+          39,
+          16,
+          16,
+          16,
+          16,
+          16,
+          9
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 324,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          23,
+          31,
+          39,
+          39,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 5949,
+        "words": 960,
+        "cycles": [],
+        "profile": [
+          23,
+          32,
+          39,
+          39,
+          15,
+          13,
+          13,
+          9
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 4476,
+        "words": 480,
+        "cycles": [],
+        "profile": [
+          23,
+          32,
+          39,
+          39,
+          16,
+          13,
+          13,
+          13,
+          13
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 153,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          23,
+          32,
+          39,
+          39,
+          15,
+          15,
+          15,
+          15,
+          9
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 966,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          23,
+          32,
+          39,
+          39,
+          16,
+          15,
+          15,
+          15,
+          13,
+          13
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 42,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          23,
+          32,
+          39,
+          39,
+          16,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 2186,
+        "words": 1120,
+        "cycles": [],
+        "profile": [
+          23,
+          39,
+          39,
+          39,
+          13,
+          9,
+          8
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 5595,
+        "words": 960,
+        "cycles": [],
+        "profile": [
+          23,
+          39,
+          39,
+          39,
+          16,
+          15,
+          13,
+          6
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 11952,
+        "words": 360,
+        "cycles": [],
+        "profile": [
+          23,
+          39,
+          39,
+          39,
+          16,
+          16,
+          16,
+          13,
+          7
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 2069,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          23,
+          39,
+          39,
+          39,
+          16,
+          15,
+          15,
+          13,
+          8
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 25285,
+        "words": 14336,
+        "cycles": [],
+        "profile": [
+          23,
+          39,
+          39,
+          39,
+          13,
+          13,
+          13,
+          13,
+          13
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 6687,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          23,
+          39,
+          39,
+          39,
+          15,
+          15,
+          15,
+          13,
+          13,
+          13
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 115,
+        "words": 8,
+        "cycles": [],
+        "profile": [
+          31,
+          31,
+          31,
+          31,
+          16,
+          16,
+          16,
+          15,
+          9
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 1134,
+        "words": 20,
+        "cycles": [],
+        "profile": [
+          31,
+          31,
+          31,
+          31,
+          16,
+          16,
+          16,
+          16,
+          13,
+          13
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 60,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          31,
+          31,
+          31,
+          31,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15,
+          15
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 15,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          31,
+          31,
+          31,
+          32,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 5830,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          31,
+          31,
+          31,
+          39,
+          16,
+          15,
+          13,
+          7
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 63,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          31,
+          31,
+          32,
+          32,
+          16,
+          16,
+          15,
+          15,
+          9
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 2,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          31,
+          31,
+          32,
+          32,
+          16,
+          16,
+          16,
+          15,
+          13,
+          13
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 20,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          31,
+          31,
+          32,
+          32,
+          16,
+          16,
+          16,
+          15,
+          15,
+          15,
+          15
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 190,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          31,
+          31,
+          32,
+          39,
+          16,
+          16,
+          16,
+          13,
+          8
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 35186,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          31,
+          31,
+          39,
+          39,
+          16,
+          16,
+          15,
+          13,
+          7
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 46,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          31,
+          32,
+          32,
+          32,
+          9,
+          7
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 33,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          31,
+          32,
+          32,
+          32,
+          16,
+          15,
+          15,
+          7
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 5,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          31,
+          32,
+          32,
+          32,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          15
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 810,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          31,
+          32,
+          32,
+          39,
+          15,
+          15,
+          13,
+          7
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 1085,
+        "words": 432,
+        "cycles": [],
+        "profile": [
+          31,
+          32,
+          39,
+          39,
+          7,
+          6
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 5689,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          31,
+          32,
+          39,
+          39,
+          16,
+          16,
+          15,
+          15,
+          13,
+          9
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 8665,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          31,
+          32,
+          39,
+          39,
+          16,
+          16,
+          16,
+          15,
+          13,
+          13,
+          13
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 593,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          31,
+          32,
+          39,
+          39,
+          16,
+          16,
+          16,
+          15,
+          15,
+          15,
+          15,
+          13
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 3751,
+        "words": 584,
+        "cycles": [],
+        "profile": [
+          31,
+          39,
+          39,
+          39,
+          16,
+          16,
+          9,
+          6
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 2285,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          31,
+          39,
+          39,
+          39,
+          16,
+          16,
+          16,
+          15,
+          15,
+          6
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 6632,
+        "words": 120,
+        "cycles": [],
+        "profile": [
+          31,
+          39,
+          39,
+          39,
+          16,
+          16,
+          16,
+          13,
+          13,
+          8
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 75855,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          31,
+          39,
+          39,
+          39,
+          15,
+          13,
+          13,
+          13,
+          13,
+          13
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 322,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          31,
+          39,
+          39,
+          39,
+          16,
+          16,
+          16,
+          15,
+          15,
+          15,
+          8
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 6687,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          31,
+          39,
+          39,
+          39,
+          15,
+          15,
+          15,
+          15,
+          13,
+          13,
+          13
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 339,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          31,
+          39,
+          39,
+          39,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          13
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 12,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          32,
+          32,
+          32,
+          32,
+          15,
+          9,
+          9
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 21,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          32,
+          32,
+          32,
+          32,
+          16,
+          13,
+          13,
+          9
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 5,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          32,
+          32,
+          32,
+          32,
+          16,
+          15,
+          15,
+          15,
+          9
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 1,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          32,
+          32,
+          32,
+          32,
+          16,
+          16,
+          15,
+          15,
+          13,
+          13
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 1,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          32,
+          32,
+          32,
+          32,
+          16,
+          16,
+          15,
+          15,
+          15,
+          15,
+          15
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 70,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          32,
+          32,
+          32,
+          39,
+          16,
+          16,
+          13,
+          6
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 16,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          32,
+          32,
+          32,
+          39,
+          16,
+          16,
+          15,
+          13,
+          8
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 2218,
+        "words": 168,
+        "cycles": [],
+        "profile": [
+          32,
+          32,
+          39,
+          39,
+          13,
+          9,
+          7
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 40,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          32,
+          32,
+          39,
+          39,
+          16,
+          16,
+          8,
+          8
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 1128,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          32,
+          32,
+          39,
+          39,
+          16,
+          15,
+          15,
+          13,
+          7
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 208,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          32,
+          32,
+          39,
+          39,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          15,
+          13
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 1706,
+        "words": 472,
+        "cycles": [],
+        "profile": [
+          32,
+          39,
+          39,
+          39,
+          16,
+          7,
+          6
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 1200,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          32,
+          39,
+          39,
+          39,
+          16,
+          15,
+          8,
+          7
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 2007,
+        "words": 60,
+        "cycles": [],
+        "profile": [
+          32,
+          39,
+          39,
+          39,
+          16,
+          16,
+          13,
+          9,
+          9
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 8728,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          32,
+          39,
+          39,
+          39,
+          15,
+          15,
+          13,
+          13,
+          7
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 2771,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          32,
+          39,
+          39,
+          39,
+          16,
+          16,
+          16,
+          15,
+          15,
+          13,
+          9
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 4645,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          32,
+          39,
+          39,
+          39,
+          16,
+          16,
+          16,
+          16,
+          15,
+          13,
+          13,
+          13
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 325,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          32,
+          39,
+          39,
+          39,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15,
+          15,
+          15,
+          13
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 4889,
+        "words": 2880,
+        "cycles": [],
+        "profile": [
+          39,
+          39,
+          39,
+          39,
+          13,
+          7,
+          6
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 2,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          39,
+          39,
+          39,
+          39,
+          15,
+          15,
+          7,
+          7
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 1991,
+        "words": 112,
+        "cycles": [],
+        "profile": [
+          39,
+          39,
+          39,
+          39,
+          16,
+          16,
+          16,
+          9,
+          6
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 1755,
+        "words": 8,
+        "cycles": [],
+        "profile": [
+          39,
+          39,
+          39,
+          39,
+          16,
+          16,
+          16,
+          15,
+          9,
+          8
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 484,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          39,
+          39,
+          39,
+          39,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15,
+          6
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 3321,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          39,
+          39,
+          39,
+          39,
+          16,
+          16,
+          16,
+          16,
+          13,
+          13,
+          8
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 2,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          39,
+          39,
+          39,
+          39,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          15,
+          7
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 161,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          39,
+          39,
+          39,
+          39,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15,
+          15,
+          8
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 2,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          39,
+          39,
+          39,
+          39,
+          16,
+          16,
+          16,
+          15,
+          13,
+          13,
+          13,
+          13
+        ]
+      },
+      {
+        "exhausted": true,
+        "visited": 6120,
+        "words": 0,
+        "cycles": [],
+        "profile": [
+          39,
+          39,
+          39,
+          39,
+          16,
+          16,
+          16,
+          15,
+          15,
+          15,
+          15,
+          13,
+          13
+        ]
+      }
+    ],
+    "basin": {
+      "checked": 32767,
+      "success": true,
+      "max_uncached_path": 20
+    },
+    "excluded": true
+  }
+}

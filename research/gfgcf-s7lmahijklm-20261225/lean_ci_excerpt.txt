@@ -1,0 +1,12 @@
+2026-12-26T00:36:38.6920850Z info: ././././GFG10PR7S7LMAHIJK.lean:185:0: 'GFG.S7LMAHIJK.tail_min_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-26T00:36:38.6921836Z info: ././././GFG10PR7S7LMAHIJK.lean:186:0: 'GFG.S7LMAHIJK.tail_rise_iff_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-26T00:36:38.6922599Z info: ././././GFG10PR7S7LMAHIJK.lean:187:0: 'GFG.S7LMAHIJK.positive_infinite_record_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-26T00:36:38.6923255Z info: ././././GFG10PR7S7LMAHIJK.lean:188:0: 'GFG.S7LMAHIJK.displacement_difference' depends on axioms: [propext, Quot.sound]
+2026-12-26T00:36:38.6923827Z info: ././././GFG10PR7S7LMAHIJK.lean:189:0: 'GFG.S7LMAHIJK.long_lag_budget' depends on axioms: [propext, Quot.sound]
+2026-12-26T00:36:38.6924362Z info: ././././GFG10PR7S7LMAHIJK.lean:190:0: 'GFG.S7LMAHIJK.short_long_count' depends on axioms: [propext, Quot.sound]
+2026-12-26T00:36:38.6924896Z info: ././././GFG10PR7S7LMAHIJK.lean:191:0: 'GFG.S7LMAHIJK.short_gain_budget' depends on axioms: [propext, Quot.sound]
+2026-12-26T00:36:38.6926298Z Build completed successfully.
+2026-12-26T00:36:50.5586502Z 'GFG.S7LMAHIJKLM.record_cardinality_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-26T00:36:50.5587854Z 'GFG.S7LMAHIJKLM.reverse_gap_record' does not depend on any axioms
+2026-12-26T00:36:50.5588782Z 'GFG.S7LMAHIJKLM.short_gap_quantum' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-26T00:36:50.5592186Z 'GFG.S7LMAHIJKLM.real_group_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

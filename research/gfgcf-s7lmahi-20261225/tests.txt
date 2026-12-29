@@ -1,0 +1,12 @@
+test_audit_evidence (test_obstruction.Tests.test_audit_evidence) ... ok
+test_collision_cover (test_obstruction.Tests.test_collision_cover) ... ok
+test_cycle_count_bound (test_obstruction.Tests.test_cycle_count_bound) ... ok
+test_exact_pressure_band (test_obstruction.Tests.test_exact_pressure_band) ... ok
+test_known_target_profile (test_obstruction.Tests.test_known_target_profile) ... ok
+test_neutral_prime_filter (test_obstruction.Tests.test_neutral_prime_filter) ... ok
+test_sieve_against_brute (test_obstruction.Tests.test_sieve_against_brute) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.009s
+
+OK

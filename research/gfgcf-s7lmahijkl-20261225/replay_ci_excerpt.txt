@@ -1,0 +1,12 @@
+2026-12-25T22:27:59.2886354Z cmp record_graph.json /tmp/kl-graph.json
+2026-12-25T22:27:59.2887910Z cmp thresholds.json /tmp/kl-thresholds.json
+2026-12-25T22:27:59.2889689Z cmp cycle_cover.json /tmp/kl-cycles.json
+2026-12-25T22:27:59.2890386Z python3 -m unittest -v test_kl
+2026-12-25T22:29:57.4547415Z test_all_graphs (test_kl.TestKL.test_all_graphs) ... ok
+2026-12-25T22:29:57.4548467Z test_countermodel (test_kl.TestKL.test_countermodel) ... ok
+2026-12-25T22:29:57.6918136Z test_cover_vs_direct (test_kl.TestKL.test_cover_vs_direct) ... ok
+2026-12-25T22:29:57.6924470Z test_exact_thresholds (test_kl.TestKL.test_exact_thresholds) ... ok
+2026-12-25T22:29:57.6926061Z test_menger (test_kl.TestKL.test_menger) ... ok
+2026-12-25T22:29:57.6927296Z test_two_by_five (test_kl.TestKL.test_two_by_five) ... ok
+2026-12-25T22:29:57.6928888Z Ran 6 tests in 0.238s
+2026-12-25T22:29:57.6929524Z OK

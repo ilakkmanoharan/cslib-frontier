@@ -1,0 +1,2695 @@
+{
+  "catalogue": [
+    {
+      "id": 0,
+      "name": "Classical Collatz (ordinary)",
+      "isolation_checks": 0,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 13814,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 2,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 2,
+        "numerator": "6",
+        "denominator": "4"
+      },
+      "rate_comparison": {
+        "common_length": 2,
+        "separation": "2",
+        "growth_numerator": "3",
+        "growth_denominator": "2",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 2,
+        "max_contractions": 1,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 1,
+        "success": true,
+        "max_uncached_path": 0
+      }
+    },
+    {
+      "id": 1,
+      "name": "Ternary seven-cycle",
+      "isolation_checks": 102,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 13516,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 1,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "4",
+        "denominator": "3"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "3",
+        "growth_numerator": "4",
+        "growth_denominator": "3",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 2,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 1,
+        "success": true,
+        "max_uncached_path": 1
+      }
+    },
+    {
+      "id": 2,
+      "name": "Sierpi\u0144ski triangle",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 1,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "4",
+        "denominator": "3"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "3",
+        "growth_numerator": "4",
+        "growth_denominator": "3",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 16,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 3
+      }
+    },
+    {
+      "id": 3,
+      "name": "Koch curve",
+      "isolation_checks": 151,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 1,
+          "deficit": 2
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "7",
+        "denominator": "4"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "4",
+        "growth_numerator": "7",
+        "growth_denominator": "4",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 16,
+        "max_contractions": 0,
+        "groups": 3,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 4
+      }
+    },
+    {
+      "id": 4,
+      "name": "Cantor dust",
+      "isolation_checks": 149,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 565,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 1,
+          "deficit": 2
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "5",
+        "denominator": "4"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "4",
+        "growth_numerator": "5",
+        "growth_denominator": "4",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 8,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 7,
+        "success": true,
+        "max_uncached_path": 2
+      }
+    },
+    {
+      "id": 5,
+      "name": "Vicsek fractal",
+      "isolation_checks": 148,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 4,
+      "separation": [
+        {
+          "prime": 5,
+          "block": 1,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "9",
+        "denominator": "5"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "5",
+        "growth_numerator": "9",
+        "growth_denominator": "5",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 16,
+        "max_contractions": 0,
+        "groups": 4,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 4
+      }
+    },
+    {
+      "id": 6,
+      "name": "Hexaflake",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 7,
+          "block": 1,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "11",
+        "denominator": "7"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "7",
+        "growth_numerator": "11",
+        "growth_denominator": "7",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 64,
+        "max_contractions": 1,
+        "groups": 5,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 8
+      }
+    },
+    {
+      "id": 7,
+      "name": "Sierpi\u0144ski carpet",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 1,
+          "deficit": 3
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "11",
+        "denominator": "8"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "8",
+        "growth_numerator": "11",
+        "growth_denominator": "8",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 64,
+        "max_contractions": 0,
+        "groups": 5,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 7
+      }
+    },
+    {
+      "id": 8,
+      "name": "Three-of-four Cantor product",
+      "isolation_checks": 151,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 152,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 1,
+          "deficit": 2
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "17",
+        "denominator": "9"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "9",
+        "growth_numerator": "17",
+        "growth_denominator": "9",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 256,
+        "max_contractions": 2,
+        "groups": 7,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 255,
+        "success": true,
+        "max_uncached_path": 13
+      }
+    },
+    {
+      "id": 9,
+      "name": "Pentaflake",
+      "isolation_checks": 144,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 2,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "7",
+        "denominator": "6"
+      },
+      "rate_comparison": {
+        "common_length": 2,
+        "separation": "3",
+        "growth_numerator": "49",
+        "growth_denominator": "36",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 128,
+        "max_contractions": 0,
+        "groups": 5,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 127,
+        "success": true,
+        "max_uncached_path": 6
+      }
+    },
+    {
+      "id": 10,
+      "name": "Gosper curve",
+      "isolation_checks": 159,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 7,
+          "block": 1,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "13",
+        "denominator": "7"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "7",
+        "growth_numerator": "13",
+        "growth_denominator": "7",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 512,
+        "max_contractions": 1,
+        "groups": 5,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 511,
+        "success": true,
+        "max_uncached_path": 9
+      }
+    },
+    {
+      "id": 11,
+      "name": "Menger sponge",
+      "isolation_checks": 155,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 5,
+          "block": 2,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "39",
+        "denominator": "20"
+      },
+      "rate_comparison": {
+        "common_length": 2,
+        "separation": "5",
+        "growth_numerator": "1521",
+        "growth_denominator": "400",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 8192,
+        "max_contractions": 2,
+        "groups": 13,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 8191,
+        "success": true,
+        "max_uncached_path": 17
+      }
+    },
+    {
+      "id": 12,
+      "name": "Terdragon",
+      "isolation_checks": 67,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 13,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 2,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "4",
+        "denominator": "3"
+      },
+      "rate_comparison": {
+        "common_length": 2,
+        "separation": "3",
+        "growth_numerator": "16",
+        "growth_denominator": "9",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 8,
+        "max_contractions": 0,
+        "groups": 3,
+        "max_neutral": 1
+      },
+      "basin": {
+        "checked": 7,
+        "success": true,
+        "max_uncached_path": 3
+      }
+    },
+    {
+      "id": 13,
+      "name": "Hilbert curve",
+      "isolation_checks": 149,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 2,
+          "deficit": 2
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "5",
+        "denominator": "4"
+      },
+      "rate_comparison": {
+        "common_length": 2,
+        "separation": "4",
+        "growth_numerator": "25",
+        "growth_denominator": "16",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 4,
+        "max_contractions": 0,
+        "groups": 3,
+        "max_neutral": 1
+      },
+      "basin": {
+        "checked": 3,
+        "success": true,
+        "max_uncached_path": 1
+      }
+    },
+    {
+      "id": 14,
+      "name": "Sierpi\u0144ski pentagon",
+      "isolation_checks": 158,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 5,
+          "block": 1,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "9",
+        "denominator": "5"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "5",
+        "growth_numerator": "9",
+        "growth_denominator": "5",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 64,
+        "max_contractions": 1,
+        "groups": 3,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 5
+      }
+    },
+    {
+      "id": 15,
+      "name": "Sierpi\u0144ski hexagon",
+      "isolation_checks": 155,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 3,
+          "deficit": 2
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "11",
+        "denominator": "6"
+      },
+      "rate_comparison": {
+        "common_length": 3,
+        "separation": "9",
+        "growth_numerator": "1331",
+        "growth_denominator": "216",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 128,
+        "max_contractions": 1,
+        "groups": 5,
+        "max_neutral": 2
+      },
+      "basin": {
+        "checked": 127,
+        "success": true,
+        "max_uncached_path": 5
+      }
+    },
+    {
+      "id": 16,
+      "name": "Minkowski sausage",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 2,
+          "deficit": 3
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "15",
+        "denominator": "8"
+      },
+      "rate_comparison": {
+        "common_length": 2,
+        "separation": "8",
+        "growth_numerator": "225",
+        "growth_denominator": "64",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 256,
+        "max_contractions": 0,
+        "groups": 6,
+        "max_neutral": 1
+      },
+      "basin": {
+        "checked": 255,
+        "success": true,
+        "max_uncached_path": 4
+      }
+    },
+    {
+      "id": 17,
+      "name": "Two-by-five Cantor product",
+      "isolation_checks": 155,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 5,
+          "block": 3,
+          "deficit": 2
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "13",
+        "denominator": "10"
+      },
+      "rate_comparison": {
+        "common_length": 3,
+        "separation": "25",
+        "growth_numerator": "2197",
+        "growth_denominator": "1000",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 512,
+        "max_contractions": 1,
+        "groups": 6,
+        "max_neutral": 2
+      },
+      "basin": {
+        "checked": 511,
+        "success": true,
+        "max_uncached_path": 10
+      }
+    },
+    {
+      "id": 18,
+      "name": "Three-by-four Cantor product",
+      "isolation_checks": 154,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 2,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "17",
+        "denominator": "12"
+      },
+      "rate_comparison": {
+        "common_length": 2,
+        "separation": "3",
+        "growth_numerator": "289",
+        "growth_denominator": "144",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 2048,
+        "max_contractions": 1,
+        "groups": 8,
+        "max_neutral": 2
+      },
+      "basin": {
+        "checked": 2047,
+        "success": true,
+        "max_uncached_path": 5
+      }
+    },
+    {
+      "id": 19,
+      "name": "Four-by-five Cantor product",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 5,
+          "block": 2,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "23",
+        "denominator": "20"
+      },
+      "rate_comparison": {
+        "common_length": 2,
+        "separation": "5",
+        "growth_numerator": "529",
+        "growth_denominator": "400",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 2048,
+        "max_contractions": 0,
+        "groups": 14,
+        "max_neutral": 1
+      },
+      "basin": {
+        "checked": 2047,
+        "success": true,
+        "max_uncached_path": 9
+      }
+    },
+    {
+      "id": 20,
+      "name": "Eleven-of-thirteen Cantor set",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 11,
+          "block": 2,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "12",
+        "denominator": "11"
+      },
+      "rate_comparison": {
+        "common_length": 2,
+        "separation": "11",
+        "growth_numerator": "144",
+        "growth_denominator": "121",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 512,
+        "max_contractions": 0,
+        "groups": 9,
+        "max_neutral": 1
+      },
+      "basin": {
+        "checked": 511,
+        "success": true,
+        "max_uncached_path": 6
+      }
+    },
+    {
+      "id": 21,
+      "name": "Thirteen-of-fifteen Cantor set",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 13,
+          "block": 1,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "16",
+        "denominator": "13"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "13",
+        "growth_numerator": "16",
+        "growth_denominator": "13",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 128,
+        "max_contractions": 0,
+        "groups": 7,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 127,
+        "success": true,
+        "max_uncached_path": 4
+      }
+    },
+    {
+      "id": 22,
+      "name": "Three-by-five Cantor product",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 5,
+          "block": 2,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "29",
+        "denominator": "15"
+      },
+      "rate_comparison": {
+        "common_length": 2,
+        "separation": "5",
+        "growth_numerator": "841",
+        "growth_denominator": "225",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 4096,
+        "max_contractions": 9,
+        "groups": 10,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 4095,
+        "success": true,
+        "max_uncached_path": 12
+      }
+    },
+    {
+      "id": 23,
+      "name": "Four-by-four Cantor product",
+      "isolation_checks": 101,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 64,
+          "deficit": 127
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "23",
+        "denominator": "16"
+      },
+      "rate_comparison": {
+        "common_length": 64,
+        "separation": "170141183460469231731687303715884105728",
+        "growth_numerator": "1414430149788231852676288931564393259755477871188002418354492595462286094183104888189441",
+        "growth_denominator": "115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 512,
+        "max_contractions": 1,
+        "groups": 10,
+        "max_neutral": 2
+      },
+      "basin": {
+        "checked": 511,
+        "success": true,
+        "max_uncached_path": 8
+      }
+    },
+    {
+      "id": 24,
+      "name": "Quadratic Koch",
+      "isolation_checks": 157,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 5,
+          "block": 1,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "7",
+        "denominator": "5"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "5",
+        "growth_numerator": "7",
+        "growth_denominator": "5",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 128,
+        "max_contractions": 1,
+        "groups": 5,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 127,
+        "success": true,
+        "max_uncached_path": 7
+      }
+    },
+    {
+      "id": 25,
+      "name": "Revised Peano",
+      "isolation_checks": 158,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 1,
+          "deficit": 2
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "11",
+        "denominator": "9"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "9",
+        "growth_numerator": "11",
+        "growth_denominator": "9",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 256,
+        "max_contractions": 1,
+        "groups": 7,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 255,
+        "success": true,
+        "max_uncached_path": 4
+      }
+    },
+    {
+      "id": 26,
+      "name": "Revised Sierpi\u0144ski arrowhead",
+      "isolation_checks": 159,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 1,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "4",
+        "denominator": "3"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "3",
+        "growth_numerator": "4",
+        "growth_denominator": "3",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 8,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 7,
+        "success": true,
+        "max_uncached_path": 6
+      }
+    },
+    {
+      "id": 27,
+      "name": "17-of-35 Cantor",
+      "isolation_checks": 158,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 17,
+          "block": 1,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "21",
+        "denominator": "17"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "17",
+        "growth_numerator": "21",
+        "growth_denominator": "17",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 4096,
+        "max_contractions": 1,
+        "groups": 11,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 4095,
+        "success": true,
+        "max_uncached_path": 7
+      }
+    },
+    {
+      "id": 28,
+      "name": "19-of-39 Cantor",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 19,
+          "block": 1,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "22",
+        "denominator": "19"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "19",
+        "growth_numerator": "22",
+        "growth_denominator": "19",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 1024,
+        "max_contractions": 0,
+        "groups": 10,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 1023,
+        "success": true,
+        "max_uncached_path": 8
+      }
+    },
+    {
+      "id": 29,
+      "name": "23-of-47 Cantor",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 23,
+          "block": 1,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "26",
+        "denominator": "23"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "23",
+        "growth_numerator": "26",
+        "growth_denominator": "23",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 1024,
+        "max_contractions": 1,
+        "groups": 12,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 1023,
+        "success": true,
+        "max_uncached_path": 4
+      }
+    },
+    {
+      "id": 30,
+      "name": "Hilbert octant",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 2,
+          "deficit": 3
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "9",
+        "denominator": "8"
+      },
+      "rate_comparison": {
+        "common_length": 2,
+        "separation": "8",
+        "growth_numerator": "81",
+        "growth_denominator": "64",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 8,
+        "max_contractions": 0,
+        "groups": 3,
+        "max_neutral": 1
+      },
+      "basin": {
+        "checked": 7,
+        "success": true,
+        "max_uncached_path": 1
+      }
+    },
+    {
+      "id": 31,
+      "name": "Vicsek corners and center",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 1,
+          "deficit": 2
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "10",
+        "denominator": "9"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "9",
+        "growth_numerator": "10",
+        "growth_denominator": "9",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 8,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 7,
+        "success": true,
+        "max_uncached_path": 1
+      }
+    },
+    {
+      "id": 32,
+      "name": "Ternary Cantor endpoints",
+      "isolation_checks": 106,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 560,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 1,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "4",
+        "denominator": "3"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "3",
+        "growth_numerator": "4",
+        "growth_denominator": "3",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 8,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 7,
+        "success": true,
+        "max_uncached_path": 13
+      }
+    },
+    {
+      "id": 33,
+      "name": "Binary Sierpinski triangle",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 1,
+          "deficit": 2
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "5",
+        "denominator": "4"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "4",
+        "growth_numerator": "5",
+        "growth_denominator": "4",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 8,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 7,
+        "success": true,
+        "max_uncached_path": 2
+      }
+    },
+    {
+      "id": 34,
+      "name": "Deleted cells d=2",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 1,
+          "deficit": 2
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "10",
+        "denominator": "9"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "9",
+        "growth_numerator": "10",
+        "growth_denominator": "9",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 8,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 7,
+        "success": true,
+        "max_uncached_path": 1
+      }
+    },
+    {
+      "id": 35,
+      "name": "Deleted cells d=3",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 1,
+          "deficit": 3
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "28",
+        "denominator": "27"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "27",
+        "growth_numerator": "28",
+        "growth_denominator": "27",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 16,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 2
+      }
+    },
+    {
+      "id": 36,
+      "name": "Deleted cells d=4",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 1,
+          "deficit": 4
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "82",
+        "denominator": "81"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "81",
+        "growth_numerator": "82",
+        "growth_denominator": "81",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 64,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 63,
+        "success": true,
+        "max_uncached_path": 4
+      }
+    },
+    {
+      "id": 37,
+      "name": "Deleted cells d=5",
+      "isolation_checks": 152,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 10,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 1,
+          "deficit": 5
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "244",
+        "denominator": "243"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "243",
+        "growth_numerator": "244",
+        "growth_denominator": "243",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 128,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 127,
+        "success": true,
+        "max_uncached_path": 13
+      }
+    },
+    {
+      "id": 38,
+      "name": "Deleted cells d=6",
+      "isolation_checks": 151,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 3,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 1,
+          "deficit": 6
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "730",
+        "denominator": "729"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "729",
+        "growth_numerator": "730",
+        "growth_denominator": "729",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 512,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 511,
+        "success": true,
+        "max_uncached_path": 40
+      }
+    },
+    {
+      "id": 39,
+      "name": "Deleted cells d=7",
+      "isolation_checks": 154,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 1,
+          "deficit": 7
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "2188",
+        "denominator": "2187"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "2187",
+        "growth_numerator": "2188",
+        "growth_denominator": "2187",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 2048,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 2047,
+        "success": true,
+        "max_uncached_path": 121
+      }
+    },
+    {
+      "id": 40,
+      "name": "Deleted cells d=8",
+      "isolation_checks": 156,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 1,
+          "deficit": 8
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "6562",
+        "denominator": "6561"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "6561",
+        "growth_numerator": "6562",
+        "growth_denominator": "6561",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 4096,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 4095,
+        "success": true,
+        "max_uncached_path": 364
+      }
+    },
+    {
+      "id": 41,
+      "name": "Deleted cells d=9",
+      "isolation_checks": 157,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 1,
+          "deficit": 9
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "19684",
+        "denominator": "19683"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "19683",
+        "growth_numerator": "19684",
+        "growth_denominator": "19683",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 16384,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 16383,
+        "success": true,
+        "max_uncached_path": 1093
+      }
+    },
+    {
+      "id": 42,
+      "name": "Deleted cells d=10",
+      "isolation_checks": 155,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 1,
+          "deficit": 10
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "59050",
+        "denominator": "59049"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "59049",
+        "growth_numerator": "59050",
+        "growth_denominator": "59049",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 32768,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 32767,
+        "success": true,
+        "max_uncached_path": 3280
+      }
+    },
+    {
+      "id": 43,
+      "name": "Thue-Morse d=2",
+      "isolation_checks": 159,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 1,
+          "deficit": 2
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "5",
+        "denominator": "4"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "4",
+        "growth_numerator": "5",
+        "growth_denominator": "4",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 2,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 1,
+        "success": true,
+        "max_uncached_path": 0
+      }
+    },
+    {
+      "id": 44,
+      "name": "Thue-Morse d=3",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 1,
+          "deficit": 3
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "9",
+        "denominator": "8"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "8",
+        "growth_numerator": "9",
+        "growth_denominator": "8",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 2,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 1,
+        "success": true,
+        "max_uncached_path": 0
+      }
+    },
+    {
+      "id": 45,
+      "name": "Thue-Morse d=4",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 1,
+          "deficit": 4
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "17",
+        "denominator": "16"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "16",
+        "growth_numerator": "17",
+        "growth_denominator": "16",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 2,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 1,
+        "success": true,
+        "max_uncached_path": 0
+      }
+    },
+    {
+      "id": 46,
+      "name": "Thue-Morse d=5",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 1,
+          "deficit": 5
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "33",
+        "denominator": "32"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "32",
+        "growth_numerator": "33",
+        "growth_denominator": "32",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 2,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 1,
+        "success": true,
+        "max_uncached_path": 0
+      }
+    },
+    {
+      "id": 47,
+      "name": "Thue-Morse d=6",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 1,
+          "deficit": 6
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "65",
+        "denominator": "64"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "64",
+        "growth_numerator": "65",
+        "growth_denominator": "64",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 2,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 1,
+        "success": true,
+        "max_uncached_path": 0
+      }
+    },
+    {
+      "id": 48,
+      "name": "Thue-Morse d=7",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 1,
+          "deficit": 7
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "129",
+        "denominator": "128"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "128",
+        "growth_numerator": "129",
+        "growth_denominator": "128",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 2,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 1,
+        "success": true,
+        "max_uncached_path": 0
+      }
+    },
+    {
+      "id": 49,
+      "name": "Thue-Morse d=8",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 1,
+          "deficit": 8
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "257",
+        "denominator": "256"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "256",
+        "growth_numerator": "257",
+        "growth_denominator": "256",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 2,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 1,
+        "success": true,
+        "max_uncached_path": 0
+      }
+    },
+    {
+      "id": 50,
+      "name": "Thue-Morse d=9",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 1,
+          "deficit": 9
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "513",
+        "denominator": "512"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "512",
+        "growth_numerator": "513",
+        "growth_denominator": "512",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 2,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 1,
+        "success": true,
+        "max_uncached_path": 0
+      }
+    },
+    {
+      "id": 51,
+      "name": "Thue-Morse d=10",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 1,
+          "deficit": 10
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "1025",
+        "denominator": "1024"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "1024",
+        "growth_numerator": "1025",
+        "growth_denominator": "1024",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 2,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 1,
+        "success": true,
+        "max_uncached_path": 0
+      }
+    },
+    {
+      "id": 52,
+      "name": "Bedford-McMullen carpet",
+      "isolation_checks": 148,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 8,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 1,
+          "deficit": 1
+        },
+        {
+          "prime": 3,
+          "block": 1,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "7",
+        "denominator": "6"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "6",
+        "growth_numerator": "7",
+        "growth_denominator": "6",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 2,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 1,
+        "success": true,
+        "max_uncached_path": 0
+      }
+    },
+    {
+      "id": 53,
+      "name": "Pascal cells modulo 3",
+      "isolation_checks": 157,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 13,
+      "separation": [
+        {
+          "prime": 3,
+          "block": 1,
+          "deficit": 2
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "19",
+        "denominator": "9"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "9",
+        "growth_numerator": "19",
+        "growth_denominator": "9",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 16,
+        "max_contractions": 0,
+        "groups": 3,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 5
+      }
+    },
+    {
+      "id": 54,
+      "name": "Fibonacci-word curve",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 13,
+          "block": 1,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "14",
+        "denominator": "13"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "13",
+        "growth_numerator": "14",
+        "growth_denominator": "13",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 2,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 1,
+        "success": true,
+        "max_uncached_path": 0
+      }
+    },
+    {
+      "id": 55,
+      "name": "Paperfolding dragon",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 1,
+          "deficit": 4
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "17",
+        "denominator": "16"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "16",
+        "growth_numerator": "17",
+        "growth_denominator": "16",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 16,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 3
+      }
+    },
+    {
+      "id": 56,
+      "name": "Vicsek cross adjacency",
+      "isolation_checks": 136,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 44,
+      "separation": [
+        {
+          "prime": 5,
+          "block": 1,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "9",
+        "denominator": "5"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "5",
+        "growth_numerator": "9",
+        "growth_denominator": "5",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 16,
+        "max_contractions": 1,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 5
+      }
+    },
+    {
+      "id": 57,
+      "name": "Rauzy substitution",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 7,
+          "block": 1,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "15",
+        "denominator": "7"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "7",
+        "growth_numerator": "15",
+        "growth_denominator": "7",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 16,
+        "max_contractions": 0,
+        "groups": 3,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 5
+      }
+    },
+    {
+      "id": 58,
+      "name": "Sierpinski tetrahedron omitted-corner weights",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 1,
+          "deficit": 3
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "17",
+        "denominator": "8"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "8",
+        "growth_numerator": "17",
+        "growth_denominator": "8",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 16,
+        "max_contractions": 0,
+        "groups": 3,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 15,
+        "success": true,
+        "max_uncached_path": 5
+      }
+    },
+    {
+      "id": 59,
+      "name": "Koch turns at two scales",
+      "isolation_checks": 160,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 1,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 1,
+          "deficit": 4
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "33",
+        "denominator": "16"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "16",
+        "growth_numerator": "33",
+        "growth_denominator": "16",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 32,
+        "max_contractions": 0,
+        "groups": 3,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 31,
+        "success": true,
+        "max_uncached_path": 8
+      }
+    },
+    {
+      "id": "0-shortcut",
+      "name": "Classical Collatz (shortcut)",
+      "isolation_checks": 88,
+      "cell_checks": 160,
+      "pair_checks": 1200,
+      "max_pair_overlap": 194,
+      "separation": [
+        {
+          "prime": 2,
+          "block": 1,
+          "deficit": 1
+        }
+      ],
+      "growth": {
+        "block": 1,
+        "numerator": "3",
+        "denominator": "2"
+      },
+      "rate_comparison": {
+        "common_length": 1,
+        "separation": "2",
+        "growth_numerator": "3",
+        "growth_denominator": "2",
+        "certified_ratio_lower": "6/5"
+      },
+      "one_expansion_threshold": {
+        "N": 2,
+        "max_contractions": 0,
+        "groups": 2,
+        "max_neutral": 0
+      },
+      "basin": {
+        "checked": 1,
+        "success": true,
+        "max_uncached_path": 0
+      }
+    }
+  ],
+  "sparsity": [
+    {
+      "id": 0,
+      "K": "194616870221000161",
+      "kappa": "9/500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 1,
+      "K": "113",
+      "kappa": "17/750",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 2,
+      "K": "25",
+      "kappa": "59/375",
+      "bound_at_10^12": "323548960375"
+    },
+    {
+      "id": 3,
+      "K": "38",
+      "kappa": "107/1500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 4,
+      "K": "41",
+      "kappa": "151/1500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 5,
+      "K": "73",
+      "kappa": "123/4000",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 6,
+      "K": "58",
+      "kappa": "2/25",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 7,
+      "K": "37",
+      "kappa": "179/1500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 8,
+      "K": "68",
+      "kappa": "3/50",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 9,
+      "K": "4353629186",
+      "kappa": "187/1500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 10,
+      "K": "47",
+      "kappa": "37/375",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 11,
+      "K": "167",
+      "kappa": "3/100",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 12,
+      "K": "3446888",
+      "kappa": "31/250",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 13,
+      "K": "537075330",
+      "kappa": "71/500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 14,
+      "K": "36",
+      "kappa": "57/500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 15,
+      "K": "8305371",
+      "kappa": "3/1250",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 16,
+      "K": "4503795127050114",
+      "kappa": "22/125",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 17,
+      "K": "4132356",
+      "kappa": "91/1500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 18,
+      "K": "2567836956889090",
+      "kappa": "41/300",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 19,
+      "K": "51200064514",
+      "kappa": "121/1500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 20,
+      "K": "570623350440",
+      "kappa": "41/375",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 21,
+      "K": "52",
+      "kappa": "203/1500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 22,
+      "K": "731489527098",
+      "kappa": "23/250",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 23,
+      "K": "562950015015682",
+      "kappa": "181/1500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 24,
+      "K": "40",
+      "kappa": "49/500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 25,
+      "K": "54",
+      "kappa": "71/750",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 26,
+      "K": "34",
+      "kappa": "59/375",
+      "bound_at_10^12": "440026586110"
+    },
+    {
+      "id": 27,
+      "K": "84",
+      "kappa": "151/1500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 28,
+      "K": "71",
+      "kappa": "97/750",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 29,
+      "K": "98",
+      "kappa": "32/375",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 30,
+      "K": "70368744190594",
+      "kappa": "39/250",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 31,
+      "K": "35",
+      "kappa": "139/1500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 32,
+      "K": "113",
+      "kappa": "17/750",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 33,
+      "K": "21",
+      "kappa": "101/500",
+      "bound_at_10^12": "79107797790"
+    },
+    {
+      "id": 34,
+      "K": "26",
+      "kappa": "133/500",
+      "bound_at_10^12": "16709880668"
+    },
+    {
+      "id": 35,
+      "K": "69",
+      "kappa": "271/1500",
+      "bound_at_10^12": "468650506563"
+    },
+    {
+      "id": 36,
+      "K": "190",
+      "kappa": "167/1500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 37,
+      "K": "539",
+      "kappa": "101/1500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 38,
+      "K": "1602",
+      "kappa": "31/750",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 39,
+      "K": "4679",
+      "kappa": "19/750",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 40,
+      "K": "13790",
+      "kappa": "2/125",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 41,
+      "K": "40776",
+      "kappa": "1/100",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 42,
+      "K": "121982",
+      "kappa": "3/500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 43,
+      "K": "20",
+      "kappa": "151/1500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 44,
+      "K": "24",
+      "kappa": "11/100",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 45,
+      "K": "39",
+      "kappa": "53/500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 46,
+      "K": "70",
+      "kappa": "37/375",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 47,
+      "K": "134",
+      "kappa": "9/100",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 48,
+      "K": "262",
+      "kappa": "41/500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 49,
+      "K": "518",
+      "kappa": "28/375",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 50,
+      "K": "1030",
+      "kappa": "103/1500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 51,
+      "K": "2054",
+      "kappa": "47/750",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 52,
+      "K": "28",
+      "kappa": "17/300",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 53,
+      "K": "48",
+      "kappa": "17/375",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 54,
+      "K": "32",
+      "kappa": "217/1500",
+      "bound_at_10^12": "587692269888"
+    },
+    {
+      "id": 55,
+      "K": "50",
+      "kappa": "53/500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 56,
+      "K": "47",
+      "kappa": "73/1500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 57,
+      "K": "30",
+      "kappa": "53/500",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 58,
+      "K": "34",
+      "kappa": "11/125",
+      "bound_at_10^12": "1000000000000"
+    },
+    {
+      "id": 59,
+      "K": "46",
+      "kappa": "39/250",
+      "bound_at_10^12": "617671882152"
+    },
+    {
+      "id": "0-shortcut",
+      "K": "64",
+      "kappa": "49/1500",
+      "bound_at_10^12": "1000000000000"
+    }
+  ]
+}
