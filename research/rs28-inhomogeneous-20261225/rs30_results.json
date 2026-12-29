@@ -1,0 +1,83 @@
+{
+  "exact": {
+    "E": "5/4",
+    "E3": "29/20",
+    "TT_plus_per_coupling_product": "-18/7",
+    "k": "21/20",
+    "mass": "1",
+    "p": "3/4",
+    "pair_denominator": "21/8"
+  },
+  "localized_density": [
+    {
+      "active": 11108,
+      "kernel_max": -2.506846950452795,
+      "kernel_min": -2.629398200915167,
+      "max_residual": 3.774758283725532e-15,
+      "mc_standard_error": 4.544696191989333e-10,
+      "samples": 40000,
+      "seed": 30,
+      "unnormalized_density": -2.045551236903454e-08,
+      "width": 0.025
+    },
+    {
+      "active": 22228,
+      "kernel_max": -2.5065971592198917,
+      "kernel_min": -2.6297301934181925,
+      "max_residual": 3.774758283725532e-15,
+      "mc_standard_error": 3.1623460069564025e-10,
+      "samples": 80000,
+      "seed": 31,
+      "unnormalized_density": -1.9887836324476924e-08,
+      "width": 0.025
+    },
+    {
+      "active": 10997,
+      "kernel_max": -2.5409481109776753,
+      "kernel_min": -2.6007259967553398,
+      "max_residual": 2.220446049250313e-15,
+      "mc_standard_error": 1.3872267204773603e-11,
+      "samples": 40000,
+      "seed": 32,
+      "unnormalized_density": -6.093665242454346e-10,
+      "width": 0.0125
+    }
+  ],
+  "phase": {
+    "max_phase_corrected_error": 2.237723966183192e-16,
+    "max_uncorrected_error": 2.0
+  },
+  "radial": [
+    {
+      "A": 0.0005901420634990794,
+      "B": 6.118796233497475e-05,
+      "N": 3,
+      "grid": 2001,
+      "mass": 0.00085386327581914,
+      "psi_max": 1.0006517993945203,
+      "q_upper": 0.00548517905029706,
+      "residual": 1.1102230246251565e-16
+    },
+    {
+      "A": 0.0005901420634979164,
+      "B": 6.118805068024959e-05,
+      "N": 3,
+      "grid": 4001,
+      "mass": 0.0008538632756591536,
+      "psi_max": 1.0006517994829798,
+      "q_upper": 0.005485186117917883,
+      "residual": 1.109138822452671e-16
+    },
+    {
+      "A": 0.0005901399519636637,
+      "B": 6.118790272143862e-05,
+      "N": 5,
+      "grid": 4001,
+      "mass": 0.0008538633051393491,
+      "psi_max": 1.0006517972214428,
+      "q_upper": 0.005485172169678754,
+      "residual": 1.1102230246251565e-16
+    }
+  ],
+  "scope": "exact plane wave algebra + synthetic packet coarea quadrature + radial constraint iteration, not actual Einstein evolution or detector fit"
+}

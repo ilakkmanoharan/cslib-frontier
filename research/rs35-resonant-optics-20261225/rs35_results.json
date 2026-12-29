@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "weighted_product": 100,
+    "null_contraction": 100,
+    "cubic_mass_shell": 100,
+    "soft_phase_gap": 100,
+    "angular_rotation": 80,
+    "soft_volume": 20,
+    "weighted_weyl_tail": 20,
+    "renormalized_residual": 40
+  },
+  "total": 560,
+  "precision_digits": 60,
+  "status": "pass",
+  "scope": "synthetic exact-formula and high-precision checks; no PDE or detector data"
+}

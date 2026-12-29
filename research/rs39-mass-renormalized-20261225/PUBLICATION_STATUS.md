@@ -1,0 +1,7 @@
+## RS-39 — Mass-renormalized optical gauge and nonlinear Bondi radiation closure (December 25, 2026)
+
+- [Public preprint and complete source packet: Zenodo DOI 10.5281/zenodo.25643726](https://doi.org/10.5281/zenodo.25643726) (CC BY 4.0, ORCID and both checksums verified).
+- [SciLayer receipt](https://sci-layer.vercel.app/submissions?submitted=odd-order-adm-mass-matching-and-conditional-optical-closure-for-recursive-einstein-scalar--my3onmd2) (review upload confirmed; public indexing unconfirmed).
+- Exact selected odd ADM-mass coefficient exclusion in nonlinear constrained initial data, mass-renormalized radial difference, finite-domain eikonal jets, conditional weighted Jacobi stability, diagonal cutoff criterion and conditional radiation noncancellation. 30,062 synthetic checks passed; no detector evidence.
+- 24 new candidate Lean declarations, **not yet kernel verified**: GitHub disabled workflows on the Mathlib fork. [Canonical PR](https://github.com/ilakkmanoharan/mathlib4/pull/11), [workflow status](https://github.com/ilakkmanoharan/mathlib4/actions/workflows/rs02-research-certificate.yml). Prior RS-38 successful CI remains unchanged. Global nonlinear PDE and physical Bondi news remain open. AI-generated research and manuscript; independent author and mathematical review pending.
+- Source: `research/rs39-mass-renormalized-20261225/`. FractalDynamicsAtlas and CCChallenge excluded; external personal forks do not imply upstream acceptance. alphaXiv RS-35 attestations pending; RS-36–39 queued.

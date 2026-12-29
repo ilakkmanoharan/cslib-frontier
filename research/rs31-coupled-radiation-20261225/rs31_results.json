@@ -1,0 +1,100 @@
+{
+  "centers": {
+    "TT_coefficient_per_gamma_amplitudes": "-18/7",
+    "exact_matches": 6,
+    "minimum_other_Linf_gap": "2/5",
+    "ordered_triples": 512,
+    "signed_centers": 8,
+    "sufficient_box_halfwidth": 0.0769800358919501
+  },
+  "phase": {
+    "C": 1.7,
+    "exact_bound": 0.21249999999999997,
+    "nu": 0.4,
+    "phase_gap": 0.02,
+    "quadrature": 0.21249999999999683
+  },
+  "scope": "Exact rational center arithmetic, separable numerical moment quadrature, phase-tail verification. Not nonlinear spacetime simulation.",
+  "tidal": [
+    {
+      "N": 1,
+      "R": 4.0,
+      "anisotropy_integral": 0.493624090632277,
+      "axial_integral": 1.452122455283964,
+      "axial_uniform_lower": 0.47954091362821377,
+      "k": 0.25,
+      "tidal_second_time_derivative_per_epsilon_cubed": 10.809128953976039,
+      "uniform_lower_per_epsilon_cubed": 3.5695471516561774
+    },
+    {
+      "N": 3,
+      "R": 4.0,
+      "anisotropy_integral": 0.493624090632277,
+      "axial_integral": 1.467741062526672,
+      "axial_uniform_lower": 0.47954091362821377,
+      "k": 0.25,
+      "tidal_second_time_derivative_per_epsilon_cubed": 10.925388804619917,
+      "uniform_lower_per_epsilon_cubed": 3.5695471516561774
+    },
+    {
+      "N": 5,
+      "R": 4.0,
+      "anisotropy_integral": 0.493624090632277,
+      "axial_integral": 1.4677410625842051,
+      "axial_uniform_lower": 0.47954091362821377,
+      "k": 0.25,
+      "tidal_second_time_derivative_per_epsilon_cubed": 10.925388805048174,
+      "uniform_lower_per_epsilon_cubed": 3.5695471516561774
+    },
+    {
+      "N": 8,
+      "R": 4.0,
+      "anisotropy_integral": 0.493624090632277,
+      "axial_integral": 1.4677410625842024,
+      "axial_uniform_lower": 0.47954091362821377,
+      "k": 0.25,
+      "tidal_second_time_derivative_per_epsilon_cubed": 10.925388805048154,
+      "uniform_lower_per_epsilon_cubed": 3.5695471516561774
+    },
+    {
+      "N": 1,
+      "R": 5.0,
+      "anisotropy_integral": 0.4936535647060299,
+      "axial_integral": 1.4521224592717876,
+      "axial_uniform_lower": 0.47954091502737006,
+      "k": 0.25,
+      "tidal_second_time_derivative_per_epsilon_cubed": 10.80977439191897,
+      "uniform_lower_per_epsilon_cubed": 3.5697602981361496
+    },
+    {
+      "N": 3,
+      "R": 5.0,
+      "anisotropy_integral": 0.4936535647060299,
+      "axial_integral": 1.4677410664492285,
+      "axial_uniform_lower": 0.47954091502737006,
+      "k": 0.25,
+      "tidal_second_time_derivative_per_epsilon_cubed": 10.926041183900693,
+      "uniform_lower_per_epsilon_cubed": 3.5697602981361496
+    },
+    {
+      "N": 5,
+      "R": 5.0,
+      "anisotropy_integral": 0.4936535647060299,
+      "axial_integral": 1.4677410665067465,
+      "axial_uniform_lower": 0.47954091502737006,
+      "k": 0.25,
+      "tidal_second_time_derivative_per_epsilon_cubed": 10.926041184328865,
+      "uniform_lower_per_epsilon_cubed": 3.5697602981361496
+    },
+    {
+      "N": 8,
+      "R": 5.0,
+      "anisotropy_integral": 0.4936535647060299,
+      "axial_integral": 1.4677410665037962,
+      "axial_uniform_lower": 0.47954091502737006,
+      "k": 0.25,
+      "tidal_second_time_derivative_per_epsilon_cubed": 10.926041184306902,
+      "uniform_lower_per_epsilon_cubed": 3.5697602981361496
+    }
+  ]
+}
