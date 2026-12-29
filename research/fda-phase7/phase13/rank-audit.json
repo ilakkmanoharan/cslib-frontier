@@ -1,0 +1,73 @@
+{
+  "brute": [
+    {
+      "H": 14,
+      "K": 10,
+      "checked": 604,
+      "certified": 99,
+      "obstructed": 505
+    },
+    {
+      "H": 14,
+      "K": 11,
+      "checked": 684,
+      "certified": 127,
+      "obstructed": 557
+    },
+    {
+      "H": 14,
+      "K": 12,
+      "checked": 723,
+      "certified": 141,
+      "obstructed": 582
+    }
+  ],
+  "sparse": [
+    {
+      "r": 2047,
+      "H": 22,
+      "S": 24,
+      "K": 11,
+      "tail_weight": 1,
+      "gap": 1002,
+      "seed_bits": 1025,
+      "actual_coeff_failure": 58,
+      "integer_candidates": 23,
+      "division_candidates": 23,
+      "minimum_division_weight": 517,
+      "minimum_integer_weight": 11,
+      "identical_rank_candidates": 23
+    },
+    {
+      "r": 2559,
+      "H": 22,
+      "S": 24,
+      "K": 11,
+      "tail_weight": 2,
+      "gap": 1002,
+      "seed_bits": 2027,
+      "actual_coeff_failure": 40,
+      "integer_candidates": 23,
+      "division_candidates": 89,
+      "minimum_division_weight": 1018,
+      "minimum_integer_weight": 11,
+      "identical_rank_candidates": 23
+    },
+    {
+      "r": 27,
+      "H": 22,
+      "S": 24,
+      "K": 11,
+      "tail_weight": 8,
+      "gap": 1002,
+      "seed_bits": 8039,
+      "actual_coeff_failure": 59,
+      "integer_candidates": 23,
+      "division_candidates": 44,
+      "minimum_division_weight": 3020,
+      "minimum_integer_weight": 11,
+      "identical_rank_candidates": 23
+    }
+  ],
+  "same_weight_family_checks": 64
+}

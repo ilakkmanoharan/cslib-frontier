@@ -1,0 +1,13 @@
+Lean 4.19.0 CI success: https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51726343603
+Source commit 673ccc5694cc6b59bea59a71804406940fb5fce7
+2026-12-25T04:43:19.9355221Z 'FDALiftPropagation.parent_prefix_budget' does not depend on any axioms
+2026-12-25T04:43:19.9356269Z 'FDALiftPropagation.alternate_branch_budget' depends on axioms: [propext, Quot.sound]
+2026-12-25T04:43:19.9357646Z 'FDALiftPropagation.discharge_budget' depends on axioms: [propext, Quot.sound]
+2026-12-25T04:43:19.9358749Z 'FDALiftPropagation.downward_matching_failure' depends on axioms: [propext, Quot.sound]
+2026-12-25T04:43:19.9360020Z 'FDALiftPropagation.terminal_lift_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T04:43:19.9361222Z 'FDALiftPropagation.terminal_two_even_failure' depends on axioms: [propext, Quot.sound]
+2026-12-25T04:43:19.9362334Z 'FDALiftPropagation.odd_shift_flips' depends on axioms: [propext, Quot.sound]
+2026-12-25T04:43:19.9363393Z 'FDALiftPropagation.terminal_two_even_residue' depends on axioms: [propext, Quot.sound]
+2026-12-25T04:43:19.9364450Z 'FDALiftPropagation.terminal_eight_bit_count' does not depend on any axioms
+2026-12-25T04:43:19.9365681Z 'FDALiftPropagation.delayed_terminal_example' does not depend on any axioms
+Ten new declarations compiled; no sorryAx. Large computation, general orbit identities and density arguments not formalized.

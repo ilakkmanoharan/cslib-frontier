@@ -1,0 +1,311 @@
+{
+  "H": 22,
+  "K": 11,
+  "strict_words": 93222,
+  "too_heavy": 54733,
+  "zero_tail": 14714,
+  "sparse_tail": 23775,
+  "weight_drop": 1882,
+  "lex_tie": 125,
+  "obstructed": 21768,
+  "uniform_all_tail": 2007,
+  "zero_tail_reducible": 5025,
+  "zero_tail_no_integer_witness": 9689,
+  "by_tail_weight": {
+    "1": {
+      "total": 11063,
+      "weight_drop": 1162,
+      "lex_tie": 109,
+      "obstructed": 9792
+    },
+    "2": {
+      "total": 6942,
+      "weight_drop": 482,
+      "lex_tie": 15,
+      "obstructed": 6445
+    },
+    "3": {
+      "total": 3611,
+      "weight_drop": 174,
+      "lex_tie": 1,
+      "obstructed": 3436
+    },
+    "4": {
+      "total": 1521,
+      "weight_drop": 53,
+      "lex_tie": 0,
+      "obstructed": 1468
+    },
+    "5": {
+      "total": 494,
+      "weight_drop": 10,
+      "lex_tie": 0,
+      "obstructed": 484
+    },
+    "6": {
+      "total": 120,
+      "weight_drop": 1,
+      "lex_tie": 0,
+      "obstructed": 119
+    },
+    "7": {
+      "total": 22,
+      "weight_drop": 0,
+      "lex_tie": 0,
+      "obstructed": 22
+    },
+    "8": {
+      "total": 2,
+      "weight_drop": 0,
+      "lex_tie": 0,
+      "obstructed": 2
+    }
+  },
+  "examples": {
+    "obstructed:1": {
+      "r": 2047,
+      "word": "1111111111101001111110",
+      "a": 18,
+      "p": 10,
+      "d": 1,
+      "certificate": null
+    },
+    "obstructed:2": {
+      "r": 2559,
+      "word": "1111111110111001111010",
+      "a": 17,
+      "p": 9,
+      "d": 2,
+      "certificate": null
+    },
+    "obstructed:3": {
+      "r": 1471,
+      "word": "1111110111111010001011",
+      "a": 16,
+      "p": 8,
+      "d": 3,
+      "certificate": null
+    },
+    "weight_drop:1": {
+      "r": 5119,
+      "word": "1111111111001100111101",
+      "a": 17,
+      "p": 10,
+      "d": 1,
+      "certificate": {
+        "t": 12,
+        "s": 11,
+        "b": 10,
+        "u": 511,
+        "m0": 2559,
+        "slope": 2097152,
+        "c": 1,
+        "bound": 10,
+        "cutoff": 0,
+        "kind": "weight",
+        "tail": 1
+      }
+    },
+    "lex_tie:1": {
+      "r": 56731,
+      "word": "1101111001011101101110",
+      "a": 15,
+      "p": 10,
+      "d": 1,
+      "certificate": {
+        "t": 9,
+        "s": 5,
+        "b": 4,
+        "u": 7,
+        "m0": 31911,
+        "slope": 2359296,
+        "c": 9,
+        "bound": 11,
+        "cutoff": 0,
+        "kind": "lex",
+        "tail": 1
+      }
+    },
+    "obstructed:4": {
+      "r": 447,
+      "word": "1111110111001011110010",
+      "a": 15,
+      "p": 7,
+      "d": 4,
+      "certificate": null
+    },
+    "obstructed:5": {
+      "r": 251,
+      "word": "1101101111110011110001",
+      "a": 15,
+      "p": 6,
+      "d": 5,
+      "certificate": null
+    },
+    "obstructed:6": {
+      "r": 111,
+      "word": "1111011011111100111100",
+      "a": 16,
+      "p": 5,
+      "d": 6,
+      "certificate": null
+    },
+    "obstructed:7": {
+      "r": 31,
+      "word": "1111101011011101111010",
+      "a": 16,
+      "p": 4,
+      "d": 7,
+      "certificate": null
+    },
+    "lex_tie:2": {
+      "r": 47515,
+      "word": "1101111001110101101101",
+      "a": 15,
+      "p": 9,
+      "d": 2,
+      "certificate": {
+        "t": 9,
+        "s": 5,
+        "b": 4,
+        "u": 7,
+        "m0": 26727,
+        "slope": 2359296,
+        "c": 9,
+        "bound": 11,
+        "cutoff": 0,
+        "kind": "lex",
+        "tail": 2
+      }
+    },
+    "lex_tie:3": {
+      "r": 7579,
+      "word": "1101111001011111011001",
+      "a": 15,
+      "p": 8,
+      "d": 3,
+      "certificate": {
+        "t": 9,
+        "s": 5,
+        "b": 4,
+        "u": 7,
+        "m0": 4263,
+        "slope": 2359296,
+        "c": 9,
+        "bound": 11,
+        "cutoff": 0,
+        "kind": "lex",
+        "tail": 3
+      }
+    },
+    "weight_drop:2": {
+      "r": 2943,
+      "word": "1111111001111101000101",
+      "a": 15,
+      "p": 9,
+      "d": 2,
+      "certificate": {
+        "t": 9,
+        "s": 8,
+        "b": 7,
+        "u": 191,
+        "m0": 1471,
+        "slope": 2097152,
+        "c": 1,
+        "bound": 10,
+        "cutoff": 0,
+        "kind": "weight",
+        "tail": 2
+      }
+    },
+    "obstructed:8": {
+      "r": 27,
+      "word": "1101111101011011101111",
+      "a": 17,
+      "p": 3,
+      "d": 8,
+      "certificate": null
+    },
+    "weight_drop:3": {
+      "r": 895,
+      "word": "1111111001100101111001",
+      "a": 15,
+      "p": 8,
+      "d": 3,
+      "certificate": {
+        "t": 9,
+        "s": 8,
+        "b": 7,
+        "u": 191,
+        "m0": 447,
+        "slope": 2097152,
+        "c": 1,
+        "bound": 10,
+        "cutoff": 0,
+        "kind": "weight",
+        "tail": 3
+      }
+    },
+    "weight_drop:4": {
+      "r": 1343,
+      "word": "1111110011001011110010",
+      "a": 14,
+      "p": 7,
+      "d": 4,
+      "certificate": {
+        "t": 8,
+        "s": 7,
+        "b": 6,
+        "u": 31,
+        "m0": 671,
+        "slope": 2097152,
+        "c": 1,
+        "bound": 10,
+        "cutoff": 0,
+        "kind": "weight",
+        "tail": 4
+      }
+    },
+    "weight_drop:5": {
+      "r": 223,
+      "word": "1111100101111110011110",
+      "a": 16,
+      "p": 6,
+      "d": 5,
+      "certificate": {
+        "t": 7,
+        "s": 6,
+        "b": 5,
+        "u": 47,
+        "m0": 111,
+        "slope": 2097152,
+        "c": 1,
+        "bound": 10,
+        "cutoff": 0,
+        "kind": "weight",
+        "tail": 5
+      }
+    },
+    "weight_drop:6": {
+      "r": 63,
+      "word": "1111110001101110111101",
+      "a": 16,
+      "p": 5,
+      "d": 6,
+      "certificate": {
+        "t": 8,
+        "s": 7,
+        "b": 6,
+        "u": 31,
+        "m0": 31,
+        "slope": 2097152,
+        "c": 1,
+        "bound": 10,
+        "cutoff": 0,
+        "kind": "weight",
+        "tail": 6
+      }
+    }
+  },
+  "sha256": "80d4d4659bab62fd434e6024b327098b583faf15af7c85abb25164684a8c2025"
+}
