@@ -1,0 +1,8 @@
+test_equal_radius_anisotropy (test_reductions.Tests.test_equal_radius_anisotropy) ... ok
+test_scaling_bookkeeping (test_reductions.Tests.test_scaling_bookkeeping) ... ok
+test_sparse_gram (test_reductions.Tests.test_sparse_gram) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
