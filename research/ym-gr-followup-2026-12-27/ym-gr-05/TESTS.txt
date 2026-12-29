@@ -1,0 +1,9 @@
+test_discrete_triangle_trial (__main__.Spectral.test_discrete_triangle_trial) ... ok
+test_floor_with_positive_mass (__main__.Spectral.test_floor_with_positive_mass) ... ok
+test_relative_bound (__main__.Spectral.test_relative_bound) ... ok
+test_scaled_bound (__main__.Spectral.test_scaled_bound) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
