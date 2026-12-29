@@ -1,0 +1,9 @@
+test_diagonal_only (test_reductions.Tests.test_diagonal_only) ... ok
+test_geometric_row (test_reductions.Tests.test_geometric_row) ... ok
+test_two_weight_pair (test_reductions.Tests.test_two_weight_pair) ... ok
+test_weighted_row (test_reductions.Tests.test_weighted_row) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.007s
+
+OK
